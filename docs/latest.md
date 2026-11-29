@@ -1,22 +1,19 @@
-# Daily Blogroll: 2026-11-28
+# Daily Blogroll: 2026-11-29
 
-## Gaming
-
-- **<a href="https://tagn.wordpress.com/2026/11/27/a-bit-of-gta6-fomo/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm wrestles with GTA 6 FOMO, marveling at its absurd sales and cultural reach while side-eyeing the flimsy "woke" outrage around Lucia and Jason.
-- **<a href="https://lunasgaminglog.com/2026/11/28/finding-polka-review/" target="_blank" rel="noopener noreferrer">Luna&#x27;s Gaming Log</a>** -- Luna digs Finding Polka’s hand-drawn hidden-object adventure, praising its goofy humor, optional exploration, and Steam Deck-friendly search for a mischievous dog.
-- **<a href="https://margotplays.substack.com/p/reviews-caravan-sandwitch" target="_blank" rel="noopener noreferrer">Margot Plays</a>** -- Margot found Caravan SandWitch a rewarding no-combat exploration game, once the van handling clicked and the sister-rescue urgency stopped clashing with the cozy vibe.
-- **<a href="https://retroxp.beehiiv.com/p/20-years-of-the-wii-opoona" target="_blank" rel="noopener noreferrer">Retro XP</a>** -- Marc spotlights Wii oddity Opoona, framing ArtePiazza’s rare original RPG as an overlooked detour from the studio better known for Dragon Quest remakes.
-- **<a href="https://monsterladysdiary.wordpress.com/2026/11/27/marvels-guardians-of-the-galaxy-guardians-vs-cult-of-illusions/" target="_blank" rel="noopener noreferrer">Monsterlady&#x27;s Diary</a>** -- Emily comes away pleasantly surprised by Marvel’s Guardians of the Galaxy, especially its stronger-than-expected story and the huddle system’s musical combat boost.
-- **<a href="https://theboardgameschronicle.com/2026/11/27/black-friday-2026-sale-new-cube4me-wargaming-sets/" target="_blank" rel="noopener noreferrer">The Boardgames Chronicle</a>** -- The Chronicler highlights Cube4Me’s Black Friday sale and new organizer sets for Fields of Fire, The Weimar Republic, and Cuius Regio.
-## Writing
-
-- **<a href="https://aywren.com/2026/11/26/giving-thanks-irl-a-new-job" target="_blank" rel="noopener noreferrer">Aywren&#x27;s Nook</a>** -- Aywren shares happy Thanksgiving news: a new contract news editor job, plus the usual freelance tradeoffs of taxes, health insurance, and less time for creative projects.
-## General
-
-- **<a href="https://www.filfre.net/2026/11/this-week-on-the-analog-antiquarian/" target="_blank" rel="noopener noreferrer">The Digital Antiquarian</a>** -- Jimmy points readers to a new Analog Antiquarian piece, this time on "The Rhythm of Life," in a brief companion-site roundup.
-- **<a href="https://www.containsmoderateperil.com/blog/2026/11/27/thinking-out-loud" target="_blank" rel="noopener noreferrer">Contains Moderate Peril</a>** -- Roger riffs on GTA 6 hype, missing the PC launch, and why buzzwords like "woke" and "AI slop" are handy signs to tune out bad arguments.
-- **<a href="https://endgameviable.com/post/2026/11/nfl-week-11/" target="_blank" rel="noopener noreferrer">Endgame Viable</a>** -- UltrViolet celebrates Washington’s wild 22-20 win over the Bengals, a very Cardiac Commanders finish that somehow kept NFC East hopes alive.
 ## Tech
 
-- **<a href="https://bhagpuss.blogspot.com/2026/11/design-notes.html" target="_blank" rel="noopener noreferrer">Inventory Full</a>** -- Bhagpuss uses Tidal’s AI-music ban to muse about Suno, private creativity, and why not every generated song needs to chase streams or cash.
-- **<a href="http://scripting.com/2026/11/27.html#a160428" target="_blank" rel="noopener noreferrer">Scripting News</a>** -- Dave Winer wants a simple, slick Markdown publishing editor and argues AI’s real problem is forgetfulness, not just scary recursive bot marketing.
+- **<a href="https://tagn.wordpress.com/2026/11/28/tagn-ratings-printer-technologies/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm kicks off a playful printer-tech ranking, from thermal paper and fax ghosts to daisy wheels hammering out typewriter-clean text.
+- **<a href="https://hamatti.org/posts/djangonaut-log-7-the-penultimate-week/" target="_blank" rel="noopener noreferrer">Hamatti</a>** -- Juhis logs a strong Djangonaut week with merged Django Girls PRs, Linux debugging plans, and a note-geek fireside chat for fellow developers.
+- **<a href="https://thinkroot.xyz/jurnal/lanruj-aplicatia-de-bullet-journal-pe-linux" target="_blank" rel="noopener noreferrer">ThinkRoot</a>** -- Cristian introduces Lanruj, a Linux bullet journal app in Rust and GTK4, shaped with Claude Code to feel like a real notebook, not a service.
+- **<a href="http://scripting.com/2026/11/29.html#a143420" target="_blank" rel="noopener noreferrer">Scripting News</a>** -- Dave Winer has one simple request: please stop sending emails written by a chatbot.
+## Gaming
+
+- **<a href="https://readonlymemo.com/white-knight-chronicles-2-online-servers-mermanoid-translation-interview/" target="_blank" rel="noopener noreferrer">READ ONLY MEMO</a>** -- Wes skips GTA 6 recomp drama for the good stuff: White Knight Chronicles II revival work and a translated mermaid RPG worth getting weird about.
+- **<a href="https://anarchaeopteryx.bearblog.dev/2026-11-28-smtvv/" target="_blank" rel="noopener noreferrer">An Archaeopteryx</a>** -- Anarchae pushes deeper into Shin Megami Tensei V: Vengeance, juggling Fairy Village quests, nasty magatsuhi fights, and a cracked no-buffs challenge.
+- **<a href="https://thefriendlynecromancer.blogspot.com/2026/11/pokemon-violet-area-zero-vs-utah-mammoth.html" target="_blank" rel="noopener noreferrer">The Friendly Necromancer</a>** -- The Friendly Necromancer dives back into Pokémon Violet DLC to build a Utah Mammoth-themed squad, because Torchic and Tentacool jokes must be honored.
+- **<a href="https://lameazoid.com/posts/weekly-wrap-up-2026-11-28/" target="_blank" rel="noopener noreferrer">Lameazoid</a>** -- Ramen Junkie built BeastDrive Fickle Step, finished Volvy’s Adventure the hard way, and wrestled buggy PC GTA IV plus its hated vehicle physics.
+- **<a href="https://theboardgameschronicle.com/2026/11/29/strategy-training-materials-for-baltic-empires-the-northern-wars/" target="_blank" rel="noopener noreferrer">The Boardgames Chronicle</a>** -- The Chronicler shares a hefty starter kit for Baltic Empires, covering rules and faction strategy across Sweden, Russia, Poland-Lithuania, and the rest.
+## General
+
+- **<a href="https://warnercrocker.com/2026/11/29/sunday-morning-reading-183/" target="_blank" rel="noopener noreferrer">Life on the Wicked Stage</a>** -- Warner rounds up holiday reading on AI, cyber-apocalypse nerves, race realism, power, and Chicago history, with theater rehearsals and airport misery in the mix.
+- **<a href="https://www.kgadams.net/tiny-thoughts/too-fat-to-fly" target="_blank" rel="noopener noreferrer">Aging Gamer</a>** -- Kelly shares the tale of a red-shouldered hawk grounded by too many neighborhood chickens, then slimmed down and released with a likely grudge.
