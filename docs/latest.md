@@ -1,22 +1,20 @@
-# Daily Blogroll: 2026-11-30
+# Daily Blogroll: 2026-12-01
 
 ## Gaming
 
-- **<a href="https://tagn.wordpress.com/2026/11/29/tagn-fantasy-critic-league-2026-week-forty-eight-and-the-survey/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm says Fantasy Critic hit a quiet Thanksgiving week, with WoW Forever rising and 2027 rules like counter-picks and mulligans up for debate.
-- **<a href="https://godless-internets.org/2026/11/29/soulframing-before-tau" target="_blank" rel="noopener noreferrer">Owlblog</a>** -- Owls checks back in on Soulframe before Tau and likes the revamped weapons, runes, bosses, wolf pup training, and absurdly strong smite builds.
-- **<a href="https://nicole.express/2026/girlfriend-mode-activated.html" target="_blank" rel="noopener noreferrer">nicole express</a>** -- Nicole digs into a no-name plug-and-play mahjong box, from its oddly cut AV/USB cable to the dual-PCB innards and likely salvaged flash ROM.
-- **<a href="https://oyito.substack.com/p/marvels-spider-man-2-humbled-me" target="_blank" rel="noopener noreferrer">Oya&#x27;s Game Hub</a>** -- Oya bounced off open-world fears and Peter’s new face, then got won over by Spider-Man 2’s swinging, city detail, DualSense tricks, and tough combat.
-- **<a href="https://inanage.com/2026/11/30/review-chrono-ark/" target="_blank" rel="noopener noreferrer">In An Age</a>** -- Azuriel finds Chrono Ark’s deckbuilding and Investigator synergies genuinely clever, even if the time-loop roguelite eventually runs out of staying power.
-- **<a href="https://kimimithegameeatingshemonster.com/2026/11/30/super-castlevania-iv-dracula-can-wait/" target="_blank" rel="noopener noreferrer">Kimimi the Game Eating She-Monster</a>** -- Kimimi loves how Super Castlevania IV opens with almost nothing, turning quiet drawbridges, sparse skeletons, and slow pacing into pure atmospheric confidence.
-- **<a href="https://thealmightybacklog.wordpress.com/2026/11/30/soulcalibur/" target="_blank" rel="noopener noreferrer">The Almighty Backlog</a>** -- Ellie finally gets to Soulcalibur and finds Namco’s Dreamcast fighter an important, polished sequel with a special place in fighting game history.
-- **<a href="https://bhagpuss.blogspot.com/2026/11/in-search-of-ending.html" target="_blank" rel="noopener noreferrer">Inventory Full</a>** -- Bhagpuss happily replayed Wuthering Waves’ Second Coming of Solaris three times for nine endings, though repeated cutscenes made the third run a grind.
-## General
-
-- **<a href="http://www.crazykinux.ca/2026/11/the-electric-state-nostalgia-for-world.html" target="_blank" rel="noopener noreferrer">CrazyKinux&#x27;s Musings</a>** -- CrazyKinux reflects on Simon Stålenhag’s The Electric State as an eerie alternate 1997 where familiar nostalgia, AI, and screen dependence curdle together.
+- **<a href="https://tagn.wordpress.com/2026/11/30/november-2026-in-review/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm rounds up a month of awkward WordPress stats changes and surprise WoW Classic traffic still flowing from old WoW Forever posts.
+- **<a href="https://indiecator.org/2026/12/01/magical-princess-sakuna-of-rice-and-ruin-crossover/" target="_blank" rel="noopener noreferrer">Indiecator</a>** -- Magi highlights Magical Princess adding languages and a Sakuna: Of Rice and Ruin crossover that fits its bread-vs-rice world surprisingly well.
+- **<a href="https://swtorcommando.blogspot.com/2026/11/getting-ready-for-80.html" target="_blank" rel="noopener noreferrer">Going Commando</a>** -- Shintar talks SWTOR 8.0 timing, why Masters of the Force could slip to February, and what’s actually worth knowing before launch.
+- **<a href="http://www.heartlessgamer.com/2026/11/archeage-chronicles-aaand-its-gone.html" target="_blank" rel="noopener noreferrer">Heartless Gamer</a>** -- Heartless found ArcheAge Chronicles generic and oddly designed, then watched it seemingly implode almost immediately under XLGames restructuring and layoffs.
+- **<a href="https://leekscosycorner.com/2026/12/01/winter-games-for-december/" target="_blank" rel="noopener noreferrer">Leeks Cosy Corner</a>** -- Krista serves up six cosy winter picks, from festive decorating in Light Up The Town to snowy adventure, sport, and story-heavy escapes.
+- **<a href="https://joelchrono.xyz/blog/looking-back-at-my-nintendo-switch/" target="_blank" rel="noopener noreferrer">JoelChrono</a>** -- Joel looks back on how the Nintendo Switch reshaped his gaming, from Zelda and Hades to a house full of weekend multiplayer sessions.
+- **<a href="https://lunasgaminglog.com/2026/12/01/my-november-log-2026/" target="_blank" rel="noopener noreferrer">Luna&#x27;s Gaming Log</a>** -- Luna’s month bounced between Pikmin 4, emotional slice-of-life indie Danchi Days, and relaxing tower builder Cloudscrapers while real-life chores ate her energy.
+- **<a href="https://margotplays.substack.com/p/2-weeks-in-gaming-16th-29th-nov-14" target="_blank" rel="noopener noreferrer">Margot Plays</a>** -- Margot’s fortnight in gaming mixes GTA 6 household hype, Ocarina of Time, Silksong DLC excitement, and a cheerful Nintendo Players UK meetup.
+- **<a href="https://anarchaeopteryx.bearblog.dev/2026-11-29-smtvv/" target="_blank" rel="noopener noreferrer">An Archaeopteryx</a>** -- Anarchae chips away at Shin Megami Tensei V: Vengeance with golden apples, side quests, Miman hunting, and cleanup before rescuing Miyazu.
 ## Tech
 
-- **<a href="https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical" target="_blank" rel="noopener noreferrer">Ongoing</a>** -- Tim Bray argues today’s generative AI is ethically untenable, pointing to theft, energy use, and labor harms even while mulling royalties as a partial fix.
-- **<a href="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html" target="_blank" rel="noopener noreferrer">Schneier on Security</a>** -- Bruce Schneier says AI’s impact on democracy is a policy choice, and pushes liability, regulation, antitrust, and public AI over corporate defaults.
-## Writing
+- **<a href="https://scopique.com/2026/11/30/star-citizen-grab-bag-for-post-iae-2956/" target="_blank" rel="noopener noreferrer">Scopique</a>** -- Scopique checks out SCORG.org’s Star Citizen org tools, overlay, and telemetry hooks, then muses on streaming as a tougher 2026 grind.
+- **<a href="http://scripting.com/2026/11/30.html#a200217" target="_blank" rel="noopener noreferrer">Scripting News</a>** -- Dave Winer shares BonBon updates, new docs, and RSS.chat interoperability as the Markdown web keeps evolving at that old-RSS-breakthrough pace.
+## General
 
-- **<a href="http://tobolds.blogspot.com/2026/11/ai-and-my-blog.html" target="_blank" rel="noopener noreferrer">Tobold&#x27;s Blog</a>** -- Tobold won’t let AI write his blog, but he’s oddly fine with attribution-lite reuse while grumbling about smarter AI-generated comment spam.
+- **<a href="https://monsterladysdiary.wordpress.com/2026/11/30/funding-someone-elses-vacation/" target="_blank" rel="noopener noreferrer">Monsterlady&#x27;s Diary</a>** -- Emily explains why Kayali lost her loyalty, pointing to steep perfume prices, FOMO-heavy releases, and influencer trips over ordinary customers.
