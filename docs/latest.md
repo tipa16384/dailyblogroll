@@ -1,20 +1,22 @@
-# Daily Blogroll: 2026-12-02
+# Daily Blogroll: 2026-12-03
 
 ## Gaming
 
-- **<a href="https://tagn.wordpress.com/2026/12/01/eve-online-layoffs-as-ccp-fenris-reverts-to-it-pre-acquisition-problems/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm sees CCP/Fenris layoffs around EVE Online, EVE Vanguard, and EVE Frontier as a grim return to old boom-bust habits under Hilmar.
-- **<a href="https://blog.zarfhome.com/2026/12/visible-infidel" target="_blank" rel="noopener noreferrer">Zarf Updates</a>** -- Andrew Plotkin released Visible Infidel for everyone, with MIT-licensed source, manual scans, and a neat dive into Infidel’s murky authorship.
-- **<a href="https://sightingames.wordpress.com/2026/12/01/review-marvels-wolverine/" target="_blank" rel="noopener noreferrer">Sight-In Games</a>** -- Zack says Marvel’s Wolverine is a flawed but decent PS5 throwback: linear, grisly, and better approached like a big-budget 360-era action game.
-- **<a href="https://priestwithacause.blogspot.com/2026/11/battle-of-alts.html" target="_blank" rel="noopener noreferrer">Priest with a Cause</a>** -- Shintar’s WoW Forever altoholism is easing as a gnome holy priest and a few regulars finally start crowding out the alt-making itch.
-- **<a href="https://www.containsmoderateperil.com/blog/2026/12/2/lotro-enduring-umbar-and-harad" target="_blank" rel="noopener noreferrer">Contains Moderate Peril</a>** -- Roger is still playing LOTRO, but Umbar, Harad, and Legacy of Morgoth just aren’t clicking, so he’s eyeing the Epic Story and moving on.
-## Writing
-
-- **<a href="https://frostilyte.ca/2026/12/01/month-in-review-new-plans-going-forward/" target="_blank" rel="noopener noreferrer">Frostilyte Writes</a>** -- Frostilyte admits Month in Review has gotten bloated, and wants to refocus it on quick game thoughts instead of cannibalizing full posts.
-- **<a href="https://hamatti.org/posts/im-not-your-sales-guy/" target="_blank" rel="noopener noreferrer">Hamatti</a>** -- Juhis has had it with spammy LLM-era outreach: if you want a real conversation, don’t end your email by asking him to market it.
+- **<a href="https://tagn.wordpress.com/2026/12/02/the-everquest-favors-of-fortune-expansion-arrives/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm sizes up EverQuest’s Favors of Fortune with fresh zones, raids, a Dark Elf Bard, and blessedly some new inventory relief.
+- **<a href="https://dragonchasers.com/2026/12/02/ive-discovered-the-atelier-series-of-jrpgs/" target="_blank" rel="noopener noreferrer">Dragonchasers</a>** -- Nimgimli dives into Atelier Ryza DX and finds a cozy JRPG where alchemy-driven gear crafting matters more than plain old leveling.
+- **<a href="https://sweetie.games/2026/12/02/what-i-played-this-month-november-2026/" target="_blank" rel="noopener noreferrer">Sweetie Games</a>** -- Sweetie bailed on 7’Scarlet after its truth route faceplant, but Metaphor: Refantazio is easily picking up the slack.
+- **<a href="https://wowaltaddiction.blogspot.com/2026/12/november-month-in-review.html" target="_blank" rel="noopener noreferrer">MMO Casual</a>** -- Joar’s entire November was just 6.5 hours of World of Warcraft, mostly delves and Coiled Isle quests squeezed around travel.
+- **<a href="https://goodgamelobby.substack.com/p/waltz-and-jam-review-switch-2-pc-ps5" target="_blank" rel="noopener noreferrer">Good Game Lobby</a>** -- Sey gushes over Waltz and Jam, an afterlife action-adventure with Mario Odyssey vibes, assist mode, and a dog companion doing Cappy-style tricks.
+- **<a href="https://theboardgameschronicle.com/2026/12/02/kingdom-of-heaven-scenario-g-storm-from-the-east-the-mongol-invasion/" target="_blank" rel="noopener noreferrer">The Boardgames Chronicle</a>** -- The Chronicler reports that Kingdom of Heaven’s Mongol Invasion scenario swaps kings and sultans for a tense, history-rich rampage by Hulegu’s horde.
+- **<a href="https://lameazoid.com/posts/review-dungeons-and-dragons-sheila-the-thief/" target="_blank" rel="noopener noreferrer">Lameazoid</a>** -- Ramen Junkie says Sheila’s invisibility cloak should’ve done more in Dungeons & Dragons, though the action figure itself comes off pretty well.
 ## General
 
-- **<a href="https://musingsoverpintsandcoffee.wordpress.com/2026/12/01/what-survived-the-move/" target="_blank" rel="noopener noreferrer">Musing over Pints and Coffee</a>** -- Joar says downsizing mostly worked, but ditching cheap basics like cleaning supplies and snow shovels before moving to Prescott was a false economy.
-- **<a href="https://tofutush.github.io/posts/2026-12-01.html" target="_blank" rel="noopener noreferrer">Tofutush&#x27;s Blog</a>** -- Tofutush’s November recap is a rough mood check plus creative drift, Higurashi enthusiasm, and a scattershot list of projects and links.
-- **<a href="https://warnercrocker.com/2026/12/01/when-robots-walk-the-stage/" target="_blank" rel="noopener noreferrer">Life on the Wicked Stage</a>** -- Warner is deep in rehearsals for R0b0 Pr0blemz, an anti-AI play in Pegasus Theatre Chicago’s Young Playwrights Festival.
-- **<a href="https://thinkroot.xyz/1-decembrie-sau-10-mai-dezbaterile-despre-adevarata-zi-nationala-a-romaniei" target="_blank" rel="noopener noreferrer">ThinkRoot</a>** -- Cristian walks through Romania’s recurring 1 Decembrie versus 10 Mai debate as a clash between national unity and state-building symbols.
-- **<a href="https://www.kgadams.net/home/darn-i-have-a-septic-system" target="_blank" rel="noopener noreferrer">Aging Gamer</a>** -- Kelly takes a break from gaming to eat a pricey septic repair bill after a failed pump turned rural homeownership into an expensive plumbing day.
+- **<a href="https://westhorpe.net/2026/12/how-the-private-parking-industry-was-licensed-to-hound-the-public/" target="_blank" rel="noopener noreferrer">Westhorpe.net</a>** -- Mat argues APCOA and the private parking system turn a missed £10 airport pickup fee into a grinding, government-backed bureaucratic shakedown.
+- **<a href="https://endgameviable.com/post/2026/12/nfl-week-12/" target="_blank" rel="noopener noreferrer">Endgame Viable</a>** -- UltrViolet recaps NFL Week 12 with broadcast gripes, Steelers drama, and a very uneasy Commanders win keeping the NFC East race alive.
+## Writing
+
+- **<a href="https://biobreak.wordpress.com/2026/12/02/the-sunset-of-bio-break-thanks-for-18-years-of-reading/" target="_blank" rel="noopener noreferrer">Bio Break</a>** -- Syp is sunsetting Bio Break after 18 years, saying he still loves MMOs but doesn’t want blogging about them to feel like homework.
+- **<a href="https://streetsinturmoil.com/2026/12/02/les-aventures-de-beauchene-capitaine-flibustier-bref-compte-rendu/" target="_blank" rel="noopener noreferrer">Streets &amp; Spores</a>** -- David reads Les aventures de Beauchêne for pirate RPG inspiration, praising its swashbuckling naval action while noting its shaky blend of fact and fiction.
+## Tech
+
+- **<a href="https://bhagpuss.blogspot.com/2026/12/must-be-this-tall-to-ride.html" target="_blank" rel="noopener noreferrer">Inventory Full</a>** -- Bhagpuss untangles a very Blizzard mess where Battle.net treated Gmail and Googlemail as different, leaving him with two World of Warcraft accounts.
