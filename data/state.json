@@ -1,11 +1,11 @@
 {
   "https://anarchaeopteryx.bearblog.dev/feed/": {
     "modified": "Tue, 27 Oct 2026 02:20:06 GMT",
-    "last_ts": 1796533040,
-    "etag": "W/\"8540979e10c8b777eae3bba9830c3285\""
+    "last_ts": 1796616301,
+    "etag": "W/\"6c15057bfcdcdaeb827554df62fee3b2\""
   },
   "https://musingsoverpintsandcoffee.wordpress.com/feed/": {
-    "modified": "Tue, 01 Dec 2026 15:33:48 GMT",
+    "modified": "Tue, 01 Dec 2026 15:20:26 GMT",
     "last_ts": 1796138358
   },
   "https://www.heartlessgamer.com/feeds/posts/default?alt=rss": {
@@ -17,7 +17,7 @@
     "modified": "Wed, 01 Jul 2026 14:59:14 GMT"
   },
   "https://wordsundermyname.wordpress.com/feed/": {
-    "modified": "Thu, 26 Nov 2026 18:38:29 GMT",
+    "modified": "Thu, 26 Nov 2026 18:49:35 GMT",
     "last_ts": 1795718219
   },
   "https://dragonchasers.com/feed/": {
@@ -26,9 +26,9 @@
     "last_ts": 1796237842
   },
   "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss": {
-    "etag": "W/\"43f7de4e31c21e1c4c1b410a75bc4a6df29d921d90c8d9ae399ffc7f5b2a082d\"",
-    "modified": "Sun, 06 Dec 2026 10:45:51 GMT",
-    "last_ts": 1796483157
+    "etag": "W/\"496e7d62b8846137548397f9218cbdf6a05f6e3a14b2ab74ce7bf996865ba86f\"",
+    "modified": "Mon, 07 Dec 2026 09:55:41 GMT",
+    "last_ts": 1796580754
   },
   "https://scopique.com/feed/": {
     "etag": "\"87e4d5ce0c82fa2f8b3ea0f598e0fa39\"",
@@ -44,15 +44,15 @@
     "last_ts": 0
   },
   "https://tagn.wordpress.com/feed/": {
-    "modified": "Sun, 06 Dec 2026 07:21:30 GMT",
-    "last_ts": 1796487308
+    "modified": "Sun, 06 Dec 2026 20:16:23 GMT",
+    "last_ts": 1796573758
   },
   "https://lisettesmxtadventures.wordpress.com/feed/?alt=rss": {
     "modified": "Tue, 30 Sep 2025 12:28:34 GMT",
     "last_ts": 1764349855
   },
   "https://monsterladysdiary.wordpress.com/feed/": {
-    "modified": "Thu, 03 Dec 2026 14:17:55 GMT",
+    "modified": "Thu, 03 Dec 2026 13:08:37 GMT",
     "last_ts": 1796302841
   },
   "https://nkantar.com/blog/feed/": {
@@ -61,7 +61,7 @@
     "last_ts": 1781395200
   },
   "https://frostilyte.ca/feed/": {
-    "modified": "Fri, 04 Dec 2026 18:45:37 GMT",
+    "modified": "Sun, 06 Dec 2026 15:20:56 GMT",
     "last_ts": 1796400039
   },
   "http://scripting.com/rss.html": {
@@ -102,8 +102,8 @@
     "last_ts": 1796300737
   },
   "http://feeds2.feedburner.com/ToboldsBlog": {
-    "modified": "Sat, 5 Dec 2026 22:44:02 GMT",
-    "last_ts": 1796381460
+    "modified": "Mon, 7 Dec 2026 10:44:06 GMT",
+    "last_ts": 1796638700
   },
   "https://cdn.jwz.org/blog/feed/": {
     "modified": "Fri, 04 Dec 2026 22:03:17 GMT",
@@ -114,21 +114,21 @@
     "last_ts": 1796385600
   },
   "https://mailvaltar.wordpress.com/feed/": {
-    "modified": "Sat, 05 Dec 2026 09:31:12 GMT",
+    "modified": "Sat, 05 Dec 2026 09:30:56 GMT",
     "last_ts": 1795537379
   },
   "https://theboardgameschronicle.com/feed/": {
-    "modified": "Fri, 04 Dec 2026 14:00:00 GMT",
-    "last_ts": 1796392800,
-    "etag": "W/\"3447ed7ccfa0e302a7f1f4595c02117f\""
+    "modified": "Sun, 06 Dec 2026 14:00:00 GMT",
+    "last_ts": 1796565600,
+    "etag": "W/\"aa903c512b727a11324e7c4637d47130\""
   },
   "http://scripting.com/rss.xml": {
-    "etag": "\"6a0e0a501dd57393ec1433587bdcb494\"",
-    "modified": "Sat, 05 Dec 2026 20:48:50 GMT",
-    "last_ts": 1796503708
+    "etag": "\"2f9ffc60a8aef278c9a907ba856060eb\"",
+    "modified": "Sun, 06 Dec 2026 20:08:56 GMT",
+    "last_ts": 1796579709
   },
   "https://aywren.com/feed.xml": {
-    "etag": "W/\"6b14b30c-b3d0\"",
+    "etag": "\"6b14b30c-b3d0\"",
     "modified": "Sun, 06 Dec 2026 00:57:48 GMT",
     "last_ts": 1796518646
   },
@@ -154,11 +154,11 @@
     "last_ts": 1763447400
   },
   "https://feeds.feedburner.com/CrazykinuxsMusing": {
-    "modified": "Thu, 3 Dec 2026 03:42:17 GMT",
+    "modified": "Mon, 7 Dec 2026 03:52:09 GMT",
     "last_ts": 1796263625
   },
   "https://indiecator.org/feed/": {
-    "modified": "Thu, 03 Dec 2026 15:20:11 GMT",
+    "modified": "Thu, 03 Dec 2026 15:30:45 GMT",
     "last_ts": 1796311075
   },
   "https://tofutush.github.io/feed.xml": {
@@ -167,7 +167,7 @@
     "last_ts": 1796256000
   },
   "https://wcrobinson.org/feed/": {
-    "modified": "Tue, 01 Dec 2026 18:24:33 GMT",
+    "modified": "Sun, 06 Dec 2026 16:46:31 GMT",
     "last_ts": 1795278374
   },
   "https://feeds.feedburner.com/squarespace/AxkEtpjNxtZ": {
@@ -175,8 +175,8 @@
     "last_ts": 1792158664
   },
   "https://www.timetoloot.com/feed/": {
-    "etag": "\"4c75785715bdf29bda1dc1ba83d6db65\"",
-    "modified": "Sun, 06 Dec 2026 09:14:42 GMT",
+    "etag": "\"91d217a78e430994e682e4512bba12a0\"",
+    "modified": "Mon, 07 Dec 2026 09:39:03 GMT",
     "last_ts": 1776552276
   },
   "https://axxuy.xyz/blog/feed.xml": {
@@ -189,17 +189,17 @@
     "last_ts": 1793168265
   },
   "https://hamatti.org/feed/feed.xml": {
-    "etag": "W/\"b4fcf57e822b8a8995cc32ddc5fc84a3-ssl\"",
-    "last_ts": 1796169600
+    "etag": "W/\"222448a7013d8d8e171f308148a60f3a-ssl\"",
+    "last_ts": 1796515200
   },
   "https://www.ghastlymirror.xyz/rss.xml": {
     "etag": "W/\"34bd4cfeaef6e4144dac9e1f0ca64f89-ssl\"",
     "last_ts": 1794009600
   },
   "http://swtorcommando.blogspot.com/feeds/posts/default?alt=rss": {
-    "etag": "W/\"c61a3662955614b6babf5ef468bb57e62903de6edf3a66f4baef3244cd91ae12\"",
-    "modified": "Sun, 06 Dec 2026 08:18:07 GMT",
-    "last_ts": 1796075640
+    "etag": "W/\"432e5a92ca0fc6e74df039556b9b7d665228a8bda0681959b2c878b28077b59f\"",
+    "modified": "Mon, 07 Dec 2026 10:49:00 GMT",
+    "last_ts": 1796640540
   },
   "https://virtualmoose.org/feed/": {
     "etag": "W/\"d8df1f182dedc7ad0c3706f663a20b94\"",
@@ -217,7 +217,7 @@
     "last_ts": 1785369600
   },
   "https://pixelnomad.ca/feed/": {
-    "modified": "Sat, 05 Dec 2026 10:39:01 GMT",
+    "modified": "Sat, 05 Dec 2026 10:46:10 GMT",
     "last_ts": 1796467075
   },
   "https://westkarana.xyz/rss.xml": {
@@ -226,18 +226,18 @@
     "last_ts": 1761436800
   },
   "https://www.usebox.net/jjm/blog/index.xml": {
-    "etag": "\"6b0afc12-a593\"",
-    "modified": "Sat, 28 Nov 2026 16:06:42 GMT",
+    "etag": "W/\"6b16648b-a593\"",
+    "modified": "Mon, 07 Dec 2026 07:47:23 GMT",
     "last_ts": 1794573038
   },
   "https://kimimithegameeatingshemonster.com/feed/": {
-    "modified": "Fri, 04 Dec 2026 07:00:00 GMT",
-    "last_ts": 1796367600,
-    "etag": "W/\"36ef15743036cb32620b8ca929d86cf0\""
+    "modified": "Mon, 07 Dec 2026 07:00:00 GMT",
+    "last_ts": 1796626800,
+    "etag": "W/\"62a08a7218522c55a89bc6406a6216fc\""
   },
   "https://wowaltaddiction.blogspot.com/feeds/posts/default?alt=rss": {
-    "etag": "W/\"fb08bd4de332e3322e753dde2d6b134721910a47e1ad761585f2edb49cbb77b9\"",
-    "modified": "Thu, 03 Dec 2026 09:58:29 GMT",
+    "etag": "W/\"004f87c6995e6c333cdbb3ef416d147e1719ea34d62a52b90526a14337d19811\"",
+    "modified": "Sun, 06 Dec 2026 21:53:46 GMT",
     "last_ts": 1796227355
   },
   "https://www.positech.co.uk/cliffsblog/feed/": {
@@ -251,16 +251,16 @@
     "last_ts": 1765134763
   },
   "http://www.containsmoderateperil.com/blog?format=rss": {
-    "etag": "W/\"1af21eb65742a07d9d90d7218ab5a4ac\"",
+    "etag": "W/\"9e45e1506b45d2b20410fca4f8d00300\"",
     "last_ts": 1796514176
   },
   "https://warnercrocker.com/feed/": {
-    "modified": "Sun, 06 Dec 2026 12:01:47 GMT",
+    "modified": "Sun, 06 Dec 2026 14:40:56 GMT",
     "last_ts": 1796558376
   },
   "https://lunasgaminglog.com/feed/": {
-    "modified": "Tue, 01 Dec 2026 08:00:00 GMT",
-    "last_ts": 1796112000
+    "modified": "Sun, 06 Dec 2026 15:08:12 GMT",
+    "last_ts": 1796569691
   },
   "https://leekscosycorner.com/feed/": {
     "modified": "Fri, 04 Dec 2026 22:01:16 GMT",
@@ -268,7 +268,7 @@
     "etag": "W/\"58f4111abdf860ba2c9c0fc22cdf9c33\""
   },
   "https://thealmightybacklog.wordpress.com/feed/": {
-    "modified": "Mon, 30 Nov 2026 11:56:16 GMT",
+    "modified": "Mon, 30 Nov 2026 12:03:13 GMT",
     "last_ts": 1796039222
   },
   "https://blog.zarfhome.com/feeds/posts/default.rss": {
@@ -286,7 +286,7 @@
     "last_ts": 1795952040
   },
   "https://quartercircleforward.blog/feed/": {
-    "modified": "Sun, 06 Dec 2026 12:15:31 GMT",
+    "modified": "Sat, 28 Nov 2026 06:39:34 GMT",
     "last_ts": 1779493229
   },
   "https://nicole.express/feed.xml": {
@@ -304,23 +304,23 @@
     "last_ts": 1792749998
   },
   "https://alexiaunplugged.com/feed/": {
-    "modified": "Sat, 05 Dec 2026 19:37:05 GMT",
+    "modified": "Thu, 19 Nov 2026 11:56:05 GMT",
     "last_ts": 1774359763
   },
   "https://margotplays.substack.com/feed": {
-    "etag": "W/\"5b6ec-/lpGNO1yjf6yBv/U45BK/UTA7/M\"",
-    "last_ts": 1796036381
+    "etag": "W/\"5d11f-sQLH06cxpqp2C+iHBPhUZWEDHKY\"",
+    "last_ts": 1796573060
   },
   "https://sweetie.games/feed/": {
-    "modified": "Wed, 02 Dec 2026 17:07:55 GMT",
+    "modified": "Wed, 02 Dec 2026 17:17:55 GMT",
     "last_ts": 1796230800
   },
   "https://goodgamelobby.substack.com/feed": {
-    "etag": "W/\"1a74d4-d1tl1lNoYC1xzAVbknpmVg1Xqqg\"",
+    "etag": "W/\"1a74d4-mqpWSx1GngT2eBoYBDd/Gfi1hR8\"",
     "last_ts": 1796369002
   },
   "https://oyito.substack.com/feed": {
-    "etag": "W/\"cfa1a-EWQllIVV8JVlTBzKQhL9G1pEV6E\"",
+    "etag": "W/\"cfa1a-PhXEObg1K5jNsJKBQGenw//90ck\"",
     "last_ts": 1796025680
   },
   "https://0xsid.com/blog/rss.xml": {
@@ -332,7 +332,7 @@
     "last_ts": 1784239673
   },
   "https://franklantz.substack.com/feed": {
-    "etag": "W/\"a0246-5d0qdYwZ/KD7DtKhGBKTvmfiPfI\"",
+    "etag": "W/\"a0246-Zx8i7q/brd/69prA1J+25c3NXrQ\"",
     "last_ts": 1795252083
   },
   "https://www.leadedsolder.com/feed.xml": {
@@ -350,7 +350,7 @@
     "last_ts": 1796225617
   },
   "https://auricquantastrategies.space/feed/": {
-    "modified": "Tue, 15 Sep 2026 10:52:50 GMT",
+    "modified": "Mon, 07 Dec 2026 11:16:55 GMT",
     "last_ts": 1773333480
   },
   "https://axxuy.com/blog/feed.xml": {
@@ -359,8 +359,8 @@
     "last_ts": 1794787200
   },
   "https://falsemachine.blogspot.com/feeds/posts/default": {
-    "etag": "W/\"d4ff5fd48250c815621b6c41c691c91e3278b97c67a09ee99347b4bf5eb189c3\"",
-    "modified": "Sat, 05 Dec 2026 14:46:21 GMT",
+    "etag": "W/\"4be78c03c2eca5d9629f757535cca2f7767e48d909f78d106b8b58131ddf5821\"",
+    "modified": "Sun, 06 Dec 2026 22:27:20 GMT",
     "last_ts": 1795619694
   },
   "https://blog.kevinbrill.com/feeds/posts/default": {
@@ -369,12 +369,12 @@
     "last_ts": 1783102266
   },
   "https://www.filfre.net/feed/": {
-    "etag": "\"e0696e166823baff50765cf53a4ffa61\"",
-    "modified": "Sat, 05 Dec 2026 18:14:10 GMT",
+    "etag": "\"dfec4626a66446023e955bc0e4c1df6f\"",
+    "modified": "Mon, 07 Dec 2026 07:58:49 GMT",
     "last_ts": 1796403277
   },
   "https://rss.beehiiv.com/feeds/FlxjAIihEr.xml": {
-    "etag": "W/\"cccb5ba43772e6afbb0661b434f969e4\"",
+    "etag": "W/\"3600000bbcc99caa35b70a0f1ed44d05\"",
     "last_ts": 1795787263
   },
   "https://westhorpe.net/feed/": {
@@ -397,7 +397,7 @@
     "last_ts": 1795642980
   },
   "https://whyigame.wordpress.com/feed/": {
-    "modified": "Thu, 12 Nov 2026 04:30:25 GMT",
+    "modified": "Thu, 12 Nov 2026 04:33:28 GMT",
     "last_ts": 1786757973
   },
   "https://sightingames.wordpress.com/feed/": {
@@ -408,8 +408,8 @@
     "last_ts": 1795964105
   },
   "https://lameazoid.com/feed/": {
-    "etag": "\"63a378-661ebce9e310c-gzip\"",
-    "modified": "Sun, 06 Dec 2026 00:01:11 GMT",
+    "etag": "\"63a378-661fffa23de12-gzip\"",
+    "modified": "Mon, 07 Dec 2026 00:05:01 GMT",
     "last_ts": 1796513400
   },
   "https://welshtroll.co.uk/feed/": {
@@ -417,24 +417,24 @@
     "last_ts": 1792841420
   },
   "https://thinkroot.xyz/feed": {
-    "etag": "\"61a8348a63835ca7e769e67de993d065\"",
-    "modified": "Sun, 06 Dec 2026 07:05:12 GMT",
+    "etag": "\"89b980c351f0e62b2df174393b2a633f\"",
+    "modified": "Mon, 07 Dec 2026 06:19:32 GMT",
     "last_ts": 1796551200
   },
   "https://joelchrono.xyz/feed.xml": {
-    "etag": "W/\"92e57df37524a63f2fb9f44d6ebcac5a\"",
+    "etag": "\"92e57df37524a63f2fb9f44d6ebcac5a\"",
     "modified": "Sun, 06 Dec 2026 02:55:07 GMT",
     "last_ts": 1796400900
   },
   "https://blog.gridranger.dev/feeds/all.atom.xml": {
-    "etag": "\"ebf8d95298144a70ea6f5dfcf8f9431de76eb6b5bfe02cb9264acc1b5626809f\"",
-    "modified": "Sat, 05 Dec 2026 21:41:06 GMT",
+    "etag": "\"a0484808cd4a962931db797eb61bee328fcfe719cc4b82c3fde815e090889898\"",
+    "modified": "Sun, 06 Dec 2026 16:14:20 GMT",
     "last_ts": 1788809700
   },
   "https://thetangent.space/feed.xml": {
-    "etag": "\"6ae90b03-ecb7\"",
-    "modified": "Mon, 02 Nov 2026 22:13:23 GMT",
-    "last_ts": 1793657569
+    "etag": "W/\"6b1583a8-f851\"",
+    "modified": "Sun, 06 Dec 2026 15:47:52 GMT",
+    "last_ts": 1796571997
   },
   "https://aneeshsathe.com/index.xml": {
     "etag": "W/\"d57479ecb5fb067100aa351524050c0b\"",
@@ -445,7 +445,7 @@
     "last_ts": 1785894752
   },
   "https://wolfyseyes.wordpress.com/feed/": {
-    "modified": "Sat, 26 Sep 2026 04:12:29 GMT",
+    "modified": "Tue, 11 Aug 2026 11:05:27 GMT",
     "last_ts": 1786384992
   },
   "https://wakupanbouquet.hatenablog.com/feed": {
