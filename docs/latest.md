@@ -1,20 +1,22 @@
-# Daily Blogroll: 2026-12-09
+# Daily Blogroll: 2026-12-10
 
 ## Gaming
 
-- **<a href="https://tagn.wordpress.com/2026/12/08/the-winter-nexus-2026-arrives-in-eve-online/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm rounds up EVE Online’s Winter Nexus: volatile ice storms, travel filaments, event rewards, big login skill points, Twitch drops, and the usual sales push.
-- **<a href="https://thealmightybacklog.wordpress.com/2026/12/08/duck-detective-the-secret-salami/" target="_blank" rel="noopener noreferrer">The Almighty Backlog</a>** -- Ellie dives into Duck Detective’s goofy noir setup, where Eugene McQuacklin’s stolen-lunch case at BearBus quickly turns weirder than it first looks.
-- **<a href="https://anarchaeopteryx.bearblog.dev/2026-12-08-smtvv/" target="_blank" rel="noopener noreferrer">An Archaeopteryx</a>** -- Anarchae’s latest SMT V: Vengeance session packs in side quests, Egyptian gods, Mastema’s meddling, and a welcome breather with those Shinjuku themes.
-- **<a href="https://bhagpuss.blogspot.com/2026/12/may-not-contain-spoilers.html" target="_blank" rel="noopener noreferrer">Inventory Full</a>** -- Bhagpuss spots Level-5 trying to ban Professor Layton spoilers past Chapter 1, and yeah, that sounds about as enforceable as you’d expect.
-- **<a href="https://margotplays.substack.com/p/lists-games-for-when-your-mind-is" target="_blank" rel="noopener noreferrer">Margot Plays</a>** -- Margot shares her go-to stress games, leaning on low-brainpower comforts like BALL x PIT, Vampire Survivors, and other cozy roguelite picks.
-## Tech
-
-- **<a href="https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html" target="_blank" rel="noopener noreferrer">Leaded Solder</a>** -- Mike tracks down a tiny but brutal Sord M5 cartridge bug, discovering ROM1—not ROM0—was the key to getting 16K games working.
-- **<a href="https://warnercrocker.com/2026/12/08/musing-amusements-and-endless-circles/" target="_blank" rel="noopener noreferrer">Life on the Wicked Stage</a>** -- Warner isn’t buying Meta’s Muse or the next-smartphone fantasy, seeing wearables and AI gadgets mostly as faster routes to spam, surveillance, and hassle.
-- **<a href="http://scripting.com/2026/12/08.html#a015825" target="_blank" rel="noopener noreferrer">Scripting News</a>** -- Dave Winer revisits the old Edit This Page breakthrough while preparing to move Scripting News rather than rebuild it around Google’s demands.
-- **<a href="http://tobolds.blogspot.com/2026/12/a-better-understanding-of-large.html" target="_blank" rel="noopener noreferrer">Tobold&#x27;s Blog</a>** -- Tobold links ChatGPT’s style to its human trainers and follows that into vectors, convergence, and the Platonic Representation Hypothesis.
-- **<a href="https://scopique.com/2026/12/08/its-a-process-designing-lights/" target="_blank" rel="noopener noreferrer">Scopique</a>** -- Scopique iterates on 3D-printed dashboard lights, weighing magnets versus slots and realizing the next redesign probably needs a recessed mount.
+- **<a href="https://tagn.wordpress.com/2026/12/09/everquest-legends-rulers-of-kunark-expansion-has-arrived/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm says EverQuest Legends’ Rulers of Kunark remixes classic Kunark with a rebuilt empire, new raids, level 55, and a reincarnation system.
+- **<a href="https://www.ghastlymirror.xyz/blog/my-first-week-playing-wow-forever/" target="_blank" rel="noopener noreferrer">The Ghastly Mirror</a>** -- Ghastly’s first WOW Forever week is equal parts undead paladin hype and launch-day chaos, with packed starting zones, queues, layering weirdness, and mob competition.
+- **<a href="https://retroxp.beehiiv.com/p/guest-feature-tetris-attack-panel-de-pon" target="_blank" rel="noopener noreferrer">Retro XP</a>** -- Bee Wertheimer makes a strong case that Tetris Attack, aka Panel de Pon/Puzzle League, is the greatest match-3 ever, cute story mode and all.
+- **<a href="http://www.crazykinux.ca/2026/12/the-wormhole-diaries-my-first-evening.html" target="_blank" rel="noopener noreferrer">CrazyKinux&#x27;s Musings</a>** -- CrazyKinux finally gets EVE Online wormhole scanning to click in a Buzzard, with a few useful lessons and one very quick retreat.
+- **<a href="https://lameazoid.com/posts/review-dungeons-and-dragons-eric-the-cavalier/" target="_blank" rel="noopener noreferrer">Lameazoid</a>** -- Ramen Junkie finds Eric the Cavalier a decent Dungeons & Dragons figure with a fun smug face, but awkward balance and posing hold him back.
+- **<a href="https://theboardgameschronicle.com/2026/12/09/interview-with-srdjan-jovanovski-designer-of-dust-in-the-wind-by-phalanx-now-on-gamefound/" target="_blank" rel="noopener noreferrer">The Boardgames Chronicle</a>** -- The Chronicler chats with Srdjan Jovanovski about Dust in the Wind, a PHALANX co-op narrative western, plus his many hats as designer and writer.
+- **<a href="https://hamatti.org/posts/the-one-rule-in-magic-that-makes-me-feel-like-a-schoolyard-bully/" target="_blank" rel="noopener noreferrer">Hamatti</a>** -- Juhis breaks down Magic: The Gathering’s missing-blocker rule, the weird combat corner case where removing a blocker still prevents damage.
 ## General
 
-- **<a href="https://musingsoverpintsandcoffee.wordpress.com/2026/12/08/the-phone-is-an-easy-villain/" target="_blank" rel="noopener noreferrer">Musing over Pints and Coffee</a>** -- Joar buys the attention-span crisis but argues smartphones aren’t the whole culprit; institutions stopped demanding the kind of deep reading the skill needs.
-- **<a href="https://aywren.com/2026/12/08/on-the-first-day-of-giftmas" target="_blank" rel="noopener noreferrer">Aywren&#x27;s Nook</a>** -- Aywren kicks off Giftmas with a tiny XTEINK X3 e-reader, loving its offline simplicity and already eyeing Crosspoint Reader OS tweaks.
+- **<a href="https://westhorpe.net/2026/12/what-does-ai-think-about-how-our-institutions-treat-private-citizens/" target="_blank" rel="noopener noreferrer">Westhorpe.net</a>** -- Mat follows his private parking saga with Claude-assisted commentary on APCOA, bureaucracy, and how ordinary people get ground down by broken systems.
+- **<a href="https://joelchrono.xyz/blog/hectic-workday-chill-evening/" target="_blank" rel="noopener noreferrer">JoelChrono</a>** -- Joel survives a brutal workday, reflects on process failures, then unwinds with Cyberpunk 2077 for Switch 2 and some low-key home time.
+- **<a href="https://www.containsmoderateperil.com/blog/2026/12/8/bloodline-1979" target="_blank" rel="noopener noreferrer">Contains Moderate Peril</a>** -- Roger digs into Bloodline’s messy production history, arguing the starry 1979 thriller’s confusion and plot holes scream last-minute re-edit panic.
+## Writing
+
+- **<a href="https://monsterladysdiary.wordpress.com/2026/12/09/promised-to-the-crown-building-life-in-a-new-world/" target="_blank" rel="noopener noreferrer">Monsterlady&#x27;s Diary</a>** -- Emily enjoyed this New France historical novel for its three women leads, colony-building struggles, and Canadian history angle, even if one romance fades.
+## Tech
+
+- **<a href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html" target="_blank" rel="noopener noreferrer">Schneier on Security</a>** -- Bruce Schneier flags Character.ai’s bid to sell millions of chat transcripts in bankruptcy, with state attorneys general suing to stop it.

@@ -1,14 +1,14 @@
 First pass: checking feeds for recent activity...
 Checked Chasing Dings!: recent_activity=False
 Checked An Archaeopteryx: recent_activity=True
-Checked Musing over Pints and Coffee: recent_activity=True
+Checked Musing over Pints and Coffee: recent_activity=False
 Checked MMO Casual: recent_activity=False
 Checked Heartless Gamer: recent_activity=False
 Checked Tales of the Aggronaut: recent_activity=False
 Checked Words Under My Name: recent_activity=False
 Checked Dragonchasers: recent_activity=False
 Checked Inventory Full: recent_activity=True
-Checked Scopique: recent_activity=True
+Checked Scopique: recent_activity=False
 Checked The Friendly Necromancer: recent_activity=False
 Checked The Ancient Gaming Noob: recent_activity=True
 Checked Lisette's Mxtadventures: recent_activity=False
@@ -21,16 +21,16 @@ Checked Coding Horror: recent_activity=False
 Checked Schneier on Security: recent_activity=True
 Checked Ongoing: recent_activity=False
 Checked Jamie Zawinski's Blog: recent_activity=True
-Checked Tobold's Blog: recent_activity=False
-Checked Contains Moderate Peril: recent_activity=True
+Checked Tobold's Blog: recent_activity=True
+Checked Contains Moderate Peril: recent_activity=False
 Checked Bio Break: recent_activity=False
 Checked In An Age: recent_activity=False
 Checked A Pixel Nomad: recent_activity=False
 Checked Aywren's Nook: recent_activity=True
-Checked The Boardgames Chronicle: recent_activity=False
+Checked The Boardgames Chronicle: recent_activity=True
 Checked Mailvaltar: recent_activity=False
 Checked Smith Talks Tech: recent_activity=False
-Checked CrazyKinux's Musings: recent_activity=False
+Checked CrazyKinux's Musings: recent_activity=True
 Checked Tofutush's Blog: recent_activity=False
 Checked Indiecator: recent_activity=False
 Checked Ready Pixel One: recent_activity=False
@@ -47,9 +47,9 @@ Checked Kimimi the Game Eating She-Monster: recent_activity=False
 Checked Cliffski's Blog: recent_activity=False
 Checked Life on the Wicked Stage: recent_activity=True
 Checked Luna's Gaming Log: recent_activity=False
-Checked Leeks Cosy Corner: recent_activity=False
+Checked Leeks Cosy Corner: recent_activity=True
 Checked Zarf Updates: recent_activity=False
-Checked The Almighty Backlog: recent_activity=True
+Checked The Almighty Backlog: recent_activity=False
 Checked READ ONLY MEMO: recent_activity=False
 Checked nicole express: recent_activity=False
 Checked Quarter Circle Forward: recent_activity=False
@@ -68,18 +68,18 @@ Checked Auric Quanta Strategies: recent_activity=False
 Checked False Machine: recent_activity=False
 Checked Full Time Casual: recent_activity=False
 Checked The Digital Antiquarian: recent_activity=False
-Checked Retro XP: recent_activity=False
-Checked Westhorpe.net: recent_activity=False
+Checked Retro XP: recent_activity=True
+Checked Westhorpe.net: recent_activity=True
 Checked Streets & Spores: recent_activity=False
 Checked Scarybooster: recent_activity=False
-Checked Jeff Geerling: recent_activity=False
+Checked Jeff Geerling: recent_activity=True
 Checked Why I Game: recent_activity=False
 Checked Sight-In Games: recent_activity=False
 Checked Owlblog: recent_activity=False
-Checked Lameazoid: recent_activity=False
+Checked Lameazoid: recent_activity=True
 Checked Point, Click, Repeat: recent_activity=False
-Checked ThinkRoot: recent_activity=False
-Checked JoelChrono: recent_activity=False
+Checked ThinkRoot: recent_activity=True
+Checked JoelChrono: recent_activity=True
 Checked GridRanger: recent_activity=False
 Checked theTangentSpace: recent_activity=False
 Checked Many Welps: recent_activity=False
@@ -92,15 +92,26 @@ Required feeds (always first): ['Chasing Dings!', 'The Ancient Gaming Noob', 'We
 Other feeds to be sorted by selection history: ['An Archaeopteryx', 'Musing over Pints and Coffee', 'MMO Casual', 'Heartless Gamer', 'Tales of the Aggronaut', 'Words Under My Name', 'Dragonchasers', 'Inventory Full', 'Scopique', 'The Friendly Necromancer', "Lisette's Mxtadventures", "Monsterlady's Diary", 'Nik Kantar', 'The Ghastly Mirror', 'Frostilyte Writes', 'Scripting News', 'Coding Horror', 'Schneier on Security', 'Ongoing', "Jamie Zawinski's Blog", "Tobold's Blog", 'Contains Moderate Peril', 'Bio Break', 'In An Age', 'A Pixel Nomad', "Aywren's Nook", 'The Boardgames Chronicle', 'Mailvaltar', 'Smith Talks Tech', "CrazyKinux's Musings", "Tofutush's Blog", 'Indiecator', 'Ready Pixel One', 'WCRobinson', 'Time to Loot', 'Axxuy', 'Hamatti', 'Going Commando', 'Priest with a Cause', 'Grumpy Gamer', 'usebox.net', 'Kimimi the Game Eating She-Monster', "Cliffski's Blog", 'Life on the Wicked Stage', "Luna's Gaming Log", 'Leeks Cosy Corner', 'Zarf Updates', 'The Almighty Backlog', 'READ ONLY MEMO', 'nicole express', 'Quarter Circle Forward', 'Buried Treasure', 'Margot Plays', 'Sweetie Games', 'Good Game Lobby', 'Alexia Unplugged', "Oya's Game Hub", "Sid's Blog", "Tom's Gaming Vault", 'Donkeyspace', 'Leaded Solder', 'Endgame Viable', 'Auric Quanta Strategies', 'False Machine', 'Full Time Casual', 'The Digital Antiquarian', 'Retro XP', 'Westhorpe.net', 'Streets & Spores', 'Scarybooster', 'Jeff Geerling', 'Why I Game', 'Sight-In Games', 'Owlblog', 'Lameazoid', 'Point, Click, Repeat', 'ThinkRoot', 'JoelChrono', 'GridRanger', 'theTangentSpace', 'Many Welps', "Through Wolfy's Eyes", 'Casual Aggro', "I Can't Think of a Name for this Website", 'Aging Gamer', 'Nerd Girl Thoughts']
 Feed selection priority order (other feeds):
   Lisette's Mxtadventures: Never selected
-  Auric Quanta Strategies: 271 days since last selection
-  Alexia Unplugged: 259 days since last selection
-  Time to Loot: 234 days since last selection
-  Quarter Circle Forward: 200 days since last selection
-  Nik Kantar: 177 days since last selection
-  Tales of the Aggronaut: 160 days since last selection
-  Full Time Casual: 158 days since last selection
-  Tom's Gaming Vault: 145 days since last selection
-  Scarybooster: 143 days since last selection
+  Auric Quanta Strategies: 272 days since last selection
+  Alexia Unplugged: 260 days since last selection
+  Time to Loot: 235 days since last selection
+  Quarter Circle Forward: 201 days since last selection
+  Nik Kantar: 178 days since last selection
+  Tales of the Aggronaut: 161 days since last selection
+  Full Time Casual: 159 days since last selection
+  Tom's Gaming Vault: 146 days since last selection
+  Scarybooster: 144 days since last selection
+
+Processing feed: The Ancient Gaming Noob https://tagn.wordpress.com/feed/
+Picking entry: The EverQuest Legends Rulers of Kunark Expansion has Arrived https://tagn.wordpress.com/2026/12/09/everquest-legends-rulers-of-kunark-expansion-has-arrived/
+Fetching readable content for URL: https://tagn.wordpress.com/2026/12/09/everquest-legends-rulers-of-kunark-expansion-has-arrived/
+Fetched article length: 5718 characters
+Picked item: The EverQuest Legends Rulers of Kunark Expansion has Arrived from The Ancient Gaming Noob
+Feed cap reached, stopping.
+Updated selection tracking for The Ancient Gaming Noob
+
+Processing feed: West Karana https://westkarana.blog/feed/
+No new entries.
 
 Processing feed: Chasing Dings! https://chasingdings.com/feed/
 Skipping entry older than last_ts: https://chasingdings.com/2026/11/19/final-fantasy-resonance-more-exvius-than-brave/
@@ -113,17 +124,6 @@ Skipping entry older than last_ts: https://chasingdings.com/2026/10/29/malifaux-
 Skipping entry older than last_ts: https://chasingdings.com/2026/10/27/willy-and-charlie-solitaire/
 Skipping entry older than last_ts: https://chasingdings.com/2026/10/25/everquest-legends-cant-a-guy-just-raise-a-family-in-peace/
 Skipping entry older than last_ts: https://chasingdings.com/2026/10/20/frosthaven-scenario-116-caravan-guards/
-
-Processing feed: West Karana https://westkarana.blog/feed/
-No new entries.
-
-Processing feed: The Ancient Gaming Noob https://tagn.wordpress.com/feed/
-Picking entry: The Winter Nexus 2026 Arrives in EVE Online https://tagn.wordpress.com/2026/12/08/the-winter-nexus-2026-arrives-in-eve-online/
-Fetching readable content for URL: https://tagn.wordpress.com/2026/12/08/the-winter-nexus-2026-arrives-in-eve-online/
-Fetched article length: 2559 characters
-Picked item: The Winter Nexus 2026 Arrives in EVE Online from The Ancient Gaming Noob
-Feed cap reached, stopping.
-Updated selection tracking for The Ancient Gaming Noob
 
 Processing feed: Lisette's Mxtadventures https://lisettesmxtadventures.wordpress.com/feed/?alt=rss
 No new entries.
@@ -610,22 +610,18 @@ Processing feed: Sid's Blog https://0xsid.com/blog/rss.xml
 No new entries.
 
 Processing feed: Jamie Zawinski's Blog https://cdn.jwz.org/blog/feed/
-Picking entry: "Let's AI" https://www.jwz.org/blog/2026/12/lets-ai/
-Fetching readable content for URL: https://www.jwz.org/blog/2026/12/lets-ai/
-HTTP error processing entry: 403 Client Error: Forbidden for url: https://www.jwz.org/blog/2026/12/lets-ai/
-Picking entry: Today's cursed phrase: "legislative software". https://www.jwz.org/blog/2026/12/todays-cursed-phrase-legislative-software/
-Fetching readable content for URL: https://www.jwz.org/blog/2026/12/todays-cursed-phrase-legislative-software/
-HTTP error processing entry: 403 Client Error: Forbidden for url: https://www.jwz.org/blog/2026/12/todays-cursed-phrase-legislative-software/
-Picking entry: Fuckin'... https://www.jwz.org/blog/2026/12/fuckin/
-Fetching readable content for URL: https://www.jwz.org/blog/2026/12/fuckin/
-HTTP error processing entry: 403 Client Error: Forbidden for url: https://www.jwz.org/blog/2026/12/fuckin/
+Picking entry: Today in paperclip maximizers https://www.jwz.org/blog/2026/12/today-in-paperclip-maximizers/
+Fetching readable content for URL: https://www.jwz.org/blog/2026/12/today-in-paperclip-maximizers/
+HTTP error processing entry: 403 Client Error: Forbidden for url: https://www.jwz.org/blog/2026/12/today-in-paperclip-maximizers/
+Skipping already seen entry: https://www.jwz.org/blog/2026/12/lets-ai/
+Skipping already seen entry: https://www.jwz.org/blog/2026/12/todays-cursed-phrase-legislative-software/
+Skipping already seen entry: https://www.jwz.org/blog/2026/12/fuckin/
 Skipping already seen entry: https://www.jwz.org/blog/2026/12/cursed-headline-of-the-week/
 Skipping already seen entry: https://www.jwz.org/blog/2026/12/worlds-most-expensive-dick-joke/
 Skipping already seen entry: https://www.jwz.org/blog/2026/11/today-in-using-ritual-magic-to-trap-self-driving-cars/
 Skipping already seen entry: https://www.jwz.org/blog/2026/11/screen-saver-ipc/
 Skipping already seen entry: https://www.jwz.org/blog/2026/11/gavin-newsom-spends-thanksgiving-volunteering-at-homeless-encampment-sweep/
 Skipping already seen entry: https://www.jwz.org/blog/2026/11/a-rare-story-about-nyt-behaving-ethically/
-Skipping already seen entry: https://www.jwz.org/blog/2026/11/the-hidden-narrative-of-map-copyright/
 
 Processing feed: Ready Pixel One https://feeds.feedburner.com/squarespace/AxkEtpjNxtZ
 Skipping entry older than last_ts: https://www.readypixelone.com/blog/aion-2-scratchin-an-itch
@@ -675,21 +671,18 @@ Skipping entry older than last_ts: https://blog.codinghorror.com/building-a-pc-p
 Skipping entry older than last_ts: https://blog.codinghorror.com/the-rise-of-the-electric-scooter/
 
 Processing feed: The Ghastly Mirror https://www.ghastlymirror.xyz/rss.xml
-No new entries.
+Picking entry: My First week Playing WOW Forever https://www.ghastlymirror.xyz/blog/my-first-week-playing-wow-forever/
+Fetching readable content for URL: https://www.ghastlymirror.xyz/blog/my-first-week-playing-wow-forever/
+Fetched article length: 14492 characters
+Picked item: My First week Playing WOW Forever from The Ghastly Mirror
+Feed cap reached, stopping.
+Updated selection tracking for The Ghastly Mirror
 
 Processing feed: usebox.net https://www.usebox.net/jjm/blog/index.xml
 No new entries.
 
 Processing feed: Axxuy https://axxuy.com/blog/feed.xml
 No new entries.
-
-Processing feed: Leaded Solder https://www.leadedsolder.com/feed.xml
-Picking entry: Live by the Sord… https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html
-Fetching readable content for URL: https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html
-Fetched article length: 9925 characters
-Picked item: Live by the Sord… from Leaded Solder
-Feed cap reached, stopping.
-Updated selection tracking for Leaded Solder
 
 Processing feed: Donkeyspace https://franklantz.substack.com/feed
 Skipping entry older than last_ts: https://franklantz.substack.com/p/life-after-games
@@ -780,26 +773,12 @@ Skipping entry older than last_ts: https://wordsundermyname.wordpress.com/2026/0
 Skipping entry older than last_ts: https://wordsundermyname.wordpress.com/2026/08/25/blaugust2026-day-25-help-me-help-you/
 
 Processing feed: Retro XP https://rss.beehiiv.com/feeds/FlxjAIihEr.xml
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/20-years-of-the-wii-opoona
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/20-years-of-the-wii-madworld
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/20-years-of-the-wii-wario-land-shake-it
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/20-years-of-the-wii-orbient
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/20-years-of-the-wii-boom-blox-bash-party
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/20-years-of-the-wii-zack-wiki-quest-for-barbaros-treasure
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/20-years-of-the-nintendo-wii
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/celebrating-20-years-of-the-wii
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/past-meets-present-the-ninja-saviors-return-of-the-warriors
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/guest-feature-7th-legion
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/past-meets-present-slap-fight
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/it-s-new-to-me-chew-man-fu
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/retro-spotlight-boxyboy-aka-sokoban-world
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/retro-spotlight-might-magic-clash-of-heroes
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/guest-feature-james-bond-007-everything-or-nothing
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/retro-spotlight-alien-syndrome
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/past-meets-present-chibi-robo-plug-into-adventure
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/re-release-this-b-o-b
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/it-s-new-to-me-battle-pinball
-Skipping entry older than last_ts: https://retroxp.beehiiv.com/p/past-meets-present-assault-suit-leynos
+Picking entry: Guest Feature: Tetris Attack/Panel de Pon https://retroxp.beehiiv.com/p/guest-feature-tetris-attack-panel-de-pon
+Fetching readable content for URL: https://retroxp.beehiiv.com/p/guest-feature-tetris-attack-panel-de-pon
+Fetched article length: 18644 characters
+Picked item: Guest Feature: Tetris Attack/Panel de Pon from Retro XP
+Feed cap reached, stopping.
+Updated selection tracking for Retro XP
 
 Processing feed: The Friendly Necromancer https://thefriendlynecromancer.blogspot.com/feeds/posts/default?alt=rss
 Skipping entry older than last_ts: https://thefriendlynecromancer.blogspot.com/2026/11/pokemon-violet-area-zero-vs-utah-mammoth.html
@@ -829,29 +808,7 @@ Skipping entry older than last_ts: https://thefriendlynecromancer.blogspot.com/2
 Skipping entry older than last_ts: https://thefriendlynecromancer.blogspot.com/2026/08/hunting-dragons-surviving-covid.html
 
 Processing feed: READ ONLY MEMO https://readonlymemo.com/rss/
-Skipping entry older than last_ts: https://readonlymemo.com/white-knight-chronicles-2-online-servers-mermanoid-translation-interview/
-Skipping entry older than last_ts: https://readonlymemo.com/ocarina-of-time-recomp-hookshot-vibe-coding/
-Skipping entry older than last_ts: https://readonlymemo.com/legend-of-xanadu-pc-engine-fan-translation-interview-making-of/
-Skipping entry older than last_ts: https://readonlymemo.com/f-zero-gx-cheat-code-ghidra-reverse-engineer/
-Skipping entry older than last_ts: https://readonlymemo.com/ps5-emulation-ai-turbocharge/
-Skipping entry older than last_ts: https://readonlymemo.com/micro-rom-some-of-the-september-news-thats-fit-to-print/
-Skipping entry older than last_ts: https://readonlymemo.com/reblue-recompilation-blue-dragon-technical-interview/
-Skipping entry older than last_ts: https://readonlymemo.com/pcsx2-stuntman-fork-interview-dirge-of-cerberus-translation/
-Skipping entry older than last_ts: https://readonlymemo.com/the-mister-console-mode-is-finally-here-and-its-every-bit-the-ui-i-hoped-it-would-be/
-Skipping entry older than last_ts: https://readonlymemo.com/get-ready-for-playstation-5-emulation/
-Skipping entry older than last_ts: https://readonlymemo.com/ps1-recompiled-progress-recompone-pixygarden-interview/
-Skipping entry older than last_ts: https://readonlymemo.com/warp-point-announcement-gaming-webring/
-Skipping entry older than last_ts: https://readonlymemo.com/namco-system-246-pcsx2x6-emulation/
-Skipping entry older than last_ts: https://readonlymemo.com/kowloons-gate-fan-translation-interview/
-Skipping entry older than last_ts: https://readonlymemo.com/ayn-thor-owners-rejoice-wii-u-emulation-on-android-is-nigh/
-
-Processing feed: The Almighty Backlog https://thealmightybacklog.wordpress.com/feed/
-Picking entry: Duck Detective: The Secret Salami https://thealmightybacklog.wordpress.com/2026/12/08/duck-detective-the-secret-salami/
-Fetching readable content for URL: https://thealmightybacklog.wordpress.com/2026/12/08/duck-detective-the-secret-salami/
-Fetched article length: 8071 characters
-Picked item: Duck Detective: The Secret Salami from The Almighty Backlog
-Feed cap reached, stopping.
-Updated selection tracking for The Almighty Backlog
+No new entries.
 
 Processing feed: nicole express https://nicole.express/feed.xml
 No new entries.
@@ -902,16 +859,32 @@ Skipping entry older than last_ts: http://www.heartlessgamer.com/2026/11/vikings
 Skipping entry older than last_ts: http://www.heartlessgamer.com/2026/11/archeage-chronicles-early-access-day-1.html
 Skipping entry older than last_ts: http://www.heartlessgamer.com/2026/11/packers-beat-patriots.html
 
-Processing feed: Musing over Pints and Coffee https://musingsoverpintsandcoffee.wordpress.com/feed/
-Picking entry: The Phone Is An Easy Villain https://musingsoverpintsandcoffee.wordpress.com/2026/12/08/the-phone-is-an-easy-villain/
-Fetching readable content for URL: https://musingsoverpintsandcoffee.wordpress.com/2026/12/08/the-phone-is-an-easy-villain/
-Fetched article length: 8819 characters
-Picked item: The Phone Is An Easy Villain from Musing over Pints and Coffee
-Feed cap reached, stopping.
-Updated selection tracking for Musing over Pints and Coffee
-
 Processing feed: Priest with a Cause https://priestwithacause.blogspot.com/feeds/posts/default?alt=rss
-No new entries.
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/11/battle-of-alts.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/11/forever-brings-all-players-to-yard.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/11/some-paladin-adventures.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/11/when-they-go-high-i-go-wide.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/11/forever-visiting-neighbours.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/11/forever-starts-today.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/11/pre-forever-retail-roundup.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/11/can-modern-wows-levelling-be-fixed.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/10/my-3-biggest-concerns-for-wow-forever.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/10/why-are-players-so-mad-at-wows-story.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/10/midnight-on-foot.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/10/waiting-for-forever.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/10/three-worlds-of-warcraft.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/10/first-and-last-names-in-wow-forever.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/09/one-more-for-sausages.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/09/my-forever-social-conundrum.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/09/meme-monday-wow-forever-memes.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/09/taking-peek-at-forever-beta.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/09/why-wow-forever-let-me-explain.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/09/skyborne-are-fine.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/09/classic-is-real-warcraft-forever.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/09/final-pre-blizzcon-thoughts.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/08/hope-you-like-snakes.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/08/a-second-look-at-housing.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/08/checking-in-on-hardcore.html
 
 Processing feed: MMO Casual https://wowaltaddiction.blogspot.com/feeds/posts/default?alt=rss
 No new entries.
@@ -947,34 +920,20 @@ Processing feed: Endgame Viable https://endgameviable.com/index.xml
 No new entries.
 
 Processing feed: Westhorpe.net https://westhorpe.net/feed/
-No new entries.
+Picking entry: What Does AI Think About How Our Institutions Treat Private Citizens? https://westhorpe.net/2026/12/what-does-ai-think-about-how-our-institutions-treat-private-citizens/
+Fetching readable content for URL: https://westhorpe.net/2026/12/what-does-ai-think-about-how-our-institutions-treat-private-citizens/
+Fetched article length: 7515 characters
+Picked item: What Does AI Think About How Our Institutions Treat Private Citizens? from Westhorpe.net
+Feed cap reached, stopping.
+Updated selection tracking for Westhorpe.net
 
 Processing feed: CrazyKinux's Musings https://feeds.feedburner.com/CrazykinuxsMusing
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/12/fenris-creations-seven-months-of.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/12/the-safe-spot-episode-21-keacte-fun-inc.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/11/the-electric-state-nostalgia-for-world.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/11/nuremberg-1561-when-historical-mystery.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/11/the-safe-spot-episode-20-macgybo-and.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/11/blade-runner-2099s-final-trailer-looks.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/11/the-safe-spot-episode-19-wormholes-more.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/10/the-safe-spot-episode-18-bluedagger.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/10/prime-videos-blade-runner-2099-looks.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/10/the-safe-spot-episode-17-multi-boxing.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/10/the-caldari-navy-hookbill-choosing.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/10/neuromancers-trailer-gets-right-feel.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/09/dune-part-three-trailer-hero-and-poison.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/09/skill-points-sp-in-eve-online-whats.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/09/the-safe-spot-episode-guide-all.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/09/what-does-leader-of-eves-largest.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/09/millions-of-assets-later-im-finely-done.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/09/book-review-crawlspace-slow-burn.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/09/the-safe-spot-16-rixx-javixs-18-years.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/09/if-we-had-six-months-to-make-eve-online.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/09/is-eve-online-still-worth-playing-in.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/09/the-safe-spot-episode-15-mike-azariah.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/09/learning-how-to-haul-safely-in-eve.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/08/coriolis-great-dark-we-came-to-explore.html
-Skipping entry older than last_ts: http://www.crazykinux.ca/2026/08/the-safe-spot-episode-14-ai-debate.html
+Picking entry: The wormhole diaries: my first evening scanning in J-Space http://www.crazykinux.ca/2026/12/the-wormhole-diaries-my-first-evening.html
+Fetching readable content for URL: http://www.crazykinux.ca/2026/12/the-wormhole-diaries-my-first-evening.html
+Fetched article length: 6016 characters
+Picked item: The wormhole diaries: my first evening scanning in J-Space from CrazyKinux's Musings
+Feed cap reached, stopping.
+Updated selection tracking for CrazyKinux's Musings
 
 Processing feed: Tofutush's Blog https://tofutush.github.io/feed.xml
 Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-12-03.html
@@ -1100,22 +1059,6 @@ Skipping entry older than last_ts: https://sightingames.wordpress.com/2026/09/22
 Skipping entry older than last_ts: https://sightingames.wordpress.com/2026/09/17/bill-skarsgard-revealed-as-hideo-kojimas-new-it-boy-for-upcoming-action-espionage-game-physint/
 Skipping entry older than last_ts: https://sightingames.wordpress.com/2026/09/10/review-mio-memories-in-orbit/
 
-Processing feed: Aywren's Nook https://aywren.com/feed.xml
-Picking entry: On the First Day of Giftmas https://aywren.com/2026/12/08/on-the-first-day-of-giftmas
-Fetching readable content for URL: https://aywren.com/2026/12/08/on-the-first-day-of-giftmas
-Fetched article length: 3620 characters
-Picked item: On the First Day of Giftmas from Aywren's Nook
-Feed cap reached, stopping.
-Updated selection tracking for Aywren's Nook
-
-Processing feed: Life on the Wicked Stage https://warnercrocker.com/feed/
-Picking entry: Musing Amusements and Endless Circles https://warnercrocker.com/2026/12/08/musing-amusements-and-endless-circles/
-Fetching readable content for URL: https://warnercrocker.com/2026/12/08/musing-amusements-and-endless-circles/
-Fetched article length: 4560 characters
-Picked item: Musing Amusements and Endless Circles from Life on the Wicked Stage
-Feed cap reached, stopping.
-Updated selection tracking for Life on the Wicked Stage
-
 Processing feed: Zarf Updates https://blog.zarfhome.com/feeds/posts/default.rss
 No new entries.
 
@@ -1154,810 +1097,36 @@ Skipping entry older than last_ts: https://streetsinturmoil.com/2026/10/09/gates
 Skipping entry older than last_ts: https://streetsinturmoil.com/2026/10/02/the-gates-of-power-sword-dragon-session-33/
 
 Processing feed: Lameazoid https://lameazoid.com/feed/
-Skipping entry older than last_ts: https://lameazoid.com/posts/weekly-wrap-up-2026-12-05/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-dungeons-and-dragons-sheila-the-thief/
-Skipping entry older than last_ts: https://lameazoid.com/posts/weekly-wrap-up-2026-11-28/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-dungeons-and-dragons-presto-the-magician/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-transformers-tfone-prime-changers-optimus-prime/
-Skipping entry older than last_ts: https://lameazoid.com/posts/weekly-wrap-up-2026-11-21/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-hiya-toys-godzilla-exquisite-basic-godzilla-2014-ver/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-dungeons-and-dragons-venger-and-dungeon-master/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-transformers-jem-x-transformers-blaster/
-Skipping entry older than last_ts: https://lameazoid.com/posts/weekly-wrap-up-2026-11-14/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-nendoroid-sky-children-of-the-light-sky-kid/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-dungeons-and-dragons-bobby-the-barbarian-and-uni/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-transformers-earthrise-smokescreen/
-Skipping entry older than last_ts: https://lameazoid.com/posts/weekly-wrap-up-2026-11-07/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-nendoroid-hollow-knight-the-knight-and-hornet/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-dungeons-and-dragons-diana-the-acrobat/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-transformers-dramatic-capture-cybertron-chase/
-Skipping entry older than last_ts: https://lameazoid.com/posts/projects-using-ai-to-streamline-blogging/
-Skipping entry older than last_ts: https://lameazoid.com/posts/in-the-news-2026-11-01/
-Skipping entry older than last_ts: https://lameazoid.com/posts/weekly-wrap-up-2026-10-31/
-Skipping entry older than last_ts: https://lameazoid.com/posts/reviews-beast-box-bb-68-jetstream/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-dungeons-and-dragons-hank-the-ranger/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-transformers-tfone-studio-series-elita-1/
-Skipping entry older than last_ts: https://lameazoid.com/posts/tech-my-project-server/
-Skipping entry older than last_ts: https://lameazoid.com/posts/in-the-news-2026-10-25/
-Skipping entry older than last_ts: https://lameazoid.com/posts/weekly-wrap-up-2026-10-24/
-Skipping entry older than last_ts: https://lameazoid.com/posts/in-the-news-2026-10-18/
-Skipping entry older than last_ts: https://lameazoid.com/posts/weekly-wrap-up-2026-10-17/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-transformers---studio-series-86-prowl/
-Skipping entry older than last_ts: https://lameazoid.com/posts/in-the-news-2026-10-11/
-Skipping entry older than last_ts: https://lameazoid.com/posts/weekly-wrap-up-2026-10-10/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-transformers-tf-x-fifa-breakaway/
-Skipping entry older than last_ts: https://lameazoid.com/posts/miniverse-make-it-mini-taco-bell-restaurant-dioarama/
-Skipping entry older than last_ts: https://lameazoid.com/posts/weekly-wrap-up-2026-10-03/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-beast-box-infinity-sacred-power-robo/
-Skipping entry older than last_ts: https://lameazoid.com/posts/review-transformers-tfone-prime-changers-bumblebee/
-Skipping entry older than last_ts: https://lameazoid.com/posts/music-monday-2026-09-28/
-Skipping entry older than last_ts: https://lameazoid.com/posts/sn-moving-the-blog-to-hugo/
-Skipping entry older than last_ts: https://lameazoid.com/posts/weekly-wrap-up-2026-09-26/
-Skipping entry older than last_ts: https://lameazoid.com/in-the-news-2026-09-20/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-09-19/
-Skipping entry older than last_ts: https://lameazoid.com/godzilla-egg-toys-godzilla-and-mothra/
-Skipping entry older than last_ts: https://lameazoid.com/twenty-five-some-odd-years-of-linux-use/
-Skipping entry older than last_ts: https://lameazoid.com/in-the-news-2026-09-13/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-09-12/
-Skipping entry older than last_ts: https://lameazoid.com/beast-box-bb-08-iceqube/
-Skipping entry older than last_ts: https://lameazoid.com/transformers-legacy-rescue-bots-chase/
-Skipping entry older than last_ts: https://lameazoid.com/60-years-of-star-trek/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-09-05/
-Skipping entry older than last_ts: https://lameazoid.com/code-project-python-ai-raspberry-pi-keyboard-jiggler-v2/
-Skipping entry older than last_ts: https://lameazoid.com/beast-box-bb-76-lovegun/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-08-29/
-Skipping entry older than last_ts: https://lameazoid.com/mini-brands-mystery-vinyl-records/
-Skipping entry older than last_ts: https://lameazoid.com/transformers-cyberworld-scourge/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-08-22/
-Skipping entry older than last_ts: https://lameazoid.com/transformers-swapticons/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2016-08-16/
-Skipping entry older than last_ts: https://lameazoid.com/mini-brands-vinyl-player/
-Skipping entry older than last_ts: https://lameazoid.com/transformers-red-g1-megatron/
-Skipping entry older than last_ts: https://lameazoid.com/building-a-pigrrl-2/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-08-08/
-Skipping entry older than last_ts: https://lameazoid.com/armorsaurs-evolvers-ajax/
-Skipping entry older than last_ts: https://lameazoid.com/transformers-gun-transformers-combiner/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-08-01/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-07-25/
-Skipping entry older than last_ts: https://lameazoid.com/fortnite-lego-it-came-from-beneath-and-hot-rod-cars/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-07-18/
-Skipping entry older than last_ts: https://lameazoid.com/blaugust-2026-is-coming/
-Skipping entry older than last_ts: https://lameazoid.com/fortnite-droid-tycoon-c-3po-event/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-07-11/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-07-04/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-06-27/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-06-13/
-Skipping entry older than last_ts: https://lameazoid.com/self-hosted-music-and-scrobbling/
-Skipping entry older than last_ts: https://lameazoid.com/lego-fortnite-with-the-mandalorian-and-grogu/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-cereal-box-prizes/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-05-23/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-toy-craze/
-Skipping entry older than last_ts: https://lameazoid.com/fortnite-the-mandalorian-and-grogu-watch-party/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-doomscrolling/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-playing-outside/
-Skipping entry older than last_ts: https://lameazoid.com/transformers-blokees-classic-class-18-shockwave-tfone/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-chat-rooms/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-05-16/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-joint-pain/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-y2k/
-Skipping entry older than last_ts: https://lameazoid.com/transformers-blokees-classic-class-10-megatron-tf07/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-2000s-fashion/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-mix-tape/
-Skipping entry older than last_ts: https://lameazoid.com/fortnite-droid-tycoon-b-8-event/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-90s-anime-and-cartoons/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-05-09/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-torrents/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-pet-parenting/
-Skipping entry older than last_ts: https://lameazoid.com/duolingo-chess/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-ms-paint/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-vhs/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-glow-in-the-dark-stars/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-unprecedented-times/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-05-02/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-digital-pets/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial-90s-websites/
-Skipping entry older than last_ts: https://lameazoid.com/mayllennial/
-Skipping entry older than last_ts: https://lameazoid.com/transformers-x-nfl-tundra-prime-and-steelsmash/
-Skipping entry older than last_ts: https://lameazoid.com/fortnite-laufey-the-final-hour/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-04-18/
-Skipping entry older than last_ts: https://lameazoid.com/tomora-come-closer/
-Skipping entry older than last_ts: https://lameazoid.com/star-trek-prodigy-supernova/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-03-28/
-Skipping entry older than last_ts: https://lameazoid.com/star-trek-strange-new-worlds-season-3/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-03-21/
-Skipping entry older than last_ts: https://lameazoid.com/roblox-sonic-speed-simulator/
-Skipping entry older than last_ts: https://lameazoid.com/aurora-in-roblox/
-Skipping entry older than last_ts: https://lameazoid.com/star-trek-starfleet-academy-s01-ep08-10/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-03-14/
-Skipping entry older than last_ts: https://lameazoid.com/code-project-javascript-tiai-quest-i/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-earthspark-expedition/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-03-07/
-Skipping entry older than last_ts: https://lameazoid.com/star-trek-starfleet-academy-s01-ep05-07/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-monthly-wrap-up-2026-02-21/
-Skipping entry older than last_ts: https://lameazoid.com/heartopia-casual-tips/
-Skipping entry older than last_ts: https://lameazoid.com/star-trek-starfleet-academy-s01-ep01-04/
-Skipping entry older than last_ts: https://lameazoid.com/wonder-man-2026/
-Skipping entry older than last_ts: https://lameazoid.com/heartopia/
-Skipping entry older than last_ts: https://lameazoid.com/code-project-python-flask-microblog-fixes/
-Skipping entry older than last_ts: https://lameazoid.com/mcdonalds-changeables/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-01-10/
-Skipping entry older than last_ts: https://lameazoid.com/fixing-my-chevy-sonic-climate-controls/
-Skipping entry older than last_ts: https://lameazoid.com/pokemon-go-max-battle-tips/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2026-01-03/
-Skipping entry older than last_ts: https://lameazoid.com/my-music-listening-habits-for-2025/
-Skipping entry older than last_ts: https://lameazoid.com/tanking-in-pokemon-go-for-fun-and-profit/
-Skipping entry older than last_ts: https://lameazoid.com/fix-for-american-truck-simulator-not-closing-in-steam/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2025-12-20/
-Skipping entry older than last_ts: https://lameazoid.com/fortnite-chapter-7-season-1/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2025-12-06/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2025-11-22/
-Skipping entry older than last_ts: https://lameazoid.com/wordpress-image-optimization/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2025-11-09/
-Skipping entry older than last_ts: https://lameazoid.com/sharing-workflow/
-Skipping entry older than last_ts: https://lameazoid.com/code-project-auto-sharing-micro-blog/
-Skipping entry older than last_ts: https://lameazoid.com/star-trek-khan-episode-7-9/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2025-11-01/
-Skipping entry older than last_ts: https://lameazoid.com/halloween-in-truck-simulator/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2025-10-25/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2025-10-18/
-Skipping entry older than last_ts: https://lameazoid.com/fortnite-daft-punk-experience/
-Skipping entry older than last_ts: https://lameazoid.com/star-trek-khan-podcast-episode-4-6/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2025-10-11/
-Skipping entry older than last_ts: https://lameazoid.com/digital-garden/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2025-10-05/
-Skipping entry older than last_ts: https://lameazoid.com/nostalgia-jacket/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2025-09-28/
-Skipping entry older than last_ts: https://lameazoid.com/2025-route-66-car-show-springfield-il/
-Skipping entry older than last_ts: https://lameazoid.com/vibe-coding-often-sucks/
-Skipping entry older than last_ts: https://lameazoid.com/star-trek-khan-podcast-episode-1-3/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2025-09-20/
-Skipping entry older than last_ts: https://lameazoid.com/fix-a-mysql-update-issue/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2025-09-13/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2025-08-31/
-Skipping entry older than last_ts: https://lameazoid.com/daredevil-born-again/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2025-08-22/
-Skipping entry older than last_ts: https://lameazoid.com/raspberry-pi-webcam-project/
-Skipping entry older than last_ts: https://lameazoid.com/installing-homebrew-on-my-3ds/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2025-08-16/
-Skipping entry older than last_ts: https://lameazoid.com/blue-sky-archives/
-Skipping entry older than last_ts: https://lameazoid.com/water-bottle/
-Skipping entry older than last_ts: https://lameazoid.com/various-projects/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2025-08-09/
-Skipping entry older than last_ts: https://lameazoid.com/ranma-1-2-2024-remake/
-Skipping entry older than last_ts: https://lameazoid.com/superman-returns-2006/
-Skipping entry older than last_ts: https://lameazoid.com/supergirl-1984/
-Skipping entry older than last_ts: https://lameazoid.com/superman-donnerverse/
-Skipping entry older than last_ts: https://lameazoid.com/downloading-my-gog-library-the-easy-way/
-Skipping entry older than last_ts: https://lameazoid.com/mission-accomplished-ish/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-2025-08-02/
-Skipping entry older than last_ts: https://lameazoid.com/welcome-to-blaugust-2025-introduction/
-Skipping entry older than last_ts: https://lameazoid.com/linux-move-complete/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-up-to-2025-07-19/
-Skipping entry older than last_ts: https://lameazoid.com/windows-10-end-of-life/
-Skipping entry older than last_ts: https://lameazoid.com/blaugust-2025/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-up-to-2025-07-12/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-up-to-2025-06-28/
-Skipping entry older than last_ts: https://lameazoid.com/everything-i-write-about-all-at-once/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-up-to-2025-06-21/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-up-to-2025-06-14/
-Skipping entry older than last_ts: https://lameazoid.com/vibe-coding-with-claude-ai-social-media-poster-with-poster/
-Skipping entry older than last_ts: https://lameazoid.com/twenty-years-of-last-fm/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-up-to-may-2025/
-Skipping entry older than last_ts: https://lameazoid.com/music-posts/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-up-to/
-Skipping entry older than last_ts: https://lameazoid.com/porting-playlists-with-python/
-Skipping entry older than last_ts: https://lameazoid.com/linkedin-daily-games/
-Skipping entry older than last_ts: https://lameazoid.com/record-store-day-2025/
-Skipping entry older than last_ts: https://lameazoid.com/a-brick-of-coffee/
-Skipping entry older than last_ts: https://lameazoid.com/sh-figuarts-naruto-ichiraku-ramen-set/
-Skipping entry older than last_ts: https://lameazoid.com/python-simple-url-extractor/
-Skipping entry older than last_ts: https://lameazoid.com/coding-with-perplexity-ai-hirst-painting-drawer/
-Skipping entry older than last_ts: https://lameazoid.com/wrap-up-lets-try-to-be-positive-edition/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-playing-high-fashion-edition/
-Skipping entry older than last_ts: https://lameazoid.com/relatable/
-Skipping entry older than last_ts: https://lameazoid.com/social-media-is-dead-long-live-social-media/
-Skipping entry older than last_ts: https://lameazoid.com/the-dead-internet-reality/
-Skipping entry older than last_ts: https://lameazoid.com/kazinga/
-Skipping entry older than last_ts: https://lameazoid.com/my-music-listening-habbits-for-2024/
-Skipping entry older than last_ts: https://lameazoid.com/lauren-mayberry-vicious-creature/
-Skipping entry older than last_ts: https://lameazoid.com/more-on-infinity-nikki/
-Skipping entry older than last_ts: https://lameazoid.com/into-infinity-nikki/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-playing-mobile-pixel-games-edition/
-Skipping entry older than last_ts: https://lameazoid.com/spotify-wrapped-2024/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-11-24-2024-12-01-2024/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-11-17-2024-to-11-24-2024/
-Skipping entry older than last_ts: https://lameazoid.com/what-im-playing-not-dead-yet-edition/
-Skipping entry older than last_ts: https://lameazoid.com/iterating-again-already/
-Skipping entry older than last_ts: https://lameazoid.com/2024-11-08-code-project-python-improved-freshrss-link-lists/
-Skipping entry older than last_ts: https://lameazoid.com/the-harris-walz-campaign-fortnite-map/
-Skipping entry older than last_ts: https://lameazoid.com/the-shop/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-playing-2/
-Skipping entry older than last_ts: https://lameazoid.com/vote-by-mail-should-be-standard/
-Skipping entry older than last_ts: https://lameazoid.com/sky-cotl-season-of-moomin/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-playing-mobile-edition/
-Skipping entry older than last_ts: https://lameazoid.com/star-trek-tos-season-1-part-1-e01-13/
-Skipping entry older than last_ts: https://lameazoid.com/keyboard-jiggler-with-python-and-raspberry-pi/
-Skipping entry older than last_ts: https://lameazoid.com/ai-music-and-the-dead-internet-theory/
-Skipping entry older than last_ts: https://lameazoid.com/blaugust-2024-the-end-and-what-i-learned-week/
-Skipping entry older than last_ts: https://lameazoid.com/fortnite-festival/
-Skipping entry older than last_ts: https://lameazoid.com/bring-arts-final-fantasy-vii-barret-wallace/
-Skipping entry older than last_ts: https://lameazoid.com/star-trek-lower-decks-s1-s4/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-playing-celeste-edition/
-Skipping entry older than last_ts: https://lameazoid.com/on-the-doing-of-the-things/
-Skipping entry older than last_ts: https://lameazoid.com/fortnite-mobile/
-Skipping entry older than last_ts: https://lameazoid.com/my-gaming-journey-part-3-32-64bit-era/
-Skipping entry older than last_ts: https://lameazoid.com/whoops-i-dropped-the-blaugust-ball/
-Skipping entry older than last_ts: https://lameazoid.com/toy-story-2-dynamic-8ction-heroes-dah-074-al-mcwhiggin/
-Skipping entry older than last_ts: https://lameazoid.com/my-gaming-journey-part-2-16bit-era-and-the-game-boy/
-Skipping entry older than last_ts: https://lameazoid.com/solo-play-escape-from-the-space-station/
-Skipping entry older than last_ts: https://lameazoid.com/2024-08-02-who-am-i-what-is-lameazoid/
-Skipping entry older than last_ts: https://lameazoid.com/horizon-zero-dawn-aloy/
-Skipping entry older than last_ts: https://lameazoid.com/transformers-x-tmnt-party-wallop/
-Skipping entry older than last_ts: https://lameazoid.com/star-trek-strange-new-worlds/
-Skipping entry older than last_ts: https://lameazoid.com/my-gaming-journey-part-1-8-bit-era/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-playing-boring-gamer-edition/
-Skipping entry older than last_ts: https://lameazoid.com/solo-play-food-chain-island/
-Skipping entry older than last_ts: https://lameazoid.com/welcome-to-blaugust-2024/
-Skipping entry older than last_ts: https://lameazoid.com/bring-arts-final-fantasy-vii-aerith-gainsborough/
-Skipping entry older than last_ts: https://lameazoid.com/star-trek-discovery-season-5/
-Skipping entry older than last_ts: https://lameazoid.com/sky-children-of-the-light-5th-anniversary/
-Skipping entry older than last_ts: https://lameazoid.com/action-toys-voltron-vehicle-force/
-Skipping entry older than last_ts: https://lameazoid.com/star-trek-season-4/
-Skipping entry older than last_ts: https://lameazoid.com/bringarts-final-fantasy-vii-tifa-lockhart/
-Skipping entry older than last_ts: https://lameazoid.com/star-trek-discovery-season-3/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-playing-cruisn-the-usa-edition/
-Skipping entry older than last_ts: https://lameazoid.com/bringarts-final-fantasy-vii-cloud-strife/
-Skipping entry older than last_ts: https://lameazoid.com/star-trek-discovery-season-2/
-Skipping entry older than last_ts: https://lameazoid.com/some-neat-final-fantasy-swag/
-Skipping entry older than last_ts: https://lameazoid.com/hdmi-cables-for-retro-consoles/
-Skipping entry older than last_ts: https://lameazoid.com/twitter-archive-to-markdown/
-Skipping entry older than last_ts: https://lameazoid.com/star-trek-discovery-season-1/
-Skipping entry older than last_ts: https://lameazoid.com/overwatch-season-11-super-mega-ultrawatch/
-Skipping entry older than last_ts: https://lameazoid.com/2024-days-of-color-in-skycotl/
-Skipping entry older than last_ts: https://lameazoid.com/this-years-garden/
-Skipping entry older than last_ts: https://lameazoid.com/housekeeping-matters/
-Skipping entry older than last_ts: https://lameazoid.com/palia-getting-to-know-the-locals/
-Skipping entry older than last_ts: https://lameazoid.com/palia-getting-established/
-Skipping entry older than last_ts: https://lameazoid.com/setting-up-in-palia/
-Skipping entry older than last_ts: https://lameazoid.com/thoughts-on-twitter-musk-and-alternatives/
-Skipping entry older than last_ts: https://lameazoid.com/eclipse-adventure/
-Skipping entry older than last_ts: https://lameazoid.com/full-solar-eclipse-anderson-in-2024/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-playing/
-Skipping entry older than last_ts: https://lameazoid.com/halo-series-season-1-and-season-2/
-Skipping entry older than last_ts: https://lameazoid.com/adding-a-hard-drive-to-my-ps2/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-01-14-2024-to-01-20-2024/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-playing-idling-for-hats-edition/
-Skipping entry older than last_ts: https://lameazoid.com/journaling-in-public-and-journaling-in-private/
-Skipping entry older than last_ts: https://lameazoid.com/my-music-listening-habits-for-2023/
-Skipping entry older than last_ts: https://lameazoid.com/2023-reading-list/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-12-17-2023-to-12-23-2023/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-playing-web-slinger-edition/
-Skipping entry older than last_ts: https://lameazoid.com/lego-fortnite-first-impressions/
-Skipping entry older than last_ts: https://lameazoid.com/2023-decatur-downtown-postcard-signs/
-Skipping entry older than last_ts: https://lameazoid.com/fortnite-big-bang-event/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-11-19-2023-to-11-25-2023/
-Skipping entry older than last_ts: https://lameazoid.com/sky-cotl-without-a-cape-aka-hard-mode/
-Skipping entry older than last_ts: https://lameazoid.com/calibrating-my-audio-technica-at-lp60/
-Skipping entry older than last_ts: https://lameazoid.com/taylor-swift-1989-taylors-version/
-Skipping entry older than last_ts: https://lameazoid.com/the-mysteries-bill-watterson-and-john-kascht/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-playing-light-based-lore-edition/
-Skipping entry older than last_ts: https://lameazoid.com/thoughts-on-ahsoka/
-Skipping entry older than last_ts: https://lameazoid.com/fortnite-desperately-needs-more-preset-slots/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-08-27-2023-to-09-02-2023/
-Skipping entry older than last_ts: https://lameazoid.com/2023-09-24-weekly-wrap-up-09-17-2023-09-23-2023/
-Skipping entry older than last_ts: https://lameazoid.com/pygmalion-festival-rose-bowl-tavern-urbana-il/
-Skipping entry older than last_ts: https://lameazoid.com/chvrches-the-bones-of-what-you-believe/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-9-10-2023-09-16-2023/
-Skipping entry older than last_ts: https://lameazoid.com/free-code-camp-responsive-web-design/
-Skipping entry older than last_ts: https://lameazoid.com/my-computing-journey-part-5-pcs-of-my-own/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-09-03-2023-to-09-09-2023/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-playing-4-months-edition/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-08-27-2023-to-09-03-2023/
-Skipping entry older than last_ts: https://lameazoid.com/blaugust-2023-wrap-up-what-i-learned/
-Skipping entry older than last_ts: https://lameazoid.com/second-life-the-hobby-i-never-talk-about/
-Skipping entry older than last_ts: https://lameazoid.com/music-monday-one-take-edition/
-Skipping entry older than last_ts: https://lameazoid.com/my-computing-journey-part-4-going-online/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-08-20-2023-to-08-26-2023/
-Skipping entry older than last_ts: https://lameazoid.com/nirvana-unplugged-in-new-york/
-Skipping entry older than last_ts: https://lameazoid.com/blaugust-2023-staying-motivated/
-Skipping entry older than last_ts: https://lameazoid.com/music-monday-retro-edition/
-Skipping entry older than last_ts: https://lameazoid.com/my-computing-journey-part-3-the-x86-era/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-08-13-2023-to-08-19-2023/
-Skipping entry older than last_ts: https://lameazoid.com/sigrid-sucker-punch/
-Skipping entry older than last_ts: https://lameazoid.com/cat-tax-day/
-Skipping entry older than last_ts: https://lameazoid.com/music-monday-science-ish-edition/
-Skipping entry older than last_ts: https://lameazoid.com/alanis-morissette-feat-tenille-townes-il-state-fair-grandstand-springfield-il/
-Skipping entry older than last_ts: https://lameazoid.com/alanis-morissette-il-state-fair-grandstant-feat-tenille-townes/
-Skipping entry older than last_ts: https://lameazoid.com/my-computing-journey-part-2-franklin-pc-8000/
-Skipping entry older than last_ts: https://lameazoid.com/select-weekly-wrap-up-08-06-2023-to-08-12-2023/
-Skipping entry older than last_ts: https://lameazoid.com/alanis-morissette-jagged-little-pill/
-Skipping entry older than last_ts: https://lameazoid.com/code-project-goodreads-rss-to-html-python/
-Skipping entry older than last_ts: https://lameazoid.com/blaugust-2023-introduction-week/
-Skipping entry older than last_ts: https://lameazoid.com/music-monday-featuring-aurora-edition/
-Skipping entry older than last_ts: https://lameazoid.com/my-computing-journey-part-1-commodore-64/
-Skipping entry older than last_ts: https://lameazoid.com/weekly-wrap-up-07-30-2023-to-08-05-2023/
-Skipping entry older than last_ts: https://lameazoid.com/aurora-a-different-kind-of-human/
-Skipping entry older than last_ts: https://lameazoid.com/arduboy-fx/
-Skipping entry older than last_ts: https://lameazoid.com/welcome-to-blaugust-2023/
-Skipping entry older than last_ts: https://lameazoid.com/aurora-infections-of-a-different-kind/
-Skipping entry older than last_ts: https://lameazoid.com/review-hogwarts-legacy-pc/
-Skipping entry older than last_ts: https://lameazoid.com/arooj-aftab/
-Skipping entry older than last_ts: https://lameazoid.com/pink-floyd-the-wall/
-Skipping entry older than last_ts: https://lameazoid.com/soul-blazer-snes/
-Skipping entry older than last_ts: https://lameazoid.com/project-record-shelf/
-Skipping entry older than last_ts: https://lameazoid.com/oliver-and-company-original-soundtrack/
-Skipping entry older than last_ts: https://lameazoid.com/code-project-fresh-rss-to-wordpress-digest-v-2/
-Skipping entry older than last_ts: https://lameazoid.com/orla-garland-woman-on-the-internet/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-playing-better-late-than-never-edition/
-Skipping entry older than last_ts: https://lameazoid.com/evangelion-finally/
-Skipping entry older than last_ts: https://lameazoid.com/raffaella-ballerina/
-Skipping entry older than last_ts: https://lameazoid.com/aurora-all-my-demons-greeting-me-as-a-friend/
-Skipping entry older than last_ts: https://lameazoid.com/code-project-javascript-pixel-camera/
-Skipping entry older than last_ts: https://lameazoid.com/dodie-hot-mess-rsd-vinyl/
-Skipping entry older than last_ts: https://lameazoid.com/benn-venn-game-boy-cart-dumper/
-Skipping entry older than last_ts: https://lameazoid.com/liner-quotes-aurora/
-Skipping entry older than last_ts: https://lameazoid.com/record-store-day-2023/
-Skipping entry older than last_ts: https://lameazoid.com/wolf-alice-blue-weekend/
-Skipping entry older than last_ts: https://lameazoid.com/code-project-python-flask-top-ten-movies-site/
-Skipping entry older than last_ts: https://lameazoid.com/dodie-build-a-problem/
-Skipping entry older than last_ts: https://lameazoid.com/paramore-this-is-why/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-g1-rodimus-prime/
-Skipping entry older than last_ts: https://lameazoid.com/review-blaster-master-zero-pc/
-Skipping entry older than last_ts: https://lameazoid.com/retroid-pocket-3/
-Skipping entry older than last_ts: https://lameazoid.com/review-mega-man-powered-up-psp/
-Skipping entry older than last_ts: https://lameazoid.com/review-seasons-after-fall/
-Skipping entry older than last_ts: https://lameazoid.com/the-end-of-the-3ds-eshop/
-Skipping entry older than last_ts: https://lameazoid.com/review-dead-cells-pc/
-Skipping entry older than last_ts: https://lameazoid.com/various-activities-of-late/
-Skipping entry older than last_ts: https://lameazoid.com/sky-cotl-guide-part-7-the-eye-of-eden/
-Skipping entry older than last_ts: https://lameazoid.com/sky-cotl-guide-part-6-the-vault-of-knowledge/
-Skipping entry older than last_ts: https://lameazoid.com/sky-cotl-guide-part-5-the-golden-wasteland/
-Skipping entry older than last_ts: https://lameazoid.com/sky-cotl-guide-part-4-the-valley-of-triumph/
-Skipping entry older than last_ts: https://lameazoid.com/sky-cotl-guide-part-3-the-hidden-forest/
-Skipping entry older than last_ts: https://lameazoid.com/code-project-javascript-drum-kit/
-Skipping entry older than last_ts: https://lameazoid.com/sky-cotl-guide-part-2-the-daylight-prairie/
-Skipping entry older than last_ts: https://lameazoid.com/sky-cotl-guide-part-1-the-isle-of-dawn/
-Skipping entry older than last_ts: https://lameazoid.com/a-laymans-guide-to-sky-children-of-the-light-intro/
-Skipping entry older than last_ts: https://lameazoid.com/code-project-javascript-dice-roller-game/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-playing-recently-4/
-Skipping entry older than last_ts: https://lameazoid.com/code-project-fresh-rss-to-wordpress-digest/
-Skipping entry older than last_ts: https://lameazoid.com/42971-2/
-Skipping entry older than last_ts: https://lameazoid.com/wario-land-3-gbc-2000/
-Skipping entry older than last_ts: https://lameazoid.com/the-annual-playlist-for-2023/
-Skipping entry older than last_ts: https://lameazoid.com/power-rangers-lightning-collection-eye-guy/
-Skipping entry older than last_ts: https://lameazoid.com/power-rangers-lightning-collection-pudgy-pig/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-playing-recently-3/
-Skipping entry older than last_ts: https://lameazoid.com/power-rangers-lightning-collection-king-sphinx/
-Skipping entry older than last_ts: https://lameazoid.com/jakks-pacific-chaos/
-Skipping entry older than last_ts: https://lameazoid.com/jakks-pacific-big-the-cat/
-Skipping entry older than last_ts: https://lameazoid.com/a-fresh-approach-to-posts-whats-old-is-new-again-and-again-and-again/
-Skipping entry older than last_ts: https://lameazoid.com/code-project-automated-list-from-reddit-comments/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-playing-recently-2/
-Skipping entry older than last_ts: https://lameazoid.com/star-wars-black-series-figrin-dan/
-Skipping entry older than last_ts: https://lameazoid.com/disney-mirrorverse-genie/
-Skipping entry older than last_ts: https://lameazoid.com/fortnite-victory-royale-the-scientist/
-Skipping entry older than last_ts: https://lameazoid.com/2022-2/
-Skipping entry older than last_ts: https://lameazoid.com/my-music-listening-habits-for-2022/
-Skipping entry older than last_ts: https://lameazoid.com/naughty-or-nice-classic-santa-clause/
-Skipping entry older than last_ts: https://lameazoid.com/disney-ultimates-robin-hood/
-Skipping entry older than last_ts: https://lameazoid.com/transformers-legacy-shadowstrip/
-Skipping entry older than last_ts: https://lameazoid.com/sky-children-of-the-light-aurora-in-game-concert-event/
-Skipping entry older than last_ts: https://lameazoid.com/what-ive-been-playing-recently/
-Skipping entry older than last_ts: https://lameazoid.com/100-days-of-python-project-083-tic-tac-toe-100daysofcode/
-Skipping entry older than last_ts: https://lameazoid.com/scott-pilgrim-and-ramona-flowers/
-Skipping entry older than last_ts: https://lameazoid.com/my-collection/
-Skipping entry older than last_ts: https://lameazoid.com/fortnite-fracture-event-quite-disappointing/
-Skipping entry older than last_ts: https://lameazoid.com/100-days-of-python-project-082-personal-portfolio-website-100daysofcode/
-Skipping entry older than last_ts: https://lameazoid.com/100-days-of-python-project-081-morse-code-generator-100daysofcode/
-Skipping entry older than last_ts: https://lameazoid.com/100-days-of-python-projects-71-80-but-not-really-100daysofcode/
-Skipping entry older than last_ts: https://lameazoid.com/100-days-of-python-projects-66-70-100daysofcode/
-Skipping entry older than last_ts: https://lameazoid.com/100-days-of-python-projects-58-65-100daysofcode/
-Skipping entry older than last_ts: https://lameazoid.com/100-days-of-python-projects-54-57-100daysofcode/
-Skipping entry older than last_ts: https://lameazoid.com/100-days-of-python-projects-51-53-100daysofcode/
-Skipping entry older than last_ts: https://lameazoid.com/100-days-of-python-projects-45-50-100daysofcode/
-Skipping entry older than last_ts: https://lameazoid.com/github-io-and-web-dev-of-the-past/
-Skipping entry older than last_ts: https://lameazoid.com/100-days-of-python-projects-32-40-100daysofcode/
-Skipping entry older than last_ts: https://lameazoid.com/100-days-of-python-projects-23-31-100daysofcode/
-Skipping entry older than last_ts: https://lameazoid.com/100-days-of-python-projects-15-22-100daysofcode/
-Skipping entry older than last_ts: https://lameazoid.com/100-days-of-python-projects-1-14-100daysofcode/
-Skipping entry older than last_ts: https://lameazoid.com/edsm-fortnightly-report-2022-09-01-2022-09-14/
-Skipping entry older than last_ts: https://lameazoid.com/edsm-fortnightly-report-2022-08-18-2022-08-31/
-Skipping entry older than last_ts: https://lameazoid.com/edsm-fortnightly-report-2022-08-01-2022-08-14/
-Skipping entry older than last_ts: https://lameazoid.com/edsm-fortnightly-report-2022-07-18-2022-07-31/
-Skipping entry older than last_ts: https://lameazoid.com/edsm-fortnightly-report-2022-07-01-2022-07-14/
-Skipping entry older than last_ts: https://lameazoid.com/edsm-fortnightly-report-2022-06-15-2022-06-30/
-Skipping entry older than last_ts: https://lameazoid.com/edsm-fortnightly-report-2022-06-01-2022-06-14/
-Skipping entry older than last_ts: https://lameazoid.com/on-getting-covid/
-Skipping entry older than last_ts: https://lameazoid.com/2022-06-09-elite-dangerous-log/
-Skipping entry older than last_ts: https://lameazoid.com/2022-06-08-elite-dangerous-log/
-Skipping entry older than last_ts: https://lameazoid.com/2022-06-07-elite-dangerous-log/
-Skipping entry older than last_ts: https://lameazoid.com/2022-06-05-elite-dangerous-log/
-Skipping entry older than last_ts: https://lameazoid.com/2022-06-01-elite-dangerous-log/
-Skipping entry older than last_ts: https://lameazoid.com/edsm-fortnightly-report-2022-05-18-2022-05-31/
-Skipping entry older than last_ts: https://lameazoid.com/aurora-the-riviera-feat-suburban-2022-05-27/
-Skipping entry older than last_ts: https://lameazoid.com/aurora-with-sub-urban-at-the-riviera-chicago-il/
-Skipping entry older than last_ts: https://lameazoid.com/2022-05-26-elite-dangerous-log/
-Skipping entry older than last_ts: https://lameazoid.com/2022-05-24-elite-dangerous-log/
-Skipping entry older than last_ts: https://lameazoid.com/2022-05-23-elite-dangerous-log/
-Skipping entry older than last_ts: https://lameazoid.com/2022-05-18-elite-dangerous-log/
-Skipping entry older than last_ts: https://lameazoid.com/2022-05-10-elite-dangerous-log/
-Skipping entry older than last_ts: https://lameazoid.com/2022-05-09-elite-dangerous-log/
-Skipping entry older than last_ts: https://lameazoid.com/2021-reading-list/
-Skipping entry older than last_ts: https://lameazoid.com/my-music-listening-habits-for-2021/
-Skipping entry older than last_ts: https://lameazoid.com/chvrches-the-pageant-feat-donna-missal-12-06-2021/
-Skipping entry older than last_ts: https://lameazoid.com/chvrches-feat-donna-missal-the-pageant/
-Skipping entry older than last_ts: https://lameazoid.com/2021-route-66-car-show-springfield-il/
-Skipping entry older than last_ts: https://lameazoid.com/chvrches-screen-violence/
-Skipping entry older than last_ts: https://lameazoid.com/new-desktop-upgrade/
-Skipping entry older than last_ts: https://lameazoid.com/2020-reading-list/
-Skipping entry older than last_ts: https://lameazoid.com/my-music-listening-habits-for-2020/
-Skipping entry older than last_ts: https://lameazoid.com/endlessly-learning/
-Skipping entry older than last_ts: https://lameazoid.com/reading-for-april-2020/
-Skipping entry older than last_ts: https://lameazoid.com/my-music-listening-habits-for-april-2020/
-Skipping entry older than last_ts: https://lameazoid.com/vi-er-live-sigrid-and-aurora-somewhere-else-2020/
-Skipping entry older than last_ts: https://lameazoid.com/helping-myself-to-ensure-better-productivity/
-Skipping entry older than last_ts: https://lameazoid.com/my-music-listening-habits-for-march-2020/
-Skipping entry older than last_ts: https://lameazoid.com/my-music-listening-habits-for-february-2020/
-Skipping entry older than last_ts: https://lameazoid.com/reading-for-january-2020/
-Skipping entry older than last_ts: https://lameazoid.com/my-music-listening-habits-for-january-2020/
-Skipping entry older than last_ts: https://lameazoid.com/2019-reading-list/
-Skipping entry older than last_ts: https://lameazoid.com/one-year-one-decade-in-music/
-Skipping entry older than last_ts: https://lameazoid.com/my-music-listening-habits-for-november-2019/
-Skipping entry older than last_ts: https://lameazoid.com/too-many-ebooks-and-keeping-them-organized/
-Skipping entry older than last_ts: https://lameazoid.com/my-music-listening-habits-for-october-2019/
-Skipping entry older than last_ts: https://lameazoid.com/sigrid-the-ready-room-feat-raffaella-10-08-2019/
-Skipping entry older than last_ts: https://lameazoid.com/2019-10-08-sigrid-feat-rafaella-the-ready-room/
-Skipping entry older than last_ts: https://lameazoid.com/star-wars-black-series-chirrut-imwe/
-Skipping entry older than last_ts: https://lameazoid.com/star-wars-black-series-baze-malbus/
-Skipping entry older than last_ts: https://lameazoid.com/star-wars-black-series-darth-maul/
-Skipping entry older than last_ts: https://lameazoid.com/star-wars-black-series-anakin-skywalker/
-Skipping entry older than last_ts: https://lameazoid.com/s-h-figuarts-sakura-kasugano/
-Skipping entry older than last_ts: https://lameazoid.com/marvel-legends-smart-hulk-wave-union-jack/
-Skipping entry older than last_ts: https://lameazoid.com/transformers-studio-series-rampage/
-Skipping entry older than last_ts: https://lameazoid.com/marvel-legends-smart-hulk-wave-rescue/
-Skipping entry older than last_ts: https://lameazoid.com/marvel-legends-smart-hulk-wave-rock-python/
-Skipping entry older than last_ts: https://lameazoid.com/figma-widowmaker/
-Skipping entry older than last_ts: https://lameazoid.com/marvel-legends-smart-hulk-wave-war-machine-mk006/
-Skipping entry older than last_ts: https://lameazoid.com/mafex-evangelion-unit-01/
-Skipping entry older than last_ts: https://lameazoid.com/marvel-legends-smart-hulk-wave-loki-comic/
-Skipping entry older than last_ts: https://lameazoid.com/s-h-figuarts-professor-severus-snape/
-Skipping entry older than last_ts: https://lameazoid.com/neca-heroes-of-the-storm-thrall/
-Skipping entry older than last_ts: https://lameazoid.com/marvel-legends-smart-hulk-wave-beta-ray-bill/
-Skipping entry older than last_ts: https://lameazoid.com/nendoroid-d-va-hana-song/
-Skipping entry older than last_ts: https://lameazoid.com/game-of-thrones-arya-stark-mcfarlane/
-Skipping entry older than last_ts: https://lameazoid.com/overwatch-ultimates-lucio/
-Skipping entry older than last_ts: https://lameazoid.com/figma-genji/
-Skipping entry older than last_ts: https://lameazoid.com/overwatch-ultimates-reinhardt/
-Skipping entry older than last_ts: https://lameazoid.com/game-of-thrones-the-night-king-mcfarlane/
-Skipping entry older than last_ts: https://lameazoid.com/pokemon-detective-pikachu-2019/
-Skipping entry older than last_ts: https://lameazoid.com/studio-series-scrapmetal/
-Skipping entry older than last_ts: https://lameazoid.com/overwatch-ultimates-sombra/
-Skipping entry older than last_ts: https://lameazoid.com/game-of-thrones-jon-snow-mcfarlane/
-Skipping entry older than last_ts: https://lameazoid.com/figma-reaper/
-Skipping entry older than last_ts: https://lameazoid.com/captain-marvel-2019-review/
-Skipping entry older than last_ts: https://lameazoid.com/nendoroid-junkrat/
-Skipping entry older than last_ts: https://lameazoid.com/alita-battle-angel-2019/
-Skipping entry older than last_ts: https://lameazoid.com/lego-dorado-showdown-75972/
-Skipping entry older than last_ts: https://lameazoid.com/review-pc-house-md-the-game/
-Skipping entry older than last_ts: https://lameazoid.com/review-sentinel-roll-caskett-amiami-exclusive-ver/
-Skipping entry older than last_ts: https://lameazoid.com/forza-horizon-4-pc-xbox-one/
-Skipping entry older than last_ts: https://lameazoid.com/review-the-binding-of-isaac-pc/
-Skipping entry older than last_ts: https://lameazoid.com/2018-reading-list/
-Skipping entry older than last_ts: https://lameazoid.com/spider-man-into-the-spider-verse/
-Skipping entry older than last_ts: https://lameazoid.com/transformers-studio-series-bumblebee-vw/
-Skipping entry older than last_ts: https://lameazoid.com/review-marvel-legends-first-ten-years-infinity-war-dr-strange-thanos-iron-man-mark-l/
-Skipping entry older than last_ts: https://lameazoid.com/comics-batman-hush-the-long-halloween-the-killing-joke/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-the-last-knight-cogman/
-Skipping entry older than last_ts: https://lameazoid.com/review-mafex-gwenpool/
-Skipping entry older than last_ts: https://lameazoid.com/review-marvel-legends-first-ten-years-ant-man-ant-man-and-yellowjacket/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-masterpiece-sunstreaker-mp-39/
-Skipping entry older than last_ts: https://lameazoid.com/review-dx-9-k1-freeman-overwatch-bastion/
-Skipping entry older than last_ts: https://lameazoid.com/marvel-legends-first-ten-years-thor-the-dark-world-thor-and-lady-sif/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-studio-series-jazz/
-Skipping entry older than last_ts: https://lameazoid.com/review-figma-tracer/
-Skipping entry older than last_ts: https://lameazoid.com/review-s-h-figuarts-the-rock/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-titans-return-overlord/
-Skipping entry older than last_ts: https://lameazoid.com/review-mcu-captain-america-winter-soldier/
-Skipping entry older than last_ts: https://lameazoid.com/goodbye-to-flicker-thanks-for-12-years-of-service/
-Skipping entry older than last_ts: https://lameazoid.com/review-gba-castlevania-harmony-of-dissonance/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-studio-series-black-out/
-Skipping entry older than last_ts: https://lameazoid.com/review-gba-castlevania-circle-of-the-moon/
-Skipping entry older than last_ts: https://lameazoid.com/review-ps1-castlevania-symphony-of-the-night/
-Skipping entry older than last_ts: https://lameazoid.com/20-years-of-blogging/
-Skipping entry older than last_ts: https://lameazoid.com/review-high-school-dreams-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-vigil-blood-bitterness/
-Skipping entry older than last_ts: https://lameazoid.com/review-vvvvvv-pc/
-Skipping entry older than last_ts: https://lameazoid.com/pokemon-go-go-tcha-band/
-Skipping entry older than last_ts: https://lameazoid.com/review-mario-kart-ds-nds/
-Skipping entry older than last_ts: https://lameazoid.com/review-new-super-mario-brothers-nds/
-Skipping entry older than last_ts: https://lameazoid.com/review-super-princess-peach-nds/
-Skipping entry older than last_ts: https://lameazoid.com/review-limbo-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-beat-hazard-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-gish-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-portal-2-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-pokemon-diamond-and-pearl-nds/
-Skipping entry older than last_ts: https://lameazoid.com/review-grand-theft-auto-iii/
-Skipping entry older than last_ts: https://lameazoid.com/review-super-mario-64-ds-nds/
-Skipping entry older than last_ts: https://lameazoid.com/review-contra-nes/
-Skipping entry older than last_ts: https://lameazoid.com/review-doc-clock-and-the-toasted-sandwich-of-time-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-trine-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-the-game-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-the-inlaws-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-dance-dance-revolution-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-back-to-the-future-nes/
-Skipping entry older than last_ts: https://lameazoid.com/review-eufloria-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-bionic-commando-nes/
-Skipping entry older than last_ts: https://lameazoid.com/review-professor-layton-and-the-unwound-future-nds/
-Skipping entry older than last_ts: https://lameazoid.com/2017-reading-list/
-Skipping entry older than last_ts: https://lameazoid.com/review-final-fantasy-x-ps2-ps3-ps4-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-ps1-final-fantasy-ix/
-Skipping entry older than last_ts: https://lameazoid.com/review-ps1-final-fantasy-viii/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-monster-trucks/
-Skipping entry older than last_ts: https://lameazoid.com/review-pokemon-magikarp-jump-android-ios/
-Skipping entry older than last_ts: https://lameazoid.com/review-marvel-legends-blade-man-thing-wave/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-titans-return-topspin-twintwist/
-Skipping entry older than last_ts: https://lameazoid.com/review-super-mario-run-android-ios/
-Skipping entry older than last_ts: https://lameazoid.com/birth-place-of-captain-kirk-riverside-iowa/
-Skipping entry older than last_ts: https://lameazoid.com/review-metroid-zero-mission-gba/
-Skipping entry older than last_ts: https://lameazoid.com/review-marvel-legends-gladiator-hulk-wave-loki/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-incredible-hulk-2008/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-rid-scorponok/
-Skipping entry older than last_ts: https://lameazoid.com/review-nendoroid-tracer/
-Skipping entry older than last_ts: https://lameazoid.com/review-metroid-samus-returns-3ds/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-combiner-wars-computron-technobot-giftset/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-rid-bisk/
-Skipping entry older than last_ts: https://lameazoid.com/full-solar-eclipse-carbondale-il-2017/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-titans-return-kup/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-rid-thunderhoof/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-rid-fracture/
-Skipping entry older than last_ts: https://lameazoid.com/review-sentinel-4-mega-man-classic/
-Skipping entry older than last_ts: https://lameazoid.com/review-marvel-legends-dormamu-wave-nico-minoru/
-Skipping entry older than last_ts: https://lameazoid.com/transformers-review-titans-return-broadside/
-Skipping entry older than last_ts: https://lameazoid.com/review-marvel-legends-giant-man-wave-black-panther-civil-war/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-titans-return-perceptor/
-Skipping entry older than last_ts: https://lameazoid.com/review-mafex-dark-knight-rises-batman-v2/
-Skipping entry older than last_ts: https://lameazoid.com/review-marvel-legends-absorbing-man-wave-spider-gwen/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-rid-quillfire/
-Skipping entry older than last_ts: https://lameazoid.com/review-classic-ghostbusters-mattel-ray-stantz-egon-spengler-peter-venkman-winston-zeddemore/
-Skipping entry older than last_ts: https://lameazoid.com/transformers-rid-megatronus/
-Skipping entry older than last_ts: https://lameazoid.com/review-neca-heroes-storm-arthas-lich-king/
-Skipping entry older than last_ts: https://lameazoid.com/review-marvel-select-age-ultron-hulk/
-Skipping entry older than last_ts: https://lameazoid.com/transformers-rid-steeljaw/
-Skipping entry older than last_ts: https://lameazoid.com/review-funko-legacy-firefly-malcolm-kaylee-jayne-zoe-wash/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-warcraft-2016/
-Skipping entry older than last_ts: https://lameazoid.com/dotemu-is-closing/
-Skipping entry older than last_ts: https://lameazoid.com/review-s-h-figuarts-mace-windu/
-Skipping entry older than last_ts: https://lameazoid.com/building-cross-platform-app-xamarin/
-Skipping entry older than last_ts: https://lameazoid.com/review-change-agent-daniel-suarez/
-Skipping entry older than last_ts: https://lameazoid.com/review-teenage-mutant-ninja-turtles-shadows/
-Skipping entry older than last_ts: https://lameazoid.com/review-figma-stand-alone-complex-motoko-kusanagi/
-Skipping entry older than last_ts: https://lameazoid.com/marvel-legends-dormammu-wave-doctor-strange-movie/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-logan-2017/
-Skipping entry older than last_ts: https://lameazoid.com/review-s-h-figuarts-sailor-mars/
-Skipping entry older than last_ts: https://lameazoid.com/review-pc-saints-row-third/
-Skipping entry older than last_ts: https://lameazoid.com/621/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-titans-return-scourge/
-Skipping entry older than last_ts: https://lameazoid.com/review-s-h-figuarts-yoshi/
-Skipping entry older than last_ts: https://lameazoid.com/review-pc-american-truck-simulator/
-Skipping entry older than last_ts: https://lameazoid.com/review-marvel-legends-wal-mart-falcon-6/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-wolverine/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-titans-return-blurr/
-Skipping entry older than last_ts: https://lameazoid.com/review-s-h-figuarts-ranma-female/
-Skipping entry older than last_ts: https://lameazoid.com/fez-pc-ps3-xbox-360-ps4-vita/
-Skipping entry older than last_ts: https://lameazoid.com/review-marvel-legends-juggernaut-wave-deadpool/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-john-wick-chapter-1/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-generations-brainstorm/
-Skipping entry older than last_ts: https://lameazoid.com/review-mafex-dark-knight-joker/
-Skipping entry older than last_ts: https://lameazoid.com/review-gunman-clive-3ds/
-Skipping entry older than last_ts: https://lameazoid.com/review-marvel-legends-walgreens-punisher/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-speed-racer-2008/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-titans-return-wolfwire-weirdwolf/
-Skipping entry older than last_ts: https://lameazoid.com/review-s-h-figuarts-sailor-mercury/
-Skipping entry older than last_ts: https://lameazoid.com/review-dust-pc-ps3-xbox360/
-Skipping entry older than last_ts: https://lameazoid.com/review-marvel-legends-juggernaut-wave-phoenix-jean-grey/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-xmen-origins-wolverine/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-titans-return-highbrow/
-Skipping entry older than last_ts: https://lameazoid.com/s-h-figuarts-luigi/
-Skipping entry older than last_ts: https://lameazoid.com/review-overwatch-pc-ps4-x-box-one/
-Skipping entry older than last_ts: https://lameazoid.com/review-marvel-legends-juggernaut-wave-havok/
-Skipping entry older than last_ts: https://lameazoid.com/fixing-new-3ds/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-10-cloverfield-lane/
-Skipping entry older than last_ts: https://lameazoid.com/transformers-titans-return-mindwipe/
-Skipping entry older than last_ts: https://lameazoid.com/review-mafex-batmanvsuperman-superman/
-Skipping entry older than last_ts: https://lameazoid.com/review-new-super-mario-brothers-2-3ds/
-Skipping entry older than last_ts: https://lameazoid.com/review-marvel-legends-abomination-wave-scarlet-witch/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-titans-return-chromedome/
-Skipping entry older than last_ts: https://lameazoid.com/review-figma-link-worlds-link-dx-version/
-Skipping entry older than last_ts: https://lameazoid.com/review-battlefield-1-pc-ps4-xbox-one/
-Skipping entry older than last_ts: https://lameazoid.com/review-marvel-legends-juggernaut-wave-rogue/
-Skipping entry older than last_ts: https://lameazoid.com/review-iron-man-2008-mcu/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-titans-return-hardhead/
-Skipping entry older than last_ts: https://lameazoid.com/review-s-h-figuarts-sailor-moon/
-Skipping entry older than last_ts: https://lameazoid.com/review-ps3-beyond-two-souls/
-Skipping entry older than last_ts: https://lameazoid.com/review-marvel-legends-juggernaut-wave-cable/
-Skipping entry older than last_ts: https://lameazoid.com/review-rogue-one-star-wars-story/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-titans-return-skullcruncher/
-Skipping entry older than last_ts: https://lameazoid.com/s-h-figuarts-mario/
-Skipping entry older than last_ts: https://lameazoid.com/review-shadow-complex-pc-ps4-xbox-one/
-Skipping entry older than last_ts: https://lameazoid.com/review-marvel-legends-juggernaut-wave-kitty-pryde/
-Skipping entry older than last_ts: https://lameazoid.com/2016-reading-list/
-Skipping entry older than last_ts: https://lameazoid.com/casey-illinois-worlds-largest-displays-2016/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-doctor-strange-2016/
-Skipping entry older than last_ts: https://lameazoid.com/diy-dance-dance-revolution-hardpad/
-Skipping entry older than last_ts: https://lameazoid.com/2015-reading-list/
-Skipping entry older than last_ts: https://lameazoid.com/chicago-skyline-12-2015/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-26-warlords-of-draenor-kind-of-already-boring/
-Skipping entry older than last_ts: https://lameazoid.com/2014-reading-list/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-25-garrosh-hellscream-again/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-24-grimrail-depot/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-23-level-100-and-wod-so-far/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-22-making-professions-better/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-21-cloak-number-twoworld-of-warcraft-part-21/
-Skipping entry older than last_ts: https://lameazoid.com/lee-brice-prairie-capitol-convention-center-springfield-il/
-Skipping entry older than last_ts: https://lameazoid.com/roll-your-own-opensim-with-digital-ocean/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-20-warlords-of-dreanor-beta/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-19-two-times-ninety/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-18-hunter-dps-healer-tank/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-tcg-or-nothing-better-to-discuss-edition/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-17-return-to-pandaria/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-16-sometimes-youve-just-got-to-punch-a-spider-in-your-underwear/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-15-the-legendary-cloak/
-Skipping entry older than last_ts: https://lameazoid.com/tracy-lawrence-mattoon-il-park/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-books-edition/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-14-pandarian-loremaster/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-13-the-hidden-class/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-12-alts-and-twinks/
-Skipping entry older than last_ts: https://lameazoid.com/2013-reading-list/
-Skipping entry older than last_ts: https://lameazoid.com/toby-keith-kip-moore-illinois-state-fair-2013/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-11-the-end/
-Skipping entry older than last_ts: https://lameazoid.com/2012-reading-list/
-Skipping entry older than last_ts: https://lameazoid.com/review-back-to-the-future-the-game-pc/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-10-damnation/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-11-dungeons-and-dragons/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-10-pandas-everywhere/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-09-redemption/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-08-a-pirates-life-for-me/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-7-the-warcrafting-dead/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-6-being-social/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-5-alliance/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-4-the-patch/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-3-blood-elves/
-Skipping entry older than last_ts: https://lameazoid.com/review-pc-saints-row-the-third-dlc-part-1-genki-bowl-vii-shark-attack-pack/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-2-giving-it-a-chance/
-Skipping entry older than last_ts: https://lameazoid.com/world-of-warcraft-part-1-newbie/
-Skipping entry older than last_ts: https://lameazoid.com/review-game-boy-battle-arena-toshiden/
-Skipping entry older than last_ts: https://lameazoid.com/review-the-elder-scrolls-skyrim-pc/
-Skipping entry older than last_ts: https://lameazoid.com/2011-reading-list/
-Skipping entry older than last_ts: https://lameazoid.com/review-trine-2-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-pc-dino-d-day/
-Skipping entry older than last_ts: https://lameazoid.com/review-pc-scoregasm/
-Skipping entry older than last_ts: https://lameazoid.com/review-the-blackwell-deception-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-the-blackwell-convergence-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-pc-runaway-a-road-adventure/
-Skipping entry older than last_ts: https://lameazoid.com/review-whos-that-flying-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-pc-faerie-solitaire/
-Skipping entry older than last_ts: https://lameazoid.com/review-safecracker-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-time-lord-nes/
-Skipping entry older than last_ts: https://lameazoid.com/review-pirates-of-black-cove-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-harry-potter-and-the-deathly-hallows-part-2/
-Skipping entry older than last_ts: https://lameazoid.com/final-fantasy-distant-worlds-chicago-illinois/
-Skipping entry older than last_ts: https://lameazoid.com/chicago-city-and-sears-tower-observation-deck/
-Skipping entry older than last_ts: https://lameazoid.com/review-droplitz-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-plants-vs-zombies-pc-mobile/
-Skipping entry older than last_ts: https://lameazoid.com/review-frequency-ps2/
-Skipping entry older than last_ts: https://lameazoid.com/review-star-sky-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-bit-trip-beat/
-Skipping entry older than last_ts: https://lameazoid.com/review-rush-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-phoenix-wright-ace-attorney-nds/
-Skipping entry older than last_ts: https://lameazoid.com/review-your-doodles-are-bugged-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-dins-curse-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-shatter-pc/
-Skipping entry older than last_ts: https://lameazoid.com/2010-reading-list/
-Skipping entry older than last_ts: https://lameazoid.com/review-poker-night-at-the-inventory-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-julie-julia/
-Skipping entry older than last_ts: https://lameazoid.com/review-nintendo-game-watch-collection-nds/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-coraline/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-scott-pilgrim-vs-the-world/
-Skipping entry older than last_ts: https://lameazoid.com/2009-reading-list/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-transformers-revenge-of-the-fallen/
-Skipping entry older than last_ts: https://lameazoid.com/programming-part-2/
-Skipping entry older than last_ts: https://lameazoid.com/programming-part-1/
-Skipping entry older than last_ts: https://lameazoid.com/review-ds-kirby-super-star-ultra/
-Skipping entry older than last_ts: https://lameazoid.com/2008-reading-list/
-Skipping entry older than last_ts: https://lameazoid.com/botcon-2008/
-Skipping entry older than last_ts: https://lameazoid.com/review-movies-transformers/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-movie-jazz/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-cybertron-soundwave/
-Skipping entry older than last_ts: https://lameazoid.com/review-review-gba-castlevania-aria-of-sorrow/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-cybertron-crosswise-and-smokescreen/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-classics-optimus-prime/
-Skipping entry older than last_ts: https://lameazoid.com/review-super-dodge-ball-advanced-gba/
-Skipping entry older than last_ts: https://lameazoid.com/review-castlevania-portrait-of-ruin-nds/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-final-fantasy-vii-advent-children/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-cybertron-downshift/
-Skipping entry older than last_ts: https://lameazoid.com/review-metroid-prime-hunters-nds/
-Skipping entry older than last_ts: https://lameazoid.com/review-final-fantasy-ii-dawn-of-souls-gba/
-Skipping entry older than last_ts: https://lameazoid.com/review-anime-kikis-delivery-service/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-g1-insecticons/
-Skipping entry older than last_ts: https://lameazoid.com/review-gba-final-fantasy-i-dawn-of-souls/
-Skipping entry older than last_ts: https://lameazoid.com/review-metal-gear-solid-2-ps2/
-Skipping entry older than last_ts: https://lameazoid.com/review-anime-spirited-away/
-Skipping entry older than last_ts: https://lameazoid.com/review-transformers-energon-alpha-q/
-Skipping entry older than last_ts: https://lameazoid.com/review-anime-gunsmith-cats-and-riding-bean/
-Skipping entry older than last_ts: https://lameazoid.com/transformers-beast-wars-2-lio-convoy-and-galvatron/
-Skipping entry older than last_ts: https://lameazoid.com/review-pc-deus-ex/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-the-powerpuff-girls-movie/
-Skipping entry older than last_ts: https://lameazoid.com/review-final-fantasy-xi-beta-pc/
-Skipping entry older than last_ts: https://lameazoid.com/anime-central-2002/
-Skipping entry older than last_ts: https://lameazoid.com/review-pc-the-sims/
-Skipping entry older than last_ts: https://lameazoid.com/review-nes-kings-knight/
-Skipping entry older than last_ts: https://lameazoid.com/review-ps1-digimon-world/
-Skipping entry older than last_ts: https://lameazoid.com/review-genesis-zero-wing/
-Skipping entry older than last_ts: https://lameazoid.com/2001-llcc-solar-car-prominence-ii-hydrogen-fuel-cell/
-Skipping entry older than last_ts: https://lameazoid.com/2001-american-solar-challenge-llcc-stop/
-Skipping entry older than last_ts: https://lameazoid.com/review-gba-river-city-ransom-ex/
-Skipping entry older than last_ts: https://lameazoid.com/review-dreamcast-sonic-adventure/
-Skipping entry older than last_ts: https://lameazoid.com/review-movie-cool-as-ice/
-Skipping entry older than last_ts: https://lameazoid.com/review-disgaea-hour-of-darkness-ps2/
-Skipping entry older than last_ts: https://lameazoid.com/review-final-fantasy-vii-pc/
-Skipping entry older than last_ts: https://lameazoid.com/review-ps1-beast-wars-transmetals/
-Skipping entry older than last_ts: https://lameazoid.com/review-nes-ninja-gaiden/
-Skipping entry older than last_ts: https://lameazoid.com/review-ps1-fear-effect/
-Skipping entry older than last_ts: https://lameazoid.com/2000-formula-sun-grand-prix-topeka-ks/
-Skipping entry older than last_ts: https://lameazoid.com/review-game-boy-mega-man-dr-wilys-revenge/
-Skipping entry older than last_ts: https://lameazoid.com/review-ps1-mega-man-x4/
-Skipping entry older than last_ts: https://lameazoid.com/review-ps1-metal-gear-solid-2/
-Skipping entry older than last_ts: https://lameazoid.com/review-nes-snake-rattle-and-roll/
-Skipping entry older than last_ts: https://lameazoid.com/review-ghost-in-the-shell-ps1/
-Skipping entry older than last_ts: https://lameazoid.com/review-nes-mega-man-3/
-Skipping entry older than last_ts: https://lameazoid.com/review-n64-super-mario-64/
-Skipping entry older than last_ts: https://lameazoid.com/reviews-ps1-gran-turismo-2/
-Skipping entry older than last_ts: https://lameazoid.com/review-nes-rbi-baseball/
-Skipping entry older than last_ts: https://lameazoid.com/review-n64-mischief-makers/
-Skipping entry older than last_ts: https://lameazoid.com/review-nes-techmo-super-bowl/
-Skipping entry older than last_ts: https://lameazoid.com/review-nes-bubble-bobble/
-Skipping entry older than last_ts: https://lameazoid.com/review-game-boy-shadowgate-classic/
+Picking entry: Dungeons and Dragons - Eric the Cavalier https://lameazoid.com/posts/review-dungeons-and-dragons-eric-the-cavalier/
+Fetching readable content for URL: https://lameazoid.com/posts/review-dungeons-and-dragons-eric-the-cavalier/
+Fetched article length: 2586 characters
+Picked item: Dungeons and Dragons - Eric the Cavalier from Lameazoid
+Feed cap reached, stopping.
+Updated selection tracking for Lameazoid
 
 Processing feed: JoelChrono https://joelchrono.xyz/feed.xml
-No new entries.
-
-Processing feed: An Archaeopteryx https://anarchaeopteryx.bearblog.dev/feed/
-Picking entry: Shin Megami Tensei V: Vengeance - Shinjuku 3rd Block 166h07 https://anarchaeopteryx.bearblog.dev/2026-12-08-smtvv/
-Fetching readable content for URL: https://anarchaeopteryx.bearblog.dev/2026-12-08-smtvv/
-Fetched article length: 3035 characters
-Picked item: Shin Megami Tensei V: Vengeance - Shinjuku 3rd Block 166h07 from An Archaeopteryx
+Picking entry: Hectic workday, a chill evening https://joelchrono.xyz/blog/hectic-workday-chill-evening/
+Fetching readable content for URL: https://joelchrono.xyz/blog/hectic-workday-chill-evening/
+Fetched article length: 3952 characters
+Picked item: Hectic workday, a chill evening from JoelChrono
 Feed cap reached, stopping.
-Updated selection tracking for An Archaeopteryx
-
-Processing feed: Inventory Full https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss
-Picking entry: May Not Contain Spoilers https://bhagpuss.blogspot.com/2026/12/may-not-contain-spoilers.html
-Fetching readable content for URL: https://bhagpuss.blogspot.com/2026/12/may-not-contain-spoilers.html
-Fetched article length: 10936 characters
-Picked item: May Not Contain Spoilers from Inventory Full
-Feed cap reached, stopping.
-Updated selection tracking for Inventory Full
-
-Processing feed: Scripting News http://scripting.com/rss.xml
-Picking entry:  http://scripting.com/2026/12/08.html#a015825
-Fetching readable content for URL: http://scripting.com/2026/12/08.html#a015825
-Fetched article length: 8286 characters
-Picked item: (untitled) from Scripting News
-Feed cap reached, stopping.
-Updated selection tracking for Scripting News
-
-Processing feed: Tobold's Blog http://feeds2.feedburner.com/ToboldsBlog
-Picking entry: A better understanding of large language models http://tobolds.blogspot.com/2026/12/a-better-understanding-of-large.html
-Fetching readable content for URL: http://tobolds.blogspot.com/2026/12/a-better-understanding-of-large.html
-Fetched article length: 4279 characters
-Picked item: A better understanding of large language models from Tobold's Blog
-Feed cap reached, stopping.
-Updated selection tracking for Tobold's Blog
+Updated selection tracking for JoelChrono
 
 Processing feed: The Boardgames Chronicle https://theboardgameschronicle.com/feed/
-No new entries.
+Picking entry: Interview with Srdjan Jovanovski, designer of Dust in the Wind by PHALANX – now on Gamefound https://theboardgameschronicle.com/2026/12/09/interview-with-srdjan-jovanovski-designer-of-dust-in-the-wind-by-phalanx-now-on-gamefound/
+Fetching readable content for URL: https://theboardgameschronicle.com/2026/12/09/interview-with-srdjan-jovanovski-designer-of-dust-in-the-wind-by-phalanx-now-on-gamefound/
+Fetched article length: 26595 characters
+Picked item: Interview with Srdjan Jovanovski, designer of Dust in the Wind by PHALANX – now on Gamefound from The Boardgames Chronicle
+Feed cap reached, stopping.
+Updated selection tracking for The Boardgames Chronicle
 
 Processing feed: Hamatti https://hamatti.org/feed/feed.xml
-No new entries.
+Picking entry: The one rule in Magic that makes me feel like a schoolyard bully https://hamatti.org/posts/the-one-rule-in-magic-that-makes-me-feel-like-a-schoolyard-bully/
+Fetching readable content for URL: https://hamatti.org/posts/the-one-rule-in-magic-that-makes-me-feel-like-a-schoolyard-bully/
+Fetched article length: 4093 characters
+Picked item: The one rule in Magic that makes me feel like a schoolyard bully from Hamatti
+Feed cap reached, stopping.
+Updated selection tracking for Hamatti
 
 Processing feed: Going Commando http://swtorcommando.blogspot.com/feeds/posts/default?alt=rss
 Skipping entry older than last_ts: https://swtorcommando.blogspot.com/2026/12/masters-of-force-arrives-on-december.html
@@ -2001,36 +1170,64 @@ Skipping entry older than last_ts: https://lunasgaminglog.com/2026/10/06/my-sept
 Skipping entry older than last_ts: https://lunasgaminglog.com/2026/10/01/spooktober-play-along-with-me/
 Skipping entry older than last_ts: https://lunasgaminglog.com/2026/09/29/magical-blush-review/
 
-Processing feed: Margot Plays https://margotplays.substack.com/feed
-Picking entry: Lists: Games for when your mind is full https://margotplays.substack.com/p/lists-games-for-when-your-mind-is
-Fetching readable content for URL: https://margotplays.substack.com/p/lists-games-for-when-your-mind-is
-Fetched article length: 5609 characters
-Picked item: Lists: Games for when your mind is full from Margot Plays
-Feed cap reached, stopping.
-Updated selection tracking for Margot Plays
-
 Processing feed: theTangentSpace https://thetangent.space/feed.xml
 No new entries.
 
-Processing feed: Scopique https://scopique.com/feed/
-Picking entry: It’s a Process: Designing Lights https://scopique.com/2026/12/08/its-a-process-designing-lights/
-Fetching readable content for URL: https://scopique.com/2026/12/08/its-a-process-designing-lights/
-Fetched article length: 2820 characters
-Picked item: It’s a Process: Designing Lights from Scopique
-Feed cap reached, stopping.
-Updated selection tracking for Scopique
-
 Processing feed: Monsterlady's Diary https://monsterladysdiary.wordpress.com/feed/
+Picking entry: Promised to the Crown – Building Life in a New World https://monsterladysdiary.wordpress.com/2026/12/09/promised-to-the-crown-building-life-in-a-new-world/
+Fetching readable content for URL: https://monsterladysdiary.wordpress.com/2026/12/09/promised-to-the-crown-building-life-in-a-new-world/
+Fetched article length: 3369 characters
+Picked item: Promised to the Crown – Building Life in a New World from Monsterlady's Diary
+Feed cap reached, stopping.
+Updated selection tracking for Monsterlady's Diary
+
+Processing feed: Schneier on Security https://www.schneier.com/feed/
+Picking entry: Character.ai Wants to Sell Its Personal Data https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html
+Fetching readable content for URL: https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html
+Fetched article length: 916 characters
+Picked item: Character.ai Wants to Sell Its Personal Data from Schneier on Security
+Feed cap reached, stopping.
+Updated selection tracking for Schneier on Security
+
+Processing feed: Ongoing https://www.tbray.org/ongoing/ongoing.atom
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/12/02/YouTube-Is-Abusive
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/11/18/AI-Patterns
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/11/08/Long-Links
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/10/29/CoSocial-AGM
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/10/19/The-AI-Temptation
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/10/12/Aussie-Visit-2026
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/10/13/True-Things-About-X
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/10/10/Color-Study-Fuji-vs-Pixel
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/09/24/The-Purpose-Isnt-What-It-Does
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/09/18/On-Regulating-AI
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/09/08/Emily-Got-Canceled
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/09/01/Un-Racing
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/08/24/Text-Watermarking
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/08/13/Happiness
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/08/17/Prairie-Views
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/08/08/Kenkini-Sangban-Dununba
+Skipping entry older than last_ts: https://www.tbray.org/ongoing/When/202x/2026/08/03/Upside-Down
+
+Processing feed: Contains Moderate Peril http://www.containsmoderateperil.com/blog?format=rss
+Picking entry: Bloodline (1979) https://www.containsmoderateperil.com/blog/2026/12/8/bloodline-1979
+Fetching readable content for URL: https://www.containsmoderateperil.com/blog/2026/12/8/bloodline-1979
+Fetched article length: 1866 characters
+Picked item: Bloodline (1979) from Contains Moderate Peril
+Feed cap reached, stopping.
+Updated selection tracking for Contains Moderate Peril
+
+Processing feed: A Pixel Nomad https://pixelnomad.ca/feed/
 Total cap reached, stopping.
 
 === Feed Selection Statistics ===
-https://auricquantastrategies.space/feed/: 271 days since last selection (1 total)
-https://axxuy.xyz/blog/feed.xml: 265 days since last selection (3 total)
-https://alexiaunplugged.com/feed/: 259 days since last selection (1 total)
-https://www.timetoloot.com/feed/: 234 days since last selection (2 total)
-https://quartercircleforward.blog/feed/: 200 days since last selection (2 total)
-https://nkantar.com/blog/feed/: 177 days since last selection (2 total)
-https://aggronaut.com/feed/: 160 days since last selection (61 total)
-https://blog.kevinbrill.com/feeds/posts/default: 158 days since last selection (3 total)
-https://tomsgaming.com/feeds/posts/default: 145 days since last selection (38 total)
-https://scarybooster.blogspot.com/feeds/posts/default: 143 days since last selection (5 total)
+https://auricquantastrategies.space/feed/: 272 days since last selection (1 total)
+https://axxuy.xyz/blog/feed.xml: 266 days since last selection (3 total)
+https://alexiaunplugged.com/feed/: 260 days since last selection (1 total)
+https://www.timetoloot.com/feed/: 235 days since last selection (2 total)
+https://quartercircleforward.blog/feed/: 201 days since last selection (2 total)
+https://nkantar.com/blog/feed/: 178 days since last selection (2 total)
+https://aggronaut.com/feed/: 161 days since last selection (61 total)
+https://blog.kevinbrill.com/feeds/posts/default: 159 days since last selection (3 total)
+https://tomsgaming.com/feeds/posts/default: 146 days since last selection (38 total)
+https://scarybooster.blogspot.com/feeds/posts/default: 144 days since last selection (5 total)
