@@ -1,22 +1,22 @@
-# Daily Blogroll: 2026-12-11
+# Daily Blogroll: 2026-12-12
 
 ## Gaming
 
-- **<a href="https://tagn.wordpress.com/2026/12/10/over-the-hill-meteorites-and-the-pebble-economy/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm digs into Over the Hill’s pebble grind, where vehicle upgrades get expensive fast and meteorites become the best bet for funding your fleet.
-- **<a href="https://wowaltaddiction.blogspot.com/2026/12/the-alt-drought-is-over.html" target="_blank" rel="noopener noreferrer">MMO Casual</a>** -- Joar’s back on the WoW alt train, with a druid hitting cap in 9:34 and Blizzard’s Battle.net stats page exposing some gloriously alarming totals.
-- **<a href="https://goodgamelobby.substack.com/p/friday-follow-up-50-2026" target="_blank" rel="noopener noreferrer">Good Game Lobby</a>** -- Sey’s latest roundup spotlights Sandcastle, Mingle, Shroom and Gloom, Cassette Beasts 2002, and a near-10/10 GTA6 victory lap.
-- **<a href="https://kimimithegameeatingshemonster.com/2026/12/11/shining-force-gaiden-final-conflict-forced-familiarity/" target="_blank" rel="noopener noreferrer">Kimimi the Game Eating She-Monster</a>** -- Kimimi finds Shining Force Gaiden: Final Conflict brisk and fun, but a little too eager to recycle familiar Shining Force beats and setpieces.
-- **<a href="https://anarchaeopteryx.bearblog.dev/2026-12-10-smtvv/" target="_blank" rel="noopener noreferrer">An Archaeopteryx</a>** -- Anarchae spends a dense SMTV: Vengeance session exploring Kabukicho, fighting Fiends, and deciding they still prefer demons to human companions.
-- **<a href="https://bhagpuss.blogspot.com/2026/12/next-stop-valzyroth-going-down.html" target="_blank" rel="noopener noreferrer">Inventory Full</a>** -- Bhagpuss checks into EverQuest II’s Descent to Val'Zyroth and gets early good vibes plus a nostalgic detour through Corathus and old Monster Mission misery.
-- **<a href="http://tobolds.blogspot.com/2026/12/choosing-fire-emblem-game.html" target="_blank" rel="noopener noreferrer">Tobold&#x27;s Blog</a>** -- Tobold says Fire Emblem Engage is fun but messy, with DLC and skirmish scaling throwing balance badly out of whack.
-## Writing
-
-- **<a href="https://thinkroot.xyz/jurnal/dedicember" target="_blank" rel="noopener noreferrer">ThinkRoot</a>** -- Cristian uses Dedicember to thank Alex for sticking with blogging, praising his sincerity, independent streak, and rare kind of Romanian blog.
-- **<a href="https://aywren.com/2026/12/10/on-the-third-day-of-giftmas" target="_blank" rel="noopener noreferrer">Aywren&#x27;s Nook</a>** -- Aywren’s Giftmas haul adds a new MrBallen graphic novel, and this year’s hardback format makes the yearly tradition feel extra nice.
+- **<a href="https://tagn.wordpress.com/2026/12/11/wow-forever-more-sleeping-bags-and-some-class-quests/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm, battling sickness, still squeezed in more WoW Forever sleeping bag runs, leveling alts in Westfall before tackling the long cross-zone gauntlet.
+- **<a href="https://falsemachine.blogspot.com/2026/12/i-was-dragonmet.html" target="_blank" rel="noopener noreferrer">False Machine</a>** -- Patrick recaps Dragonmeet as a whirlwind of RPG creators, Mork Borg, DOOMSONG, Knock, and mixed feelings about where tabletop art is headed.
+- **<a href="https://priestwithacause.blogspot.com/2026/12/dodging-discourse.html" target="_blank" rel="noopener noreferrer">Priest with a Cause</a>** -- Shintar is happily leveling in WoW Forever while tuning out the doomposting, especially since RP servers seem blissfully detached from raid-and-efficiency drama.
+- **<a href="https://scopique.com/2026/12/11/the-2026-grand-theft-auto-vi-awards/" target="_blank" rel="noopener noreferrer">Scopique</a>** -- Scopique found the 2026 Game Awards mostly dull, but did perk up for Bioshock, KOTOR, and a side mention of Simpsons Hit & Run.
+- **<a href="https://thealmightybacklog.wordpress.com/2026/12/12/castlevania-dracula-x/" target="_blank" rel="noopener noreferrer">The Almighty Backlog</a>** -- Ellie revisits Castlevania: Dracula X as a tough, distinct SNES take on Rondo of Blood rather than a simple watered-down remake.
+- **<a href="https://www.containsmoderateperil.com/blog/2026/12/10/questa-character-database" target="_blank" rel="noopener noreferrer">Contains Moderate Peril</a>** -- Roger outlines the Questa Character Database, a LOTRO-focused system for canonical identities, evidence-based classification, and reversible voice-casting corrections.
+- **<a href="https://theboardgameschronicle.com/2026/12/11/carta-imperia-unboxing-overview/" target="_blank" rel="noopener noreferrer">The Boardgames Chronicle</a>** -- The Chronicler is sold on Carta Imperia: Rise of Rome, praising its Roman intrigue, simultaneous action choices, negotiation, and surprisingly smooth flow.
 ## General
 
-- **<a href="https://www.kgadams.net/rants/measles" target="_blank" rel="noopener noreferrer">Aging Gamer</a>** -- Kelly reflects on measles’ return, arguing complacency, misinformation, and bad risk math keep people from trusting effective MMR vaccination.
+- **<a href="https://endgameviable.com/post/2026/12/nfl-week-13/" target="_blank" rel="noopener noreferrer">Endgame Viable</a>** -- UltrViolet sums up a brutal NFL Week 13, with the Commanders losing to the Titans and their already-faint playoff hopes looking basically cooked.
+## Writing
+
+- **<a href="https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/" target="_blank" rel="noopener noreferrer">The Digital Antiquarian</a>** -- Jimmy points readers to a new Analog Antiquarian piece on The Two Gentlemen of Verona, more literary sightseeing than digital history this time.
+- **<a href="https://monsterladysdiary.wordpress.com/2026/12/12/escaping-the-jiralhanae-prison-fly-on-the-wall/" target="_blank" rel="noopener noreferrer">Monsterlady&#x27;s Diary</a>** -- Emily continues her Halo-flavored dream tale, trapped by Jiralhanae, meeting a young Elite ally, and getting dragged before Tartarus.
 ## Tech
 
-- **<a href="http://scripting.com/2026/12/10.html#a213539" target="_blank" rel="noopener noreferrer">Scripting News</a>** -- Dave Winer wonders why slapstick works, floats reviving BloggerCon, and quietly pitches the Scripting News nightly email without the obnoxious pop-up nonsense.
-- **<a href="https://warnercrocker.com/2026/12/09/cant-we-just-move-on-from-siri/" target="_blank" rel="noopener noreferrer">Life on the Wicked Stage</a>** -- Warner is thoroughly over Siri, arguing Apple’s still-beta assistant can’t reliably handle basics and is losing younger users to rival AI tools.
+- **<a href="https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/" target="_blank" rel="noopener noreferrer">Jeff Geerling</a>** -- Jeff shows how NanoVNA-DipStick makes the NanoVNA-H4 far friendlier for RF work, with a cleaner UI and straightforward firmware flashing steps.
+- **<a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html" target="_blank" rel="noopener noreferrer">Schneier on Security</a>** -- Bruce Schneier’s comments veer from squid to research fraud, highlighting attempts to detect suspicious random-number-generated data in scientific papers.
