@@ -1,20 +1,22 @@
-# Daily Blogroll: 2026-12-15
+# Daily Blogroll: 2026-12-16
 
 ## Gaming
 
-- **<a href="https://tagn.wordpress.com/2026/12/14/in-which-i-actually-shoot-something-with-my-archon-after-13-years/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm finally put his long-owned EVE Online Archon to real use, reflecting on CCP’s carrier changes and why the hull mostly spent years as luggage.
-- **<a href="https://www.readypixelone.com/blog/gta6-an-unexpected-love-affair" target="_blank" rel="noopener noreferrer">Ready Pixel One</a>** -- Pixel One argues GTA 6’s Lucia-and-Jason story lands because it treats crime, inequality, and love with surprising humanity instead of easy labels.
-- **<a href="https://oyito.substack.com/p/the-ace-attorney-files-part-1-intro" target="_blank" rel="noopener noreferrer">Oya&#x27;s Game Hub</a>** -- Oya celebrates the new Ace Attorney announcement and explains how Apollo Justice, localization, and language-learning made the series life-changing.
-- **<a href="https://sightingames.wordpress.com/2026/12/14/review-life-is-strange-reunion/" target="_blank" rel="noopener noreferrer">Sight-In Games</a>** -- Zack calls Life is Strange: Reunion a touching sendoff, with Max, Chloe, rewind powers, and a race to stop Caledon University from burning.
-- **<a href="https://swtorcommando.blogspot.com/2026/12/the-last-week-of-lots.html" target="_blank" rel="noopener noreferrer">Going Commando</a>** -- Shintar spends SWTOR’s final Legacy of the Sith week wrapping Hidden Chain achievements, banking tech fragments, and wondering when her off-server alts matter again.
-- **<a href="https://indiecator.org/2026/12/15/dressmaker-review/" target="_blank" rel="noopener noreferrer">Indiecator</a>** -- Magi’s sold on Dressmaker, a cozy shop sim where designing funeral dresses for nobles balances exacting craft details with surprisingly engaging story hooks.
-- **<a href="https://monsterladysdiary.wordpress.com/2026/12/14/when-only-kills-count/" target="_blank" rel="noopener noreferrer">Monsterlady&#x27;s Diary</a>** -- Emily revisits Mass Effect 3 multiplayer and Gears of War E-Day to argue scoreboards that overvalue kills can flatten the fun of support play.
+- **<a href="https://tagn.wordpress.com/2026/12/15/reviewing-my-2026-predictions/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm grades his 2026 gaming predictions, from EA and Xbox layoffs to WoW Midnight, with the usual sharp, mordant scorekeeping.
+- **<a href="https://dragonchasers.com/2026/12/15/atelier-ryza-dx-ends-on-a-low-note/" target="_blank" rel="noopener noreferrer">Dragonchasers</a>** -- Nimgimli liked Atelier Ryza DX’s characters and crafting, but the PlayStation controller UI and late-game grind ultimately wore the whole thing down.
+- **<a href="https://streetsinturmoil.com/2026/12/15/pirate-borg-whos-the-real-george-smith-session-3/" target="_blank" rel="noopener noreferrer">Streets &amp; Spores</a>** -- David’s Pirate Borg crew poker, corpse-interrogation, and swamp chaos make for a gloriously grim session in Port Fortune.
+- **<a href="https://leekscosycorner.com/2026/12/15/sandcastle-review/" target="_blank" rel="noopener noreferrer">Leeks Cosy Corner</a>** -- Krista says Sandcastle turns beach-building into soothing, messy fun, with lovely physics, unlocks, and a nice streak of playful chaos.
+- **<a href="https://anarchaeopteryx.bearblog.dev/2026-12-15-smtvv/" target="_blank" rel="noopener noreferrer">An Archaeopteryx</a>** -- Anarchae’s SMT V: Vengeance notes cover Tsukiyomi, side quests, Law points, and a relaxed detour before the next area.
+- **<a href="https://bhagpuss.blogspot.com/2026/12/silver-palace-more-first-impressions.html" target="_blank" rel="noopener noreferrer">Inventory Full</a>** -- Bhagpuss enjoys Silver Palace’s city and detective-job interview quest, while wondering how many near-identical gacha games anyone really needs.
 ## General
 
-- **<a href="https://inanage.com/2026/12/14/stress-loops/" target="_blank" rel="noopener noreferrer">In An Age</a>** -- Azuriel turns car shopping into a spreadsheet spiral, then bounces between EV angst and stress-relief runs in Hearthstone, Slay the Spire 2, and Balatro.
-- **<a href="http://www.heartlessgamer.com/2026/12/packers-lose-to-bills.html" target="_blank" rel="noopener noreferrer">Heartless Gamer</a>** -- Heartless watches the Packers blow a 30-13 lead to the Bills and sums up a brutal yearlong slide in one very tired sigh.
+- **<a href="https://www.containsmoderateperil.com/blog/2026/12/15/weight-loss-and-christmas" target="_blank" rel="noopener noreferrer">Contains Moderate Peril</a>** -- Roger reflects on losing 21 pounds, hitting a plateau, and sensibly calling a truce with dieting until Christmas is over.
+- **<a href="https://aywren.com/2026/12/15/on-the-eighth-day-of-giftmas" target="_blank" rel="noopener noreferrer">Aywren&#x27;s Nook</a>** -- Aywren’s Giftmas reveal is a new computer-chair floor mat, immediately deployed and apparently guarded from an attention-seeking cat.
 ## Tech
 
-- **<a href="https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html" target="_blank" rel="noopener noreferrer">Schneier on Security</a>** -- Bruce Schneier posts a quick heads-up that he’s speaking at Capricon 47 in Chicago on January 29.
-- **<a href="https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/" target="_blank" rel="noopener noreferrer">Jeff Geerling</a>** -- Jeff tears down an Apple Xserve RAID Battery Module and finds a 12-inch iBook G3/G4 battery tucked inside the aluminum shell.
-- **<a href="http://scripting.com/2026/12/14.html#a233223" target="_blank" rel="noopener noreferrer">Scripting News</a>** -- Dave Winer says the Markdown web rollout hit setbacks, apps are still recovering from outages, and daveAppServer users should update to 0.8.9 ASAP.
+- **<a href="http://www.crazykinux.ca/2026/12/crazykinux-musings-30-keeping-fire.html" target="_blank" rel="noopener noreferrer">CrazyKinux&#x27;s Musings</a>** -- CrazyKinux walks through a blog revamp built with ChatGPT, and why owning your own corner of the internet still matters.
+- **<a href="https://warnercrocker.com/2026/12/14/apple-delays-siri-recap-and-live-rewind/" target="_blank" rel="noopener noreferrer">Life on the Wicked Stage</a>** -- Warner notes Apple delayed Siri Recap and Live Rewind for Apple Watch after privacy backlash and a pretty lukewarm beta response.
+- **<a href="https://thinkroot.xyz/jurnal/conturi-de-discord-furate-si-giveaway-uri-false-cu-mrbeast" target="_blank" rel="noopener noreferrer">ThinkRoot</a>** -- Cristian breaks down Discord account theft and fake MrBeast giveaways, arguing infostealers make strong passwords and 2FA irrelevant once your PC is compromised.
+## Writing
+
+- **<a href="https://joelchrono.xyz/blog/blood-over-bright-haven/" target="_blank" rel="noopener noreferrer">JoelChrono</a>** -- Joel digs into Blood Over Bright Haven, a dark fantasy about sexism, class, magic, and a programming-flavored system with typewriters in the mix.
