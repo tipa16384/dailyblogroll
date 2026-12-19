@@ -1,22 +1,22 @@
-# Daily Blogroll: 2026-12-18
+# Daily Blogroll: 2026-12-19
 
 ## Gaming
 
-- **<a href="https://chasingdings.com/2026/12/17/two-weeks-of-daily-posts-start-yesterday/" target="_blank" rel="noopener noreferrer">Chasing Dings!</a>** -- Tipa kicks off daily posting by nuking spam comments and spotlighting TempusGameIt, a flexible game-tracking tool she’s already using to beat Nimgimli.
-- **<a href="https://tagn.wordpress.com/2026/12/17/the-steam-winter-sale-2026-has-begun/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm greets Steam’s Winter Sale with nostalgia, wishlist browsing, Steam Awards voting, and a shrug that sales don’t feel quite as special anymore.
-- **<a href="https://goodgamelobby.substack.com/p/50-most-anticipated-indie-games-of-2027" target="_blank" rel="noopener noreferrer">Good Game Lobby</a>** -- Sey trims a huge field into 50 indie games for 2027, highlighting favorites like Last Moon, Pirofauna, Crescent County, and Emberville.
-- **<a href="http://tobolds.blogspot.com/2026/12/is-anybody-letting-their-companions-die.html" target="_blank" rel="noopener noreferrer">Tobold&#x27;s Blog</a>** -- Tobold wonders whether anyone truly accepts permadeath in companion-heavy games like Fire Emblem, Pathfinder, Pillars of Eternity, and Star Wars: Zero Company.
-- **<a href="https://kimimithegameeatingshemonster.com/2026/12/18/gu-jian-qi-tan-2-too-much-of-a-good-thing/" target="_blank" rel="noopener noreferrer">Kimimi the Game Eating She-Monster</a>** -- Kimimi loves Gu Jian 2’s gorgeous wuxia spectacle and charming lead, but finds its flashy battles so easy they barely need player input.
-- **<a href="https://anarchaeopteryx.bearblog.dev/2026-12-17-smtvv/" target="_blank" rel="noopener noreferrer">An Archaeopteryx</a>** -- Anarchae pushes deeper into Shin Megami Tensei V: Vengeance, beating Yamoto-no-Orochi and wrestling with Shakan’s enemy aggro and flip mazes.
-## General
-
-- **<a href="https://www.tbray.org/ongoing/When/202x/2026/12/17/Caps-in-the-Cup" target="_blank" rel="noopener noreferrer">Ongoing</a>** -- Tim Bray savors Vancouver Whitecaps fever ahead of the 2026 MLS Cup Final, mixing fan joy, bike-to-stadium bliss, and season-ticket satisfaction.
-- **<a href="https://www.kgadams.net/tiny-thoughts/illogical" target="_blank" rel="noopener noreferrer">Aging Gamer</a>** -- Kelly revisits Star Trek: Voyager and shares a favorite Doctor moment from “Tinker, Tenor, Doctor, Spy,” complete with Robert Picardo’s opera-comedy chops.
-- **<a href="https://endgameviable.com/post/2026/12/nfl-week-14/" target="_blank" rel="noopener noreferrer">Endgame Viable</a>** -- UltrViolet recaps NFL Week 14 with cautious Washington Commanders optimism, a grim playoff math check, and praise for the surging 49ers.
-- **<a href="https://monsterladysdiary.wordpress.com/2026/12/17/taming-legends/" target="_blank" rel="noopener noreferrer">Monsterlady&#x27;s Diary</a>** -- Emily recounts a vivid Pokémon dream about gently befriending Palkia and winning over a wary Giratina in a ranch-like setting.
-## Writing
-
-- **<a href="https://aywren.com/2026/12/17/on-the-ninth-day-of-giftmas" target="_blank" rel="noopener noreferrer">Aywren&#x27;s Nook</a>** -- Aywren’s Giftmas reveal is Paulo Coelho’s The Alchemist, a beautiful physical copy she’s eyeing as an inspirational start to 2027.
+- **<a href="https://chasingdings.com/2026/12/18/day-2-guild-wars-playing-on-my-phone/" target="_blank" rel="noopener noreferrer">Chasing Dings!</a>** -- Tipa dives back into Guild Wars via its mobile port, then hits the classic MMO snag of Steam and ArenaNet characters not lining up.
+- **<a href="https://tagn.wordpress.com/2026/12/18/wow-forever-and-over-level-in-the-ruins-of-lordaeron/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm’s WoW Forever group steamrolls Hall of Thanes with fresh world buffs, grabs Boko’s wand, and starts eyeing the Ruins of Lordaeron.
+- **<a href="https://quartercircleforward.blog/2026/12/18/the-great-2026-catch-up-post/" target="_blank" rel="noopener noreferrer">Quarter Circle Forward</a>** -- Andrew speed-runs his 2026 backlog with E3 scorekeeping, Star Fox 64 remake praise, Fire Emblem: Fortune’s Weave thoughts, and a very Switch 2 year.
+- **<a href="https://frostilyte.ca/2026/12/18/10-cool-indie-games-from-2026/" target="_blank" rel="noopener noreferrer">Frostilyte Writes</a>** -- Frostilyte spotlights ten under-the-radar 2026 indies, with Denshattack leading the charge as an easy-to-start, hard-to-master obsession.
+- **<a href="https://www.filfre.net/2026/12/baldurs-gate-ii/" target="_blank" rel="noopener noreferrer">The Digital Antiquarian</a>** -- Jimmy digs into how Baldur’s Gate II became a sprawling CRPG classic through brutal crunch, huge ambition, and BioWare’s bubble-gum-and-duct-tape wizardry.
+- **<a href="https://thinkroot.xyz/jurnal/am-instalat-need-for-speed-most-wanted-2012-si-ura" target="_blank" rel="noopener noreferrer">ThinkRoot</a>** -- Cristian installs Need for Speed Most Wanted 2012 and immediately bounces off all the cutscenes, which doesn’t bode well for GTA 6 either.
+- **<a href="https://bhagpuss.blogspot.com/2026/12/still-more-silver-place-first.html" target="_blank" rel="noopener noreferrer">Inventory Full</a>** -- Bhagpuss keeps getting pulled back to Silver Palace for Silvernia’s huge, mashup city vibe, even if the open-world gacha feels a bit undercooked.
 ## Tech
 
-- **<a href="https://warnercrocker.com/2026/12/16/democrats-unveil-ai-bill-of-rights/" target="_blank" rel="noopener noreferrer">Life on the Wicked Stage</a>** -- Warner gives the House Democrats’ AI Bill of Rights a measured once-over, calling its ten-point framework unsurprising but a place to start.
+- **<a href="https://www.usebox.net/jjm/blog/programming-in-scheme/" target="_blank" rel="noopener noreferrer">usebox.net</a>** -- JJM gives CHICKEN Scheme a real shot for gamedev, finds raylib and Emacs surprisingly painless, and comes away genuinely liking Scheme.
+- **<a href="https://hamatti.org/posts/decidember-read-tims-blog/" target="_blank" rel="noopener noreferrer">Hamatti</a>** -- Juhis gives Tim Schilling’s Better Simple a well-earned shout, especially for its Django, Python, community, and career writing.
+- **<a href="https://scopique.com/2026/12/18/the-star-citizen-telemetry-cometh/" target="_blank" rel="noopener noreferrer">Scopique</a>** -- Scopique breaks down Star Citizen’s incoming telemetry upgrades: inbound PTU controls, passphrase security, network options, and better app support.
+## Writing
+
+- **<a href="https://lameazoid.com/posts/lack-of-motivation-to-write/" target="_blank" rel="noopener noreferrer">Lameazoid</a>** -- Ramen Junkie talks through blogging burnout, overthinking structure and feedback, and a pile of unfinished AI posts that got too big to wrangle.
+## General
+
+- **<a href="https://joelchrono.xyz/blog/dedicember-internet-friends/" target="_blank" rel="noopener noreferrer">JoelChrono</a>** -- Joel turns Dedicember into a heartfelt roll call for internet friends, celebrating their blogging, reading, coding, and assorted wonderful chaos.
