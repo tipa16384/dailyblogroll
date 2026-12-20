@@ -1,22 +1,22 @@
-# Daily Blogroll: 2026-12-19
+# Daily Blogroll: 2026-12-20
 
 ## Gaming
 
-- **<a href="https://chasingdings.com/2026/12/18/day-2-guild-wars-playing-on-my-phone/" target="_blank" rel="noopener noreferrer">Chasing Dings!</a>** -- Tipa dives back into Guild Wars via its mobile port, then hits the classic MMO snag of Steam and ArenaNet characters not lining up.
-- **<a href="https://tagn.wordpress.com/2026/12/18/wow-forever-and-over-level-in-the-ruins-of-lordaeron/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm’s WoW Forever group steamrolls Hall of Thanes with fresh world buffs, grabs Boko’s wand, and starts eyeing the Ruins of Lordaeron.
-- **<a href="https://quartercircleforward.blog/2026/12/18/the-great-2026-catch-up-post/" target="_blank" rel="noopener noreferrer">Quarter Circle Forward</a>** -- Andrew speed-runs his 2026 backlog with E3 scorekeeping, Star Fox 64 remake praise, Fire Emblem: Fortune’s Weave thoughts, and a very Switch 2 year.
-- **<a href="https://frostilyte.ca/2026/12/18/10-cool-indie-games-from-2026/" target="_blank" rel="noopener noreferrer">Frostilyte Writes</a>** -- Frostilyte spotlights ten under-the-radar 2026 indies, with Denshattack leading the charge as an easy-to-start, hard-to-master obsession.
-- **<a href="https://www.filfre.net/2026/12/baldurs-gate-ii/" target="_blank" rel="noopener noreferrer">The Digital Antiquarian</a>** -- Jimmy digs into how Baldur’s Gate II became a sprawling CRPG classic through brutal crunch, huge ambition, and BioWare’s bubble-gum-and-duct-tape wizardry.
-- **<a href="https://thinkroot.xyz/jurnal/am-instalat-need-for-speed-most-wanted-2012-si-ura" target="_blank" rel="noopener noreferrer">ThinkRoot</a>** -- Cristian installs Need for Speed Most Wanted 2012 and immediately bounces off all the cutscenes, which doesn’t bode well for GTA 6 either.
-- **<a href="https://bhagpuss.blogspot.com/2026/12/still-more-silver-place-first.html" target="_blank" rel="noopener noreferrer">Inventory Full</a>** -- Bhagpuss keeps getting pulled back to Silver Palace for Silvernia’s huge, mashup city vibe, even if the open-world gacha feels a bit undercooked.
-## Tech
-
-- **<a href="https://www.usebox.net/jjm/blog/programming-in-scheme/" target="_blank" rel="noopener noreferrer">usebox.net</a>** -- JJM gives CHICKEN Scheme a real shot for gamedev, finds raylib and Emacs surprisingly painless, and comes away genuinely liking Scheme.
-- **<a href="https://hamatti.org/posts/decidember-read-tims-blog/" target="_blank" rel="noopener noreferrer">Hamatti</a>** -- Juhis gives Tim Schilling’s Better Simple a well-earned shout, especially for its Django, Python, community, and career writing.
-- **<a href="https://scopique.com/2026/12/18/the-star-citizen-telemetry-cometh/" target="_blank" rel="noopener noreferrer">Scopique</a>** -- Scopique breaks down Star Citizen’s incoming telemetry upgrades: inbound PTU controls, passphrase security, network options, and better app support.
+- **<a href="https://chasingdings.com/2026/12/19/day-3-dominus-automa-again/" target="_blank" rel="noopener noreferrer">Chasing Dings!</a>** -- Tipa says Dominus Automa’s autobattler MMO hook works because it streamlines grind while keeping the real MMO fun—party play, theorycrafting, gear flexing, and chatter.
+- **<a href="https://tagn.wordpress.com/2026/12/19/friday-bullet-points-on-saturday-about-the-end-of-ea-and-other-items/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm runs through EA’s final rebrand, CCP’s EVE Online data exposure, and Nintendo finally noticing low-effort knockoff games.
+- **<a href="https://pixelnomad.ca/2026/12/18/eve-winter-nexus-again/" target="_blank" rel="noopener noreferrer">A Pixel Nomad</a>** -- Stargrace is back in EVE Online for Winter Nexus, mostly because community still beats the game’s samey, grindier-than-last-year event design.
+- **<a href="http://tobolds.blogspot.com/2026/12/negative-value-board-games.html" target="_blank" rel="noopener noreferrer">Tobold&#x27;s Blog</a>** -- Tobold decides Kinfire: Chronicles is a rare board game worth less than the time and shelf space needed to reset and keep it.
 ## Writing
 
-- **<a href="https://lameazoid.com/posts/lack-of-motivation-to-write/" target="_blank" rel="noopener noreferrer">Lameazoid</a>** -- Ramen Junkie talks through blogging burnout, overthinking structure and feedback, and a pile of unfinished AI posts that got too big to wrangle.
+- **<a href="https://wordsundermyname.wordpress.com/2026/12/19/12-19-2026-post-game-carnage-report/" target="_blank" rel="noopener noreferrer">Words Under My Name</a>** -- Blockade85 reflects on a draining year, feeling valued at work, and wanting more room next year for writing, hobbies, and basic self-care.
+- **<a href="https://nicole.express/2026/its-seven-fifteen-do-you-know-where-your-typewriter-is.html" target="_blank" rel="noopener noreferrer">nicole express</a>** -- Nicole takes a quick look at the minimalist Silver-Reed 715 typewriter, its likely 1980s origins, and the stripped-down features that still make it appealing.
 ## General
 
-- **<a href="https://joelchrono.xyz/blog/dedicember-internet-friends/" target="_blank" rel="noopener noreferrer">JoelChrono</a>** -- Joel turns Dedicember into a heartfelt roll call for internet friends, celebrating their blogging, reading, coding, and assorted wonderful chaos.
+- **<a href="https://thetangent.space/2026/digest82/" target="_blank" rel="noopener noreferrer">theTangentSpace</a>** -- Tan’s week mixes school Christmas chaos, late-night Neon Genesis Evangelion, a little Majora’s Mask, and reading Hesiod, Dune Messiah, and the Iliad.
+- **<a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html" target="_blank" rel="noopener noreferrer">Schneier on Security</a>** -- Bruce Schneier keeps it light with a two-hour Monterey Bay Aquarium squid tank video, ideal background watching with bonus ink-explosion chaos.
+- **<a href="https://www.containsmoderateperil.com/blog/2026/12/18/a-year-older" target="_blank" rel="noopener noreferrer">Contains Moderate Peril</a>** -- Roger marks turning 59 with a calm, thoughtful post about mortality, gratitude, and making sure future plans don’t crowd out living now.
+- **<a href="https://anarchaeopteryx.bearblog.dev/2026-12-18-week-51-digest/" target="_blank" rel="noopener noreferrer">An Archaeopteryx</a>** -- Anarchae’s short digest covers adopting a shy black cat, opting out of holiday expectations, and a little Survivor and SMTVV on the side.
+- **<a href="https://aywren.com/2026/12/19/on-the-eleventh-day-of-giftmas" target="_blank" rel="noopener noreferrer">Aywren&#x27;s Nook</a>** -- Aywren’s latest Giftmas reveal is a blue Final Fantasy IV 35th Anniversary water bottle covered in charming character sprites.
+## Tech
+
+- **<a href="http://scripting.com/2026/12/19.html#a233738" target="_blank" rel="noopener noreferrer">Scripting News</a>** -- Dave Winer argues browsers should keep supporting HTTP and also pitches Manton’s micro.blog-style distribution tools as a product people would actually pay for.
