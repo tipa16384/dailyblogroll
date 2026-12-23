@@ -1,20 +1,22 @@
-# Daily Blogroll: 2026-12-22
+# Daily Blogroll: 2026-12-23
 
 ## Gaming
 
-- **<a href="https://tagn.wordpress.com/2026/12/21/my-steam-replay-for-2026/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm digs through Steam Replay 2026, where No Man’s Sky leads a slightly messy year of 14-ish tracked games and a surprising pile of achievements.
-- **<a href="https://buried-treasure.org/2026/12/a-whole-bunch-of-great-indie-games/" target="_blank" rel="noopener noreferrer">Buried Treasure</a>** -- John rounds up a stack of standout indies, shouting out Hack 42, Woim, Athanasia, and Underkeep with his usual deep-cut enthusiasm.
-- **<a href="https://blog.zarfhome.com/2026/12/samurai-vs-ninja" target="_blank" rel="noopener noreferrer">Zarf Updates</a>** -- Andrew Plotkin previews the interactive adaptation of Jason Shiga’s Samurai vs Ninja, with samurai and ninja paths headed to Steam and Itch in January.
-- **<a href="https://frostilyte.ca/2026/12/21/a-quick-look-at-the-king-is-watchings-latest-update/" target="_blank" rel="noopener noreferrer">Frostilyte Writes</a>** -- Frostilyte checks in on The King Is Watching’s Conquest & Crowns of Legends update, praising Conquest mode and the handy new in-game encyclopedia entries.
-- **<a href="https://anarchaeopteryx.bearblog.dev/2026-12-21-smtvv/" target="_blank" rel="noopener noreferrer">An Archaeopteryx</a>** -- Anarchae logs more Shin Megami Tensei V: Vengeance progress, from Abdiel and Tao to Pale Rider, grinding through Ueno toward the Empyrean.
+- **<a href="https://tagn.wordpress.com/2026/12/22/over-the-hill-desert-cruising-updates-and-plans/" target="_blank" rel="noopener noreferrer">The Ancient Gaming Noob</a>** -- Wilhelm keeps roaming Over the Hill’s Tassili N’ajjer Desert, chasing meteorites, wildlife photos, and upgrades while testing the speedy Grand Woodman wagon.
+- **<a href="https://chasingdings.com/2026/12/22/day-6-kunark-in-everquest-legends/" target="_blank" rel="noopener noreferrer">Chasing Dings!</a>** -- Tipa finds EverQuest Legends’ Kunark pricey and uneven, with reworked Cabilis, thinner old zones, and raids and epics that don’t always feel worth it.
+- **<a href="https://streetsinturmoil.com/2026/12/22/gunderholfen-residential-takeover-session-39/" target="_blank" rel="noopener noreferrer">Streets &amp; Spores</a>** -- David’s Gunderholfen crew finally escapes the dungeon, swats minotaurs, recruits peasants for the Dragon Ranch, and uses a short session to reset.
+## Writing
+
+- **<a href="https://musingsoverpintsandcoffee.wordpress.com/2026/12/22/my-year-in-blogging/" target="_blank" rel="noopener noreferrer">Musing over Pints and Coffee</a>** -- Joar’s year-end blog check says steady posting mattered more than flashy traffic, even as LinkedIn drove readers to his retirement-transition posts.
+- **<a href="https://aywren.com/2026/12/22/on-the-thirteenth-day-of-giftmas" target="_blank" rel="noopener noreferrer">Aywren&#x27;s Nook</a>** -- Aywren unwraps Dragonlance Legends for Giftmas and is happily building a Dragonlance bookshelf she’s clearly ready to revisit.
+- **<a href="https://swtorcommando.blogspot.com/2026/12/slowing-down-after-15-years.html" target="_blank" rel="noopener noreferrer">Going Commando</a>** -- Shintar reflects on 15 years of blogging SWTOR, blaming YouTube brain-fog and slower game updates for posting less these days.
 ## General
 
-- **<a href="https://chasingdings.com/2026/12/21/day-5-torturing-family-with-3d-printing/" target="_blank" rel="noopener noreferrer">Chasing Dings!</a>** -- Tipa turns Christmas gifting into benevolent chaos with a fiendish 3D-printed puzzle box, plus a Frosthaven night and a tiny thieving Rattata.
-- **<a href="https://bhagpuss.blogspot.com/2026/12/inventory-full-advent-calendar-2026-day_01600418007.html" target="_blank" rel="noopener noreferrer">Inventory Full</a>** -- Bhagpuss keeps the advent calendar simple today with two versions of Mistletoe, from Sophia Stel and the Indigo Girls.
-- **<a href="https://lameazoid.com/posts/photos-2026-downtown-decatur-christmas-cards/" target="_blank" rel="noopener noreferrer">Lameazoid</a>** -- Ramen Junkie shares a photo walk through downtown Decatur’s oversized Christmas cards, and says this year’s batch looks better than usual.
-- **<a href="https://joelchrono.xyz/blog/podcasts-recap-2026/" target="_blank" rel="noopener noreferrer">JoelChrono</a>** -- Joel recaps a lighter podcast year, with gaming shows still leading the way as music and YouTube increasingly take over his listening time.
+- **<a href="https://endgameviable.com/post/2026/12/nfl-week-15/" target="_blank" rel="noopener noreferrer">Endgame Viable</a>** -- UltrViolet is done believing in the Commanders after a brutal Falcons collapse, with Jayden Daniels, coaching, and playoff hopes all looking shaky.
+- **<a href="https://hamatti.org/posts/merry-christmas-2026/" target="_blank" rel="noopener noreferrer">Hamatti</a>** -- Juhis keeps it simple with a warm holiday note, gratitude for new people this year, and a promise of the usual annual deep dive next week.
+- **<a href="https://www.containsmoderateperil.com/blog/2026/12/20/christmas-lights" target="_blank" rel="noopener noreferrer">Contains Moderate Peril</a>** -- Roger trades games for a holiday stroll through Petts Wood, admiring the polished, affluent Christmas lights of St Georges Road.
 ## Tech
 
-- **<a href="https://scopique.com/2026/12/21/vvd/" target="_blank" rel="noopener noreferrer">Scopique</a>** -- Scopique takes a closer look at VVD, a flashy-but-capable worldbuilding, prose, and campaign tool with structured AI features but no generative AI.
-- **<a href="https://thinkroot.xyz/jurnal/trei-aplicatii-terminate-o-gramada-de-situri-refacute-si-laptopul-mutat-pe-cachyos" target="_blank" rel="noopener noreferrer">ThinkRoot</a>** -- Cristian wraps Lanruj, Ratres, and the newly renamed Aton, while also overhauling sites and moving his laptop to CachyOS.
-- **<a href="http://scripting.com/2026/12/21.html#a191036" target="_blank" rel="noopener noreferrer">Scripting News</a>** -- Dave Winer says FeedLand is coming back after a security issue, now upgraded, MIT-licensed, and still pushing harder on RSS 2.0.
+- **<a href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html" target="_blank" rel="noopener noreferrer">Schneier on Security</a>** -- Bruce Schneier says Meta’s new Muse ‘interests’ connector is basically ad targeting from AI chats, with familiar default-on privacy creep for newcomers.
+- **<a href="http://tobolds.blogspot.com/2026/12/getting-value-out-of-new-tools.html" target="_blank" rel="noopener noreferrer">Tobold&#x27;s Blog</a>** -- Tobold says Paradox’s AI mess looks less like a tech problem than classic bad management around training, workflows, and unrealistic productivity demands.
+- **<a href="https://warnercrocker.com/2026/12/22/can-we-please-get-back-to-basics/" target="_blank" rel="noopener noreferrer">Life on the Wicked Stage</a>** -- Warner is tired of AI feature mania when maps, robots, and Mac warnings still bungle basics that should already work reliably.
