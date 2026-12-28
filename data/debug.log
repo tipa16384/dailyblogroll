@@ -1,5 +1,5 @@
 First pass: checking feeds for recent activity...
-Checked Chasing Dings!: recent_activity=True
+Checked Chasing Dings!: recent_activity=False
 Checked An Archaeopteryx: recent_activity=True
 Checked Musing over Pints and Coffee: recent_activity=False
 Checked MMO Casual: recent_activity=False
@@ -9,13 +9,13 @@ Checked Words Under My Name: recent_activity=False
 Checked Dragonchasers: recent_activity=False
 Checked Inventory Full: recent_activity=True
 Checked Scopique: recent_activity=False
-Checked The Friendly Necromancer: recent_activity=True
+Checked The Friendly Necromancer: recent_activity=False
 Checked The Ancient Gaming Noob: recent_activity=True
 Checked Lisette's Mxtadventures: recent_activity=False
 Checked Monsterlady's Diary: recent_activity=False
 Checked Nik Kantar: recent_activity=False
 Checked The Ghastly Mirror: recent_activity=False
-Checked Frostilyte Writes: recent_activity=False
+Checked Frostilyte Writes: recent_activity=True
 Checked Scripting News: recent_activity=True
 Checked Coding Horror: recent_activity=False
 Checked Schneier on Security: recent_activity=False
@@ -27,10 +27,10 @@ Checked Bio Break: recent_activity=False
 Checked In An Age: recent_activity=False
 Checked A Pixel Nomad: recent_activity=False
 Checked Aywren's Nook: recent_activity=False
-Checked The Boardgames Chronicle: recent_activity=False
+Checked The Boardgames Chronicle: recent_activity=True
 Checked Mailvaltar: recent_activity=False
 Checked Smith Talks Tech: recent_activity=False
-Checked CrazyKinux's Musings: recent_activity=True
+Checked CrazyKinux's Musings: recent_activity=False
 Checked Tofutush's Blog: recent_activity=False
 Checked Indiecator: recent_activity=False
 Checked Ready Pixel One: recent_activity=False
@@ -39,26 +39,26 @@ Checked Time to Loot: recent_activity=False
 Checked Axxuy: recent_activity=False
 Checked Hamatti: recent_activity=False
 Checked West Karana: recent_activity=False
-Checked Going Commando: recent_activity=True
+Checked Going Commando: recent_activity=False
 Checked Priest with a Cause: recent_activity=False
 Checked Grumpy Gamer: recent_activity=False
-Checked usebox.net: recent_activity=True
-Checked Kimimi the Game Eating She-Monster: recent_activity=False
+Checked usebox.net: recent_activity=False
+Checked Kimimi the Game Eating She-Monster: recent_activity=True
 Checked Cliffski's Blog: recent_activity=False
-Checked Life on the Wicked Stage: recent_activity=False
+Checked Life on the Wicked Stage: recent_activity=True
 Checked Luna's Gaming Log: recent_activity=False
 Checked Leeks Cosy Corner: recent_activity=False
-Checked Zarf Updates: recent_activity=True
+Checked Zarf Updates: recent_activity=False
 Checked The Almighty Backlog: recent_activity=False
 Checked READ ONLY MEMO: recent_activity=False
 Checked nicole express: recent_activity=False
 Checked Quarter Circle Forward: recent_activity=False
 Checked Buried Treasure: recent_activity=False
-Checked Margot Plays: recent_activity=False
+Checked Margot Plays: recent_activity=True
 Checked Sweetie Games: recent_activity=False
 Checked Good Game Lobby: recent_activity=False
 Checked Alexia Unplugged: recent_activity=False
-Checked Oya's Game Hub: recent_activity=False
+Checked Oya's Game Hub: recent_activity=True
 Checked Sid's Blog: recent_activity=False
 Checked Tom's Gaming Vault: recent_activity=False
 Checked Donkeyspace: recent_activity=False
@@ -76,50 +76,54 @@ Checked Jeff Geerling: recent_activity=False
 Checked Why I Game: recent_activity=False
 Checked Sight-In Games: recent_activity=False
 Checked Owlblog: recent_activity=False
-Checked Lameazoid: recent_activity=True
+Checked Lameazoid: recent_activity=False
 Checked Point, Click, Repeat: recent_activity=False
 Checked ThinkRoot: recent_activity=False
-Checked JoelChrono: recent_activity=False
-Checked GridRanger: recent_activity=True
+Checked JoelChrono: recent_activity=True
+Checked GridRanger: recent_activity=False
 Checked theTangentSpace: recent_activity=False
 Checked Many Welps: recent_activity=False
 Checked Through Wolfy's Eyes: recent_activity=False
 Checked Casual Aggro: recent_activity=False
 Checked I Can't Think of a Name for this Website: recent_activity=False
-Checked Aging Gamer: recent_activity=True
+Checked Aging Gamer: recent_activity=False
 Checked Nerd Girl Thoughts: recent_activity=False
 Required feeds (always first): ['Chasing Dings!', 'The Ancient Gaming Noob', 'West Karana']
 Other feeds to be sorted by selection history: ['An Archaeopteryx', 'Musing over Pints and Coffee', 'MMO Casual', 'Heartless Gamer', 'Tales of the Aggronaut', 'Words Under My Name', 'Dragonchasers', 'Inventory Full', 'Scopique', 'The Friendly Necromancer', "Lisette's Mxtadventures", "Monsterlady's Diary", 'Nik Kantar', 'The Ghastly Mirror', 'Frostilyte Writes', 'Scripting News', 'Coding Horror', 'Schneier on Security', 'Ongoing', "Jamie Zawinski's Blog", "Tobold's Blog", 'Contains Moderate Peril', 'Bio Break', 'In An Age', 'A Pixel Nomad', "Aywren's Nook", 'The Boardgames Chronicle', 'Mailvaltar', 'Smith Talks Tech', "CrazyKinux's Musings", "Tofutush's Blog", 'Indiecator', 'Ready Pixel One', 'WCRobinson', 'Time to Loot', 'Axxuy', 'Hamatti', 'Going Commando', 'Priest with a Cause', 'Grumpy Gamer', 'usebox.net', 'Kimimi the Game Eating She-Monster', "Cliffski's Blog", 'Life on the Wicked Stage', "Luna's Gaming Log", 'Leeks Cosy Corner', 'Zarf Updates', 'The Almighty Backlog', 'READ ONLY MEMO', 'nicole express', 'Quarter Circle Forward', 'Buried Treasure', 'Margot Plays', 'Sweetie Games', 'Good Game Lobby', 'Alexia Unplugged', "Oya's Game Hub", "Sid's Blog", "Tom's Gaming Vault", 'Donkeyspace', 'Leaded Solder', 'Endgame Viable', 'Auric Quanta Strategies', 'False Machine', 'Full Time Casual', 'The Digital Antiquarian', 'Retro XP', 'Westhorpe.net', 'Streets & Spores', 'Scarybooster', 'Jeff Geerling', 'Why I Game', 'Sight-In Games', 'Owlblog', 'Lameazoid', 'Point, Click, Repeat', 'ThinkRoot', 'JoelChrono', 'GridRanger', 'theTangentSpace', 'Many Welps', "Through Wolfy's Eyes", 'Casual Aggro', "I Can't Think of a Name for this Website", 'Aging Gamer', 'Nerd Girl Thoughts']
 Feed selection priority order (other feeds):
   Lisette's Mxtadventures: Never selected
-  Auric Quanta Strategies: 289 days since last selection
-  Alexia Unplugged: 277 days since last selection
-  Time to Loot: 252 days since last selection
-  Nik Kantar: 195 days since last selection
-  Tales of the Aggronaut: 178 days since last selection
-  Full Time Casual: 176 days since last selection
-  Tom's Gaming Vault: 163 days since last selection
-  Scarybooster: 161 days since last selection
-  Smith Talks Tech: 159 days since last selection
+  Auric Quanta Strategies: 290 days since last selection
+  Alexia Unplugged: 278 days since last selection
+  Time to Loot: 253 days since last selection
+  Nik Kantar: 196 days since last selection
+  Tales of the Aggronaut: 179 days since last selection
+  Full Time Casual: 177 days since last selection
+  Tom's Gaming Vault: 164 days since last selection
+  Scarybooster: 162 days since last selection
+  Smith Talks Tech: 160 days since last selection
+
+Processing feed: The Ancient Gaming Noob https://tagn.wordpress.com/feed/
+Picking entry: TAGN Fantasy Critic League 2027 – Sign up and Rules for 2027 https://tagn.wordpress.com/2026/12/27/tagn-fantasy-critic-league-2027-sign-up-and-rules-for-2027/
+Fetching readable content for URL: https://tagn.wordpress.com/2026/12/27/tagn-fantasy-critic-league-2027-sign-up-and-rules-for-2027/
+Fetched article length: 5102 characters
+Picked item: TAGN Fantasy Critic League 2027 – Sign up and Rules for 2027 from The Ancient Gaming Noob
+Feed cap reached, stopping.
+Updated selection tracking for The Ancient Gaming Noob
 
 Processing feed: West Karana https://westkarana.blog/feed/
 No new entries.
 
-Processing feed: The Ancient Gaming Noob https://tagn.wordpress.com/feed/
-Picking entry: My Books of 2026 https://tagn.wordpress.com/2026/12/26/my-books-of-2026/
-Fetching readable content for URL: https://tagn.wordpress.com/2026/12/26/my-books-of-2026/
-Fetched article length: 6146 characters
-Picked item: My Books of 2026 from The Ancient Gaming Noob
-Feed cap reached, stopping.
-Updated selection tracking for The Ancient Gaming Noob
-
 Processing feed: Chasing Dings! https://chasingdings.com/feed/
-Picking entry: Day 9: Epic weekend https://chasingdings.com/2026/12/26/day-9-epic-weekend/
-Fetching readable content for URL: https://chasingdings.com/2026/12/26/day-9-epic-weekend/
-Fetched article length: 7662 characters
-Picked item: Day 9: Epic weekend from Chasing Dings!
-Feed cap reached, stopping.
-Updated selection tracking for Chasing Dings!
+Skipping entry older than last_ts: https://chasingdings.com/2026/12/26/day-9-epic-weekend/
+Skipping entry older than last_ts: https://chasingdings.com/2026/12/24/day-8-lost-in-a-labyrinth/
+Skipping entry older than last_ts: https://chasingdings.com/2026/12/23/day-7-the-worst-frosthaven-scenario/
+Skipping entry older than last_ts: https://chasingdings.com/2026/12/22/day-6-kunark-in-everquest-legends/
+Skipping entry older than last_ts: https://chasingdings.com/2026/12/21/day-5-torturing-family-with-3d-printing/
+Skipping entry older than last_ts: https://chasingdings.com/2026/12/20/day-4-its-christmas-in-malifaux/
+Skipping entry older than last_ts: https://chasingdings.com/2026/12/19/day-3-dominus-automa-again/
+Skipping entry older than last_ts: https://chasingdings.com/2026/12/18/day-2-guild-wars-playing-on-my-phone/
+Skipping entry older than last_ts: https://chasingdings.com/2026/12/17/two-weeks-of-daily-posts-start-yesterday/
+Skipping entry older than last_ts: https://chasingdings.com/2026/11/19/final-fantasy-resonance-more-exvius-than-brave/
 
 Processing feed: Lisette's Mxtadventures https://lisettesmxtadventures.wordpress.com/feed/?alt=rss
 No new entries.
@@ -591,9 +595,13 @@ Processing feed: Sid's Blog https://0xsid.com/blog/rss.xml
 No new entries.
 
 Processing feed: Jamie Zawinski's Blog https://cdn.jwz.org/blog/feed/
-Picking entry: Today in Google broke the internet: error messages are for suckers https://www.jwz.org/blog/2026/12/today-in-google-broke-the-internet-error-messages-are-for-suckers/
-Fetching readable content for URL: https://www.jwz.org/blog/2026/12/today-in-google-broke-the-internet-error-messages-are-for-suckers/
-HTTP error processing entry: 403 Client Error: Forbidden for url: https://www.jwz.org/blog/2026/12/today-in-google-broke-the-internet-error-messages-are-for-suckers/
+Picking entry: 2026 music wrap-up, and mixtape 262 https://www.jwz.org/blog/2026/12/2026-music-wrap-up-and-mixtape-262/
+Fetching readable content for URL: https://www.jwz.org/blog/2026/12/2026-music-wrap-up-and-mixtape-262/
+HTTP error processing entry: 403 Client Error: Forbidden for url: https://www.jwz.org/blog/2026/12/2026-music-wrap-up-and-mixtape-262/
+Picking entry: Copper heist https://www.jwz.org/blog/2026/12/copper-heist/
+Fetching readable content for URL: https://www.jwz.org/blog/2026/12/copper-heist/
+HTTP error processing entry: 403 Client Error: Forbidden for url: https://www.jwz.org/blog/2026/12/copper-heist/
+Skipping already seen entry: https://www.jwz.org/blog/2026/12/today-in-google-broke-the-internet-error-messages-are-for-suckers/
 Skipping already seen entry: https://www.jwz.org/blog/2026/12/the-king-in-red-4/
 Skipping already seen entry: https://www.jwz.org/blog/2026/12/its-a-christmas-miracle/
 Skipping already seen entry: https://www.jwz.org/blog/2026/12/inside-silicon-valleys-obsession-with-witches-and-astrology/
@@ -601,8 +609,6 @@ Skipping already seen entry: https://www.jwz.org/blog/2026/12/jizz-hands/
 Skipping already seen entry: https://www.jwz.org/blog/2026/12/meta-seeded-82-tb-of-pirated-books-in-largest-known-piracy-operation-in-history/
 Skipping already seen entry: https://www.jwz.org/blog/2026/12/chip-heist/
 Skipping already seen entry: https://www.jwz.org/blog/2026/12/git-annoyances/
-Skipping already seen entry: https://www.jwz.org/blog/2026/12/family-go-to-the-bad-house/
-Skipping already seen entry: https://www.jwz.org/blog/2026/12/nations-gentrified-neighborhoods-threatened-by-aristocratization/
 
 Processing feed: Point, Click, Repeat https://welshtroll.co.uk/feed/
 Skipping entry older than last_ts: https://welshtroll.co.uk/post/2026-the-alchemist-of-torchlight-2-is-stirring.html
@@ -612,7 +618,21 @@ Skipping entry older than last_ts: https://welshtroll.co.uk/post/2026-when-help-
 Skipping entry older than last_ts: https://welshtroll.co.uk/post/2026-a-watched-pot-never-boils.html
 
 Processing feed: Coding Horror https://blog.codinghorror.com/rss/
-No new entries.
+Skipping entry older than last_ts: https://blog.codinghorror.com/suffering-as-a-feature/
+Skipping entry older than last_ts: https://blog.codinghorror.com/if-we-do-not-stop-to-help-each-other-what-do-we-become/
+Skipping entry older than last_ts: https://blog.codinghorror.com/you-cant-vibe-code-love/
+Skipping entry older than last_ts: https://blog.codinghorror.com/every-choice-changes-everything-the-show/
+Skipping entry older than last_ts: https://blog.codinghorror.com/thank-you-for-being-a-friend/
+Skipping entry older than last_ts: https://blog.codinghorror.com/launching-the-rural-guaranteed-minimum-income-initiative/
+Skipping entry older than last_ts: https://blog.codinghorror.com/the-road-not-taken-is-guaranteed-minimum-income/
+Skipping entry older than last_ts: https://blog.codinghorror.com/lets-talk-about-the-american-dream/
+Skipping entry older than last_ts: https://blog.codinghorror.com/stay-gold-america/
+Skipping entry older than last_ts: https://blog.codinghorror.com/the-great-filter-comes-for-us-all/
+Skipping entry older than last_ts: https://blog.codinghorror.com/i-fight-for-the-users/
+Skipping entry older than last_ts: https://blog.codinghorror.com/the-2030-self-driving-car-bet/
+Skipping entry older than last_ts: https://blog.codinghorror.com/updating-the-single-most-influential-book-of-the-basic-era/
+Skipping entry older than last_ts: https://blog.codinghorror.com/building-a-pc-part-ix-downsizing/
+Skipping entry older than last_ts: https://blog.codinghorror.com/the-rise-of-the-electric-scooter/
 
 Processing feed: Axxuy https://axxuy.com/blog/feed.xml
 No new entries.
@@ -696,7 +716,93 @@ Skipping entry older than last_ts: https://sweetie.games/2026/09/09/i-miss-proje
 Skipping entry older than last_ts: https://sweetie.games/2026/09/02/what-i-played-this-month-august-2026/
 
 Processing feed: Tofutush's Blog https://tofutush.github.io/feed.xml
-No new entries.
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-12-03.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-12-01.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-11-26.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-11-15.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-11-01.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-10-27.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-10-24.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-10-01.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-09-14.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-09-02.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-09-01.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-08-19.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-08-18.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-08-01.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-07-21.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-07-09.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-07-08.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-07-01.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-06-19.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-06-01.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-05-22.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-05-21.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-05-20.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-05-12.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-05-01.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-04-26.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-04-20.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-04-18.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-04-01.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-03-30.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-03-26.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-03-21.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-03-18.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-03-14.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-03-10.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-03-01.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-02-15.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-02-01.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-01-31.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-01-29.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-01-23.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-01-21.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-01-20.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-01-17.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2026-01-05.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-12-31.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-12-29.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-12-28.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-12-16.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-12-15.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-12-14.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-12-11.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-12-10.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-12-09.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-12-05.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-11-23.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-11-17.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-10-26.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-10-18.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-10-15.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-10-13.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-10-12.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-10-10.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-10-07.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-10-01.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-09-30.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-09-24.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-09-19.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-09-16.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-09-14.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-09-10.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-09-06.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-08-31.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-08-28.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-08-15.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-08-13.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-08-03.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-07-16.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-05-19.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-05-12.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-04-21.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-03-19.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2025-03-09.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2024-12-30.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2024-10-15.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2024-09-29.html
+Skipping entry older than last_ts: https://tofutush.github.io/posts/2024-09-26.html
 
 Processing feed: Luna's Gaming Log https://lunasgaminglog.com/feed/
 Skipping entry older than last_ts: https://lunasgaminglog.com/2026/12/06/an-ode-to-my-old-homes/
@@ -723,34 +829,34 @@ Processing feed: Westhorpe.net https://westhorpe.net/feed/
 No new entries.
 
 Processing feed: MMO Casual https://wowaltaddiction.blogspot.com/feeds/posts/default?alt=rss
-No new entries.
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/12/the-alt-drought-is-over.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/12/november-month-in-review.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/11/delves-snakes-and-zero-progress-on-alts.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/11/october-month-in-review.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/10/wow-forever-i-was-there-first-time.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/10/an-hour-in-queue-is-not-playing-game.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/10/september-month-in-review.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/09/reinstalled-ffxiv-still-logging-out-of.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/09/catching-up-in-guild-wars-2.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/09/guild-wars-3-evercold-and-another-try.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/09/loremaster-two-tier-pieces-and-then.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/09/august-month-in-review.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/08/why-i-still-log-in-after-everything.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/08/gaming-as-married-adult.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/08/what-blog-gave-me.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/08/why-i-started-tracking-my-hours-every.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/08/the-addons-i-play-with.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/08/swtor.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/08/gold-auction-house-and-games-within-game.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/08/wildstar.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/08/midnight.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/08/blaugust-day-22-warlock-plan.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/08/rift.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/08/the-war-within.html
+Skipping entry older than last_ts: https://wowaltaddiction.blogspot.com/2026/08/writing-as-joar.html
 
 Processing feed: False Machine https://falsemachine.blogspot.com/feeds/posts/default
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/12/i-was-dragonmet.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/11/some-tables-for-veins-of-earth.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/11/what-fuck-is-actually-hot-in-indie-rpgs.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/11/a-review-of-mistress-of-mistresses-by.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/07/the-common-store-of-monsters.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/07/a-review-of-4th-edition-underdark.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/06/a-review-of-forgotten-realms-underdark.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/05/the-doom-approaches.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/05/the-doom-of-dark-is-success.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/05/the-doom-of-dark-is-coming.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/05/i-read-generators-of-underground-worlds.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/04/recommend-me-generators-of-underground.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/04/the-lost-great-crystal-debate.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/03/take-this-you-fiends.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/02/and-next-year-queen-mab.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/01/hugh-cook-is-re-published.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/01/spider-is-mushroom-now-concepts-for.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2026/01/a-review-of-soliloquies-in-england-by.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2025/12/count-belisarius-by-robert-graves.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2025/12/the-future-of-false-machine.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2025/11/a-review-of-local-heroes-by-amanda-lee.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2025/11/false-machine-christmas-discount.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2025/11/currencies-of-dark.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2025/11/a-review-of-all-tomorrows-by-cm-kosemen.html
-Skipping entry older than last_ts: https://falsemachine.blogspot.com/2025/10/a-review-of-medieval-welsh-lyrics.html
+No new entries.
 
 Processing feed: Heartless Gamer https://www.heartlessgamer.com/feeds/posts/default?alt=rss
 Skipping entry older than last_ts: http://www.heartlessgamer.com/2026/12/packers-lose-to-bills.html
@@ -792,32 +898,8 @@ Skipping entry older than last_ts: https://sightingames.wordpress.com/2026/10/07
 Skipping entry older than last_ts: https://sightingames.wordpress.com/2026/09/22/review-life-is-strange-true-colors/
 Skipping entry older than last_ts: https://sightingames.wordpress.com/2026/09/17/bill-skarsgard-revealed-as-hideo-kojimas-new-it-boy-for-upcoming-action-espionage-game-physint/
 
-Processing feed: CrazyKinux's Musings https://feeds.feedburner.com/CrazykinuxsMusing
-Picking entry: When a spur-of-the-moment used book purchase turns into an eight-book commitment http://www.crazykinux.ca/2026/12/when-spur-of-moment-used-book-purchase.html
-Fetching readable content for URL: http://www.crazykinux.ca/2026/12/when-spur-of-moment-used-book-purchase.html
-Fetched article length: 3843 characters
-Picked item: When a spur-of-the-moment used book purchase turns into an eight-book commitment from CrazyKinux's Musings
-Feed cap reached, stopping.
-Updated selection tracking for CrazyKinux's Musings
-
 Processing feed: Dragonchasers https://dragonchasers.com/feed/
 No new entries.
-
-Processing feed: Ongoing https://www.tbray.org/ongoing/ongoing.atom
-Picking entry: The Winning Goal https://www.tbray.org/ongoing/When/202x/2026/12/22/The-Winning-Goal
-Fetching readable content for URL: https://www.tbray.org/ongoing/When/202x/2026/12/22/The-Winning-Goal
-Fetched article length: 8273 characters
-Picked item: The Winning Goal from Ongoing
-Feed cap reached, stopping.
-Updated selection tracking for Ongoing
-
-Processing feed: usebox.net https://www.usebox.net/jjm/blog/index.xml
-Picking entry: And that was 2026 https://www.usebox.net/jjm/blog/and-that-was-2026/
-Fetching readable content for URL: https://www.usebox.net/jjm/blog/and-that-was-2026/
-Fetched article length: 5343 characters
-Picked item: And that was 2026 from usebox.net
-Feed cap reached, stopping.
-Updated selection tracking for usebox.net
 
 Processing feed: Quarter Circle Forward https://quartercircleforward.blog/feed/
 Skipping entry older than last_ts: https://quartercircleforward.blog/2026/12/18/the-great-2026-catch-up-post/
@@ -869,65 +951,48 @@ Skipping entry older than last_ts: https://monsterladysdiary.wordpress.com/2026/
 Skipping entry older than last_ts: https://monsterladysdiary.wordpress.com/2026/11/26/junkyard-beast-the-first-boss-fight/
 
 Processing feed: READ ONLY MEMO https://readonlymemo.com/rss/
-No new entries.
+Skipping entry older than last_ts: https://readonlymemo.com/2026-emulation-roundup-shoutouts/
+Skipping entry older than last_ts: https://readonlymemo.com/white-knight-chronicles-2-online-servers-mermanoid-translation-interview/
+Skipping entry older than last_ts: https://readonlymemo.com/ocarina-of-time-recomp-hookshot-vibe-coding/
+Skipping entry older than last_ts: https://readonlymemo.com/legend-of-xanadu-pc-engine-fan-translation-interview-making-of/
+Skipping entry older than last_ts: https://readonlymemo.com/f-zero-gx-cheat-code-ghidra-reverse-engineer/
+Skipping entry older than last_ts: https://readonlymemo.com/ps5-emulation-ai-turbocharge/
+Skipping entry older than last_ts: https://readonlymemo.com/micro-rom-some-of-the-september-news-thats-fit-to-print/
+Skipping entry older than last_ts: https://readonlymemo.com/reblue-recompilation-blue-dragon-technical-interview/
+Skipping entry older than last_ts: https://readonlymemo.com/pcsx2-stuntman-fork-interview-dirge-of-cerberus-translation/
+Skipping entry older than last_ts: https://readonlymemo.com/the-mister-console-mode-is-finally-here-and-its-every-bit-the-ui-i-hoped-it-would-be/
+Skipping entry older than last_ts: https://readonlymemo.com/get-ready-for-playstation-5-emulation/
+Skipping entry older than last_ts: https://readonlymemo.com/ps1-recompiled-progress-recompone-pixygarden-interview/
+Skipping entry older than last_ts: https://readonlymemo.com/warp-point-announcement-gaming-webring/
+Skipping entry older than last_ts: https://readonlymemo.com/namco-system-246-pcsx2x6-emulation/
+Skipping entry older than last_ts: https://readonlymemo.com/kowloons-gate-fan-translation-interview/
 
 Processing feed: Margot Plays https://margotplays.substack.com/feed
-Skipping entry older than last_ts: https://margotplays.substack.com/p/week-in-gaming-14th-dec-17
-Skipping entry older than last_ts: https://margotplays.substack.com/p/week-in-gaming-7th-dec-16
-Skipping entry older than last_ts: https://margotplays.substack.com/p/lists-games-for-when-your-mind-is
-Skipping entry older than last_ts: https://margotplays.substack.com/p/week-in-gaming-30th-nov-15
-Skipping entry older than last_ts: https://margotplays.substack.com/p/2-weeks-in-gaming-16th-29th-nov-14
-Skipping entry older than last_ts: https://margotplays.substack.com/p/reviews-caravan-sandwitch
-Skipping entry older than last_ts: https://margotplays.substack.com/p/week-in-gaming-9th-nov-13
-Skipping entry older than last_ts: https://margotplays.substack.com/p/reviews-minishoot-adventures
-Skipping entry older than last_ts: https://margotplays.substack.com/p/week-in-gaming-2nd-nov-12
-Skipping entry older than last_ts: https://margotplays.substack.com/p/lists-games-with-a-white-wolf
-Skipping entry older than last_ts: https://margotplays.substack.com/p/week-in-gaming-26th-oct-11
-Skipping entry older than last_ts: https://margotplays.substack.com/p/thoughts-heart-of-neon
-Skipping entry older than last_ts: https://margotplays.substack.com/p/week-in-gaming-19th-oct-10
-Skipping entry older than last_ts: https://margotplays.substack.com/p/week-in-gaming-12th-oct-9
-Skipping entry older than last_ts: https://margotplays.substack.com/p/reviews-woodo
-Skipping entry older than last_ts: https://margotplays.substack.com/p/week-in-gaming-5th-sept-8
-Skipping entry older than last_ts: https://margotplays.substack.com/p/week-in-gaming-28th-sept-7
-Skipping entry older than last_ts: https://margotplays.substack.com/p/lists-short-games-you-can-play-before
-Skipping entry older than last_ts: https://margotplays.substack.com/p/reviews-bloomkeeper
-Skipping entry older than last_ts: https://margotplays.substack.com/p/week-in-gaming-21st-sept-6
+Picking entry: Week in Gaming -21st Dec #18 https://margotplays.substack.com/p/week-in-gaming-21st-dec-18
+Fetching readable content for URL: https://margotplays.substack.com/p/week-in-gaming-21st-dec-18
+Fetched article length: 4972 characters
+Picked item: Week in Gaming -21st Dec #18 from Margot Plays
+Feed cap reached, stopping.
+Updated selection tracking for Margot Plays
 
 Processing feed: Oya's Game Hub https://oyito.substack.com/feed
-Skipping entry older than last_ts: https://oyito.substack.com/p/my-top-10-games-of-2026-part-1
-Skipping entry older than last_ts: https://oyito.substack.com/p/the-ace-attorney-files-part-1-intro
-Skipping entry older than last_ts: https://oyito.substack.com/p/marvels-spider-man-2-humbled-me
-Skipping entry older than last_ts: https://oyito.substack.com/p/in-a-nutshell-october-2026
-Skipping entry older than last_ts: https://oyito.substack.com/p/the-rusty-lake-run-hotel
-Skipping entry older than last_ts: https://oyito.substack.com/p/in-a-nutshell-september
-Skipping entry older than last_ts: https://oyito.substack.com/p/toem-continues-its-legacy-of-being
-Skipping entry older than last_ts: https://oyito.substack.com/p/becoming-the-harbinger-of-chaos-with
-Skipping entry older than last_ts: https://oyito.substack.com/p/in-a-nutshell-summer-2026
-Skipping entry older than last_ts: https://oyito.substack.com/p/servant-of-the-lake-is-the-quintessential
-Skipping entry older than last_ts: https://oyito.substack.com/p/final-fantasy-vi-holds-up-even-after
-Skipping entry older than last_ts: https://oyito.substack.com/p/arranger-is-a-delightful-little-gem
-Skipping entry older than last_ts: https://oyito.substack.com/p/sociology-graduate-plays-disco-elysium
-Skipping entry older than last_ts: https://oyito.substack.com/p/in-a-nutshell-april-and-may-2026
-Skipping entry older than last_ts: https://oyito.substack.com/p/clair-obscur-expedition-33-a-painted
-Skipping entry older than last_ts: https://oyito.substack.com/p/co-op-days-trine
-Skipping entry older than last_ts: https://oyito.substack.com/p/my-baldurs-gate-3-experience-part
-Skipping entry older than last_ts: https://oyito.substack.com/p/ayn-thor-dream-come-true
-Skipping entry older than last_ts: https://oyito.substack.com/p/in-a-nutshell-march-2026
-Skipping entry older than last_ts: https://oyito.substack.com/p/co-op-days-peak
+Picking entry: My top 10 games of 2026 | Part 2 https://oyito.substack.com/p/my-top-10-games-of-2026-part-2
+Fetching readable content for URL: https://oyito.substack.com/p/my-top-10-games-of-2026-part-2
+Fetched article length: 4553 characters
+Picked item: My top 10 games of 2026 | Part 2 from Oya's Game Hub
+Feed cap reached, stopping.
+Updated selection tracking for Oya's Game Hub
 
 Processing feed: Buried Treasure https://buried-treasure.org/feed/
 No new entries.
 
-Processing feed: Lameazoid https://lameazoid.com/feed/
-Picking entry: Weekly Wrap-Up (2026.12.26) https://lameazoid.com/posts/weekly-wrap-up-2026-12-26/
-Fetching readable content for URL: https://lameazoid.com/posts/weekly-wrap-up-2026-12-26/
-Fetched article length: 2545 characters
-Picked item: Weekly Wrap-Up (2026.12.26) from Lameazoid
-Feed cap reached, stopping.
-Updated selection tracking for Lameazoid
-
 Processing feed: JoelChrono https://joelchrono.xyz/feed.xml
-No new entries.
+Picking entry: Gaming Recap 2026 - Part 2 https://joelchrono.xyz/blog/gaming-recap-2026-part-2/
+Fetching readable content for URL: https://joelchrono.xyz/blog/gaming-recap-2026-part-2/
+Fetched article length: 13235 characters
+Picked item: Gaming Recap 2026 - Part 2 from JoelChrono
+Feed cap reached, stopping.
+Updated selection tracking for JoelChrono
 
 Processing feed: Musing over Pints and Coffee https://musingsoverpintsandcoffee.wordpress.com/feed/
 Skipping entry older than last_ts: https://musingsoverpintsandcoffee.wordpress.com/2026/12/22/my-year-in-blogging/
@@ -974,25 +1039,13 @@ No new entries.
 Processing feed: Hamatti https://hamatti.org/feed/feed.xml
 No new entries.
 
-Processing feed: Going Commando http://swtorcommando.blogspot.com/feeds/posts/default?alt=rss
-Picking entry: Children of Nul Appreciation Post https://swtorcommando.blogspot.com/2026/12/children-of-nul-appreciation-post.html
-Fetching readable content for URL: https://swtorcommando.blogspot.com/2026/12/children-of-nul-appreciation-post.html
-Fetched article length: 6765 characters
-Picked item: Children of Nul Appreciation Post from Going Commando
-Feed cap reached, stopping.
-Updated selection tracking for Going Commando
-
 Processing feed: Life on the Wicked Stage https://warnercrocker.com/feed/
-Skipping entry older than last_ts: https://warnercrocker.com/2026/12/22/can-we-please-get-back-to-basics/
-Skipping entry older than last_ts: https://warnercrocker.com/2026/12/21/looking-in-the-mirror/
-Skipping entry older than last_ts: https://warnercrocker.com/2026/12/20/sunday-morning-reading-186/
-Skipping entry older than last_ts: https://warnercrocker.com/2026/12/19/the-catechism-of-a-christmas-carol-2/
-Skipping entry older than last_ts: https://warnercrocker.com/2026/12/19/having-to-tell-websites-were-human-feels-like-surrender/
-Skipping entry older than last_ts: https://warnercrocker.com/2026/12/18/when-the-mind-wont-let-go/
-Skipping entry older than last_ts: https://warnercrocker.com/2026/12/16/democrats-unveil-ai-bill-of-rights/
-Skipping entry older than last_ts: https://warnercrocker.com/2026/12/16/reassessing-the-value-proposition-of-daily-computing/
-Skipping entry older than last_ts: https://warnercrocker.com/2026/12/14/apple-delays-siri-recap-and-live-rewind/
-Skipping entry older than last_ts: https://warnercrocker.com/2026/12/13/sunday-morning-reading-185/
+Picking entry: Sunday Morning Reading https://warnercrocker.com/2026/12/27/sunday-morning-reading-187/
+Fetching readable content for URL: https://warnercrocker.com/2026/12/27/sunday-morning-reading-187/
+Fetched article length: 1534 characters
+Picked item: Sunday Morning Reading from Life on the Wicked Stage
+Feed cap reached, stopping.
+Updated selection tracking for Life on the Wicked Stage
 
 Processing feed: Streets & Spores https://streetsinturmoil.com/feed/
 Skipping entry older than last_ts: https://streetsinturmoil.com/2026/12/22/gunderholfen-residential-takeover-session-39/
@@ -1005,14 +1058,6 @@ Skipping entry older than last_ts: https://streetsinturmoil.com/2026/11/05/pirat
 Skipping entry older than last_ts: https://streetsinturmoil.com/2026/11/02/gunderholfen-narrow-corridors-of-level-5-session-37/
 Skipping entry older than last_ts: https://streetsinturmoil.com/2026/10/28/gates-of-power-so-many-spikes-session-36/
 Skipping entry older than last_ts: https://streetsinturmoil.com/2026/10/15/gates-of-power-crystal-pillaging-session-35/
-
-Processing feed: The Friendly Necromancer https://thefriendlynecromancer.blogspot.com/feeds/posts/default?alt=rss
-Picking entry: Poetry Slammers Launches on the Android Store https://thefriendlynecromancer.blogspot.com/2026/12/poetry-slammers-launches-on-android.html
-Fetching readable content for URL: https://thefriendlynecromancer.blogspot.com/2026/12/poetry-slammers-launches-on-android.html
-Fetched article length: 1221 characters
-Picked item: Poetry Slammers Launches on the Android Store from The Friendly Necromancer
-Feed cap reached, stopping.
-Updated selection tracking for The Friendly Necromancer
 
 Processing feed: Indiecator https://indiecator.org/feed/
 Skipping entry older than last_ts: https://indiecator.org/2026/12/23/hell-maiden-early-access-review/
@@ -1046,65 +1091,32 @@ Skipping entry older than last_ts: https://indiecator.org/2026/08/08/having-to-b
 Skipping entry older than last_ts: https://indiecator.org/2026/08/07/yashi-sand-driver-announced/
 Skipping entry older than last_ts: https://indiecator.org/2026/08/06/digga/
 
-Processing feed: Zarf Updates https://blog.zarfhome.com/feeds/posts/default.rss
-Picking entry: ZIL global hijinks: or, Zork 2 doesn't go wild at all https://blog.zarfhome.com/2026/12/zil-hijinks
-Fetching readable content for URL: https://blog.zarfhome.com/2026/12/zil-hijinks
-Fetched article length: 10799 characters
-Picked item: ZIL global hijinks: or, Zork 2 doesn't go wild at all from Zarf Updates
-Feed cap reached, stopping.
-Updated selection tracking for Zarf Updates
-
-Processing feed: Aging Gamer https://www.kgadams.net/feed
-Picking entry: Finding old Facebook posts https://www.kgadams.net/geekdom/finding-old-facebook-posts
-Fetching readable content for URL: https://www.kgadams.net/geekdom/finding-old-facebook-posts
-Fetched article length: 2515 characters
-Picked item: Finding old Facebook posts from Aging Gamer
-Feed cap reached, stopping.
-Updated selection tracking for Aging Gamer
-
-Processing feed: Inventory Full https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss
-Picking entry: Red Christmas https://bhagpuss.blogspot.com/2026/12/red-christmas.html
-Fetching readable content for URL: https://bhagpuss.blogspot.com/2026/12/red-christmas.html
-Fetched article length: 17611 characters
-Picked item: Red Christmas from Inventory Full
-Feed cap reached, stopping.
-Updated selection tracking for Inventory Full
-
 Processing feed: Scopique https://scopique.com/feed/
 No new entries.
 
 Processing feed: Frostilyte Writes https://frostilyte.ca/feed/
-Skipping entry older than last_ts: https://frostilyte.ca/2026/12/24/handshakes-hands-on-review/
-Skipping entry older than last_ts: https://frostilyte.ca/2026/12/21/a-quick-look-at-the-king-is-watchings-latest-update/
-Skipping entry older than last_ts: https://frostilyte.ca/2026/12/18/10-cool-indie-games-from-2026/
-Skipping entry older than last_ts: https://frostilyte.ca/2026/12/04/you-should-play-one-of-2026s-best-rpgs-esoteric-ebb/
-Skipping entry older than last_ts: https://frostilyte.ca/2026/12/01/month-in-review-new-plans-going-forward/
-Skipping entry older than last_ts: https://frostilyte.ca/2026/11/23/denshattack-has-taken-over-my-life/
+Picking entry: The Artisan of Glimmith: Lunar Lights Expansion First Impressions https://frostilyte.ca/2026/12/27/the-artisan-of-glimmith-lunar-lights-expansion-first-impressions/
+Fetching readable content for URL: https://frostilyte.ca/2026/12/27/the-artisan-of-glimmith-lunar-lights-expansion-first-impressions/
+Fetched article length: 4275 characters
+Picked item: The Artisan of Glimmith: Lunar Lights Expansion First Impressions from Frostilyte Writes
+Feed cap reached, stopping.
+Updated selection tracking for Frostilyte Writes
 
 Processing feed: Contains Moderate Peril http://www.containsmoderateperil.com/blog?format=rss
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/24/christmas-dinner
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/20/christmas-lights
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/18/a-year-older
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/17/lotro-skills-bloat
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/16/funding-the-bbc
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/15/weight-loss-and-christmas
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/14/the-witch-farm-2026
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/13/a-year-in-blogging
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/12/the-quantification-of-leisure
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/11/ruxley-manor-garden-centre
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/10/questa-character-database
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/8/zero-parades-for-dead-spies-the-moral-dimension
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/8/bloodline-1979
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/7/amd-radeon-rx-9000-series-driver-problems
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/6/and-then-there-were-none-1974
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/5/scrooge-a-christmas-carol-2022
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/4/capturing-bigfoot-2026
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/3/video-doorbells
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/2/lotro-enduring-umbar-and-harad
-Skipping entry older than last_ts: https://www.containsmoderateperil.com/blog/2026/12/1/the-silly-season-begins
+Picking entry: A Year in Gaming https://www.containsmoderateperil.com/blog/2026/12/26/a-year-in-gaming
+Fetching readable content for URL: https://www.containsmoderateperil.com/blog/2026/12/26/a-year-in-gaming
+Fetched article length: 1840 characters
+Picked item: A Year in Gaming from Contains Moderate Peril
+Feed cap reached, stopping.
+Updated selection tracking for Contains Moderate Peril
 
 Processing feed: Kimimi the Game Eating She-Monster https://kimimithegameeatingshemonster.com/feed/
-No new entries.
+Picking entry: Eternal Ring: A magical dungeon crawler https://kimimithegameeatingshemonster.com/2026/12/28/eternal-ring-a-magical-dungeon-crawler/
+Fetching readable content for URL: https://kimimithegameeatingshemonster.com/2026/12/28/eternal-ring-a-magical-dungeon-crawler/
+Fetched article length: 6143 characters
+Picked item: Eternal Ring: A magical dungeon crawler from Kimimi the Game Eating She-Monster
+Feed cap reached, stopping.
+Updated selection tracking for Kimimi the Game Eating She-Monster
 
 Processing feed: Leeks Cosy Corner https://leekscosycorner.com/feed/
 No new entries.
@@ -1112,25 +1124,193 @@ No new entries.
 Processing feed: Jeff Geerling https://www.jeffgeerling.com/blog.xml
 No new entries.
 
-Processing feed: GridRanger https://blog.gridranger.dev/feeds/all.atom.xml
-Picking entry: Surviving the second time https://blog.gridranger.dev/surviving-the-second-time
-Fetching readable content for URL: https://blog.gridranger.dev/surviving-the-second-time
-Fetched article length: 7767 characters
-Picked item: Surviving the second time from GridRanger
-Feed cap reached, stopping.
-Updated selection tracking for GridRanger
-
 Processing feed: theTangentSpace https://thetangent.space/feed.xml
+Skipping entry older than last_ts: https://thetangent.space/2026/xmas/
+Skipping entry older than last_ts: https://thetangent.space/2026/digest82/
+Skipping entry older than last_ts: https://thetangent.space/2026/digest81/
+Skipping entry older than last_ts: https://thetangent.space/2026/digest80/
+Skipping entry older than last_ts: https://thetangent.space/2026/digest79/
+Skipping entry older than last_ts: https://thetangent.space/2026/prepping/
+Skipping entry older than last_ts: https://thetangent.space/2026/digest78/
+Skipping entry older than last_ts: https://thetangent.space/2026/digest77/
+Skipping entry older than last_ts: https://thetangent.space/2026/groups/
+Skipping entry older than last_ts: https://thetangent.space/2026/digest76/
+
+Processing feed: An Archaeopteryx https://anarchaeopteryx.bearblog.dev/feed/
+Picking entry: Shin Megami Tensei V: Vengeance - Ueno 188h16 https://anarchaeopteryx.bearblog.dev/2026-12-27-smtvv/
+Fetching readable content for URL: https://anarchaeopteryx.bearblog.dev/2026-12-27-smtvv/
+Fetched article length: 1473 characters
+Picked item: Shin Megami Tensei V: Vengeance - Ueno 188h16 from An Archaeopteryx
+Feed cap reached, stopping.
+Updated selection tracking for An Archaeopteryx
+
+Processing feed: Scripting News http://scripting.com/rss.xml
+Picking entry:  http://scripting.com/2026/12/27.html#a200726
+Fetching readable content for URL: http://scripting.com/2026/12/27.html#a200726
+Fetched article length: 3034 characters
+Picked item: (untitled) from Scripting News
+Feed cap reached, stopping.
+Updated selection tracking for Scripting News
+
+Processing feed: Schneier on Security https://www.schneier.com/feed/
+Skipping entry older than last_ts: https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html
+Skipping entry older than last_ts: https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html
+Skipping entry older than last_ts: https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html
+Skipping entry older than last_ts: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html
+Skipping entry older than last_ts: https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html
+Skipping entry older than last_ts: https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html
+Skipping entry older than last_ts: https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html
+Skipping entry older than last_ts: https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html
+Skipping entry older than last_ts: https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html
+Skipping entry older than last_ts: https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html
+
+Processing feed: In An Age http://inanage.com/feed/
+Skipping entry older than last_ts: https://inanage.com/2026/12/25/someones-haul/
+Skipping entry older than last_ts: https://inanage.com/2026/12/14/stress-loops/
+Skipping entry older than last_ts: https://inanage.com/2026/12/04/too-old-for-old-school/
+Skipping entry older than last_ts: https://inanage.com/2026/11/30/review-chrono-ark/
+Skipping entry older than last_ts: https://inanage.com/2026/11/17/pregame-of-the-year/
+Skipping entry older than last_ts: https://inanage.com/2026/11/08/forever-past/
+Skipping entry older than last_ts: https://inanage.com/2026/11/02/impressions-enshrouded-1-0/
+Skipping entry older than last_ts: https://inanage.com/2026/10/26/valheim-complete/
+Skipping entry older than last_ts: https://inanage.com/2026/10/22/end-of-bioware/
+Skipping entry older than last_ts: https://inanage.com/2026/10/20/ashlands-and-the-north/
+
+Processing feed: The Boardgames Chronicle https://theboardgameschronicle.com/feed/
+Picking entry: Strategy & Training Materials for Empire of the Sun: The Pacific War 1941-1945 https://theboardgameschronicle.com/2026/12/27/strategy-training-materials-for-empire-of-the-sun/
+Fetching readable content for URL: https://theboardgameschronicle.com/2026/12/27/strategy-training-materials-for-empire-of-the-sun/
+Fetched article length: 6123 characters
+Picked item: Strategy & Training Materials for Empire of the Sun: The Pacific War 1941-1945 from The Boardgames Chronicle
+Feed cap reached, stopping.
+Updated selection tracking for The Boardgames Chronicle
+
+Processing feed: WCRobinson https://wcrobinson.org/feed/
+Skipping entry older than last_ts: https://wcrobinson.org/2026/12/25/happy-holidays-2026-what-im-playing-this-christmas/
+Skipping entry older than last_ts: https://wcrobinson.org/2026/12/23/take-two-a-week-in-wroclaw-poland/
+Skipping entry older than last_ts: https://wcrobinson.org/2026/11/21/a-new-adventure-my-two-weeks-in-india/
+Skipping entry older than last_ts: https://wcrobinson.org/2026/10/09/pragmata-review-an-innovative-endearing-space-adventure-that-only-gets-better/
+Skipping entry older than last_ts: https://wcrobinson.org/2026/09/12/gaming-photo-album-metroid-prime-4-beyond/
+Skipping entry older than last_ts: https://wcrobinson.org/2026/08/31/blaugust-2026-week-5-hitting-my-limit/
+Skipping entry older than last_ts: https://wcrobinson.org/2026/08/30/blaugust-2026-week-4-the-beautiful-brilliant-bizarre-of-metroid-prime-4-beyond/
+Skipping entry older than last_ts: https://wcrobinson.org/2026/08/22/blaugust-2026-week-3-why-you-shouldnt-skip-on-cassette-beasts/
+Skipping entry older than last_ts: https://wcrobinson.org/2026/08/14/blaugust-2026-week-2-the-games-that-shaped-me/
+Skipping entry older than last_ts: https://wcrobinson.org/2026/08/05/blaugust-2026-week-1-the-reasons-i-write-amidst-a-world-threatening-to-leave-it-behind/
+
+Processing feed: Priest with a Cause https://priestwithacause.blogspot.com/feeds/posts/default?alt=rss
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/12/my-battlenet-timewalking.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/12/dodging-discourse.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/11/battle-of-alts.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/11/forever-brings-all-players-to-yard.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/11/some-paladin-adventures.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/11/when-they-go-high-i-go-wide.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/11/forever-visiting-neighbours.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/11/forever-starts-today.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/11/pre-forever-retail-roundup.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/11/can-modern-wows-levelling-be-fixed.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/10/my-3-biggest-concerns-for-wow-forever.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/10/why-are-players-so-mad-at-wows-story.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/10/midnight-on-foot.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/10/waiting-for-forever.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/10/three-worlds-of-warcraft.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/10/first-and-last-names-in-wow-forever.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/09/one-more-for-sausages.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/09/my-forever-social-conundrum.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/09/meme-monday-wow-forever-memes.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/09/taking-peek-at-forever-beta.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/09/why-wow-forever-let-me-explain.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/09/skyborne-are-fine.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/09/classic-is-real-warcraft-forever.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/09/final-pre-blizzcon-thoughts.html
+Skipping entry older than last_ts: https://priestwithacause.blogspot.com/2026/08/hope-you-like-snakes.html
+
+Processing feed: The Almighty Backlog https://thealmightybacklog.wordpress.com/feed/
+Skipping entry older than last_ts: https://thealmightybacklog.wordpress.com/2026/12/26/metal-gear-solid-3-snake-eater/
+Skipping entry older than last_ts: https://thealmightybacklog.wordpress.com/2026/12/21/80-days/
+Skipping entry older than last_ts: https://thealmightybacklog.wordpress.com/2026/12/12/castlevania-dracula-x/
+Skipping entry older than last_ts: https://thealmightybacklog.wordpress.com/2026/12/08/duck-detective-the-secret-salami/
+Skipping entry older than last_ts: https://thealmightybacklog.wordpress.com/2026/11/30/soulcalibur/
+Skipping entry older than last_ts: https://thealmightybacklog.wordpress.com/2026/11/27/metal-gear-solid-2-sons-of-liberty/
+Skipping entry older than last_ts: https://thealmightybacklog.wordpress.com/2026/11/16/botany-manor/
+Skipping entry older than last_ts: https://thealmightybacklog.wordpress.com/2026/11/07/the-last-of-us-part-ii/
+Skipping entry older than last_ts: https://thealmightybacklog.wordpress.com/2026/10/31/the-exit-8/
+Skipping entry older than last_ts: https://thealmightybacklog.wordpress.com/2026/10/29/metal-gear-solid/
+
+Processing feed: Good Game Lobby https://goodgamelobby.substack.com/feed
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/the-25-best-indie-games-of-2026-10-1
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/the-25-best-indie-games-of-2026-25-11
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/50-most-anticipated-indie-games-of-2027
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/friday-follow-up-50-2026
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/friday-follow-up-49-2026
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/waltz-and-jam-review-switch-2-pc-ps5
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/friday-follow-up-48-2026
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/5-indie-games-to-play-instead-of-grand-theft-auto-6
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/friday-follow-up-47-2026
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/milki-delivery-review-cozy-indie-game
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/friday-follow-up-46-2026
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/friday-follow-up-45-2026
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/friday-follow-up-44-2026
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/friday-follow-up-43-2026-virtue-and-a-sledgehammer-prologue
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/steam-next-fest-october-2026-demos-you-need-to-play
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/friday-follow-up-42-2026-galaxies-autumn-showcase-2026
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/desktop-explorer-review-psychological-horror
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/friday-follow-up-41-2026-triple-i-showcase
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/friday-follow-up-40-2026-malmo-game-week-summit
+Skipping entry older than last_ts: https://goodgamelobby.substack.com/p/toem-2-review-cozy-photography-indie-game-something-we-made-popgenda
+
+Processing feed: Endgame Viable https://endgameviable.com/index.xml
+No new entries.
+
+Processing feed: ThinkRoot https://thinkroot.xyz/feed
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/craciun-fericit
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/o-ora-in-pod-dupa-brad
+Skipping entry older than last_ts: https://thinkroot.xyz/galerie/foto-2026-12-22-1501
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/trei-aplicatii-terminate-o-gramada-de-situri-refacute-si-laptopul-mutat-pe-cachyos
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/nu-stiu-cum-sunteti-voi-dar-eu-sunt-racit-si-m-am
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/multi-bloggeri-spun-ca-atunci-cand-nu-sti-ce-sa-sc
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/am-instalat-need-for-speed-most-wanted-2012-si-ura
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/conturi-de-discord-furate-si-giveaway-uri-false-cu-mrbeast
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/nu-toata-lumea-isi-permite-sa-construiasca-un-server-de-ai
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/harababura-la-serviciu-dar-nu-este-prima-data
+Skipping entry older than last_ts: https://thinkroot.xyz/galerie/the-year-of-the-linux-desktop-is-here
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/aaron-swartz-si-omul-anului
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/oameni-care-sunt-antiai-tot-timpul-scriu-de-rau-de
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/din-cand-in-cand-pe-retelele-de-socializare-mai-c
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/o-saptamana-plina-lanruj-ratres-si-o-gramada-de-situri
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/dedicember
+Skipping entry older than last_ts: https://thinkroot.xyz/galerie/foto-2026-12-10-0927
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/un-singur-abonament-pentru-o-multime-de-creatori
+Skipping entry older than last_ts: https://thinkroot.xyz/galerie/fiecare-utilizator-de-linux-in-2026
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/claude-scrie-rapoarte-pentru-anthropic-pe-tokenii-utilizatorului
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/o-zi-intreaga-de-facut-ordine-in-calculator-laptop-si-homelab
+Skipping entry older than last_ts: https://thinkroot.xyz/ce-inseamna-post-cuantic-si-de-ce-conteaza-deja-azi
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/how-to-declutter-and-harden-firefox-160
+Skipping entry older than last_ts: https://thinkroot.xyz/voidstation-o-distributie-linux-facuta-pentru-televizorul-din-sufragerie
+Skipping entry older than last_ts: https://thinkroot.xyz/galerie/foto-2026-12-04-2139
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/echipa-linux-mint-a-spus-ca-vrea-sa-mai-publice-o
+Skipping entry older than last_ts: https://thinkroot.xyz/jurnal/situri-incredibile-pe-care-oamenii-le-construiesc
+Skipping entry older than last_ts: https://thinkroot.xyz/galerie/fortnite-on-omarchy-linux-jpg
+Skipping entry older than last_ts: https://thinkroot.xyz/1-decembrie-sau-10-mai-dezbaterile-despre-adevarata-zi-nationala-a-romaniei
+Skipping entry older than last_ts: https://thinkroot.xyz/algoritmul-explicat-pe-intelesul-tuturor
+
+Processing feed: Inventory Full https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss
+Picking entry: Telling Stories https://bhagpuss.blogspot.com/2026/12/telling-stories.html
+Fetching readable content for URL: https://bhagpuss.blogspot.com/2026/12/telling-stories.html
+Fetched article length: 16312 characters
+Picked item: Telling Stories from Inventory Full
+Feed cap reached, stopping.
+Updated selection tracking for Inventory Full
+
+Processing feed: The Friendly Necromancer https://thefriendlynecromancer.blogspot.com/feeds/posts/default?alt=rss
 Total cap reached, stopping.
 
 === Feed Selection Statistics ===
-https://auricquantastrategies.space/feed/: 289 days since last selection (1 total)
-https://axxuy.xyz/blog/feed.xml: 283 days since last selection (3 total)
-https://alexiaunplugged.com/feed/: 277 days since last selection (1 total)
-https://www.timetoloot.com/feed/: 252 days since last selection (2 total)
-https://nkantar.com/blog/feed/: 195 days since last selection (2 total)
-https://aggronaut.com/feed/: 178 days since last selection (61 total)
-https://blog.kevinbrill.com/feeds/posts/default: 176 days since last selection (3 total)
-https://tomsgaming.com/feeds/posts/default: 163 days since last selection (38 total)
-https://scarybooster.blogspot.com/feeds/posts/default: 161 days since last selection (5 total)
-https://smithtalkstech.com/feed/: 159 days since last selection (4 total)
+https://auricquantastrategies.space/feed/: 290 days since last selection (1 total)
+https://axxuy.xyz/blog/feed.xml: 284 days since last selection (3 total)
+https://alexiaunplugged.com/feed/: 278 days since last selection (1 total)
+https://www.timetoloot.com/feed/: 253 days since last selection (2 total)
+https://nkantar.com/blog/feed/: 196 days since last selection (2 total)
+https://aggronaut.com/feed/: 179 days since last selection (61 total)
+https://blog.kevinbrill.com/feeds/posts/default: 177 days since last selection (3 total)
+https://tomsgaming.com/feeds/posts/default: 164 days since last selection (38 total)
+https://scarybooster.blogspot.com/feeds/posts/default: 162 days since last selection (5 total)
+https://smithtalkstech.com/feed/: 160 days since last selection (4 total)
